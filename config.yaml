@@ -42,8 +42,8 @@ sim:
 # CSV or Excel (.xlsx) both work. These files are not committed (see .gitignore).
 raw_files:
   projects:
-    - data/raw/TX_fp_deployment_projects.xlsx
-    - data/raw/NE_fp_deployment_projects.csv
+    - data/raw/CA_fp_deployment_projects.csv
+    - data/raw/MS_fp_deployment_projects.csv
   # Optional: fp_locations.csv files give location counts and technology codes.
   locations: []
   # Optional: a two-column file project_id,county_fips if you can map projects
@@ -57,5 +57,5 @@ columns: {}
 # BEAD allocations (USD) from NTIA's June 2023 allocation table.
 # Verify against ntia.gov and print that page as the source.
 allocations:
-  TX: 3312616455.45
-  NE: 405281070.41
+  CA: 1864136508.93
+  MS: 1203561563.05

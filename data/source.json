@@ -1,8 +1,8 @@
 {
   "fixture": false,
   "project_files": [
-    "TX_fp_deployment_projects.xlsx",
-    "NE_fp_deployment_projects.csv"
+    "CA_fp_deployment_projects.csv",
+    "MS_fp_deployment_projects.csv"
   ],
   "location_files": [],
   "seed": 20261205,

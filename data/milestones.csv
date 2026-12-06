@@ -1,2593 +1,1205 @@
 project_id,milestone,planned_date,actual_date
-TX-P114,Subgrant agreement signed,2026-09-29,2026-10-02
-TX-P114,Environmental (NEPA) clearance,2027-01-23,2027-02-03
-TX-P114,BABA documentation,2027-03-23,2027-03-26
-TX-P114,Permits approved,2027-06-18,2027-06-06
-TX-P114,25% construction,2028-09-30,2028-09-30
-TX-P114,50% construction,2029-02-28,2029-02-28
-TX-P114,75% construction,2029-07-31,
-TX-P114,100% construction,2030-08-31,
-TX-P114,Service activation,2030-09-29,
-TX-P023,Subgrant agreement signed,2026-05-29,2026-06-03
-TX-P023,Environmental (NEPA) clearance,2026-09-22,2026-09-22
-TX-P023,BABA documentation,2026-11-20,2026-11-21
-TX-P023,Permits approved,2027-02-15,2027-02-14
-TX-P023,25% construction,2028-05-31,2028-05-31
-TX-P023,50% construction,2028-10-31,2028-10-31
-TX-P023,75% construction,2029-03-31,2029-03-31
-TX-P023,100% construction,2030-04-30,
-TX-P023,Service activation,2030-05-29,
-TX-P006,Subgrant agreement signed,2026-09-01,2026-09-03
-TX-P006,Environmental (NEPA) clearance,2026-12-26,2027-01-17
-TX-P006,BABA documentation,2027-02-23,2027-04-17
-TX-P006,Permits approved,2027-05-21,2027-07-14
-TX-P006,25% construction,2028-08-31,2028-09-30
-TX-P006,50% construction,2029-01-31,2029-03-31
-TX-P006,75% construction,2029-06-30,
-TX-P006,100% construction,2030-07-31,
-TX-P006,Service activation,2030-09-01,
-TX-P148,Subgrant agreement signed,2026-06-12,2026-06-13
-TX-P148,Environmental (NEPA) clearance,2026-10-06,2026-10-14
-TX-P148,BABA documentation,2026-12-04,2026-12-01
-TX-P148,Permits approved,2027-03-01,2027-02-20
-TX-P148,25% construction,2028-06-30,2028-06-30
-TX-P148,50% construction,2028-10-31,2028-10-31
-TX-P148,75% construction,2029-03-31,
-TX-P148,100% construction,2030-04-30,
-TX-P148,Service activation,2030-06-12,
-TX-P042,Subgrant agreement signed,2026-06-27,2026-07-06
-TX-P042,Environmental (NEPA) clearance,2026-10-21,2026-10-24
-TX-P042,BABA documentation,2026-12-19,2026-12-27
-TX-P042,Permits approved,2027-03-16,2027-03-07
-TX-P042,25% construction,2028-06-30,2028-06-30
-TX-P042,50% construction,2028-11-30,2028-11-30
-TX-P042,75% construction,2029-04-30,
-TX-P042,100% construction,2030-05-31,
-TX-P042,Service activation,2030-06-27,
-TX-P076,Subgrant agreement signed,2026-06-21,2026-06-22
-TX-P076,Environmental (NEPA) clearance,2026-10-15,2026-10-01
-TX-P076,BABA documentation,2026-12-13,2026-12-05
-TX-P076,Permits approved,2027-03-10,2027-03-19
-TX-P076,25% construction,2028-06-30,2028-06-30
-TX-P076,50% construction,2028-11-30,2028-11-30
-TX-P076,75% construction,2029-04-30,
-TX-P076,100% construction,2030-05-31,
-TX-P076,Service activation,2030-06-21,
-TX-P059,Subgrant agreement signed,2026-05-11,2026-05-13
-TX-P059,Environmental (NEPA) clearance,2026-09-04,2026-09-02
-TX-P059,BABA documentation,2026-11-02,2026-11-11
-TX-P059,Permits approved,2027-01-28,2027-01-29
-TX-P059,25% construction,2028-05-31,2028-05-31
-TX-P059,50% construction,2028-09-30,2028-10-31
-TX-P059,75% construction,2029-02-28,2029-02-28
-TX-P059,100% construction,2030-03-31,
-TX-P059,Service activation,2030-05-11,
-TX-P133,Subgrant agreement signed,2026-05-20,2026-05-20
-TX-P133,Environmental (NEPA) clearance,2026-09-13,2026-09-20
-TX-P133,BABA documentation,2026-11-11,2026-11-11
-TX-P133,Permits approved,2027-02-06,2027-02-02
-TX-P133,25% construction,2028-05-31,2028-05-31
-TX-P133,50% construction,2028-10-31,2028-09-30
-TX-P133,75% construction,2029-02-28,2029-02-28
-TX-P133,100% construction,2030-04-30,
-TX-P133,Service activation,2030-05-20,
-TX-P128,Subgrant agreement signed,2026-05-03,2026-05-05
-TX-P128,Environmental (NEPA) clearance,2026-08-27,2026-08-28
-TX-P128,BABA documentation,2026-10-25,2026-10-18
-TX-P128,Permits approved,2027-01-20,2027-01-15
-TX-P128,25% construction,2028-04-30,2028-05-31
-TX-P128,50% construction,2028-09-30,2028-09-30
-TX-P128,75% construction,2029-02-28,2029-02-28
-TX-P128,100% construction,2030-03-31,
-TX-P128,Service activation,2030-05-03,
-TX-P124,Subgrant agreement signed,2026-09-24,2026-09-25
-TX-P124,Environmental (NEPA) clearance,2027-01-18,2027-01-15
-TX-P124,BABA documentation,2027-03-18,2027-03-06
-TX-P124,Permits approved,2027-06-13,2027-05-30
-TX-P124,25% construction,2028-09-30,2028-09-30
-TX-P124,50% construction,2029-02-28,2029-02-28
-TX-P124,75% construction,2029-07-31,
-TX-P124,100% construction,2030-08-31,
-TX-P124,Service activation,2030-09-24,
-TX-P100,Subgrant agreement signed,2026-06-02,2026-06-07
-TX-P100,Environmental (NEPA) clearance,2026-09-26,2026-09-26
-TX-P100,BABA documentation,2026-11-24,2026-11-19
-TX-P100,Permits approved,2027-02-19,2027-02-09
-TX-P100,25% construction,2028-05-31,2028-06-30
-TX-P100,50% construction,2028-10-31,2028-10-31
-TX-P100,75% construction,2029-03-31,2029-02-28
-TX-P100,100% construction,2030-04-30,
-TX-P100,Service activation,2030-06-02,
-TX-P118,Subgrant agreement signed,2026-05-06,2026-05-10
-TX-P118,Environmental (NEPA) clearance,2026-08-30,2026-09-08
-TX-P118,BABA documentation,2026-10-28,2026-11-03
-TX-P118,Permits approved,2027-01-23,2027-01-14
-TX-P118,25% construction,2028-05-31,2028-05-31
-TX-P118,50% construction,2028-09-30,2028-09-30
-TX-P118,75% construction,2029-02-28,2029-03-31
-TX-P118,100% construction,2030-03-31,
-TX-P118,Service activation,2030-05-06,
-TX-P020,Subgrant agreement signed,2026-05-18,2026-05-23
-TX-P020,Environmental (NEPA) clearance,2026-09-11,2026-09-01
-TX-P020,BABA documentation,2026-11-09,2026-11-14
-TX-P020,Permits approved,2027-02-04,2027-01-21
-TX-P020,25% construction,2028-05-31,2028-05-31
-TX-P020,50% construction,2028-10-31,2028-10-31
-TX-P020,75% construction,2029-02-28,2029-02-28
-TX-P020,100% construction,2030-04-30,
-TX-P020,Service activation,2030-05-18,
-TX-P045,Subgrant agreement signed,2026-05-07,2026-05-08
-TX-P045,Environmental (NEPA) clearance,2026-08-31,2026-08-23
-TX-P045,BABA documentation,2026-10-29,2026-10-21
-TX-P045,Permits approved,2027-01-24,2027-01-12
-TX-P045,25% construction,2028-05-31,2028-05-31
-TX-P045,50% construction,2028-09-30,2028-09-30
-TX-P045,75% construction,2029-02-28,2029-02-28
-TX-P045,100% construction,2030-03-31,
-TX-P045,Service activation,2030-05-07,
-TX-P081,Subgrant agreement signed,2026-07-21,2026-07-30
-TX-P081,Environmental (NEPA) clearance,2026-11-14,2026-11-20
-TX-P081,BABA documentation,2027-01-12,2027-01-06
-TX-P081,Permits approved,2027-04-09,2027-03-26
-TX-P081,25% construction,2028-07-31,2028-07-31
-TX-P081,50% construction,2028-12-31,2028-12-31
-TX-P081,75% construction,2029-04-30,
-TX-P081,100% construction,2030-06-30,
-TX-P081,Service activation,2030-07-21,
-TX-P104,Subgrant agreement signed,2026-04-11,2026-04-13
-TX-P104,Environmental (NEPA) clearance,2026-08-05,2026-08-10
-TX-P104,BABA documentation,2026-10-03,2026-09-24
-TX-P104,Permits approved,2026-12-29,2027-01-08
-TX-P104,25% construction,2028-04-30,2028-03-31
-TX-P104,50% construction,2028-08-31,2028-08-31
-TX-P104,75% construction,2029-01-31,2029-01-31
-TX-P104,100% construction,2030-02-28,
-TX-P104,Service activation,2030-04-11,
-TX-P079,Subgrant agreement signed,2026-07-13,2026-07-16
-TX-P079,Environmental (NEPA) clearance,2026-11-06,2026-11-03
-TX-P079,BABA documentation,2027-01-04,2026-12-28
-TX-P079,Permits approved,2027-04-01,2027-03-23
-TX-P079,25% construction,2028-07-31,2028-07-31
-TX-P079,50% construction,2028-11-30,2028-11-30
-TX-P079,75% construction,2029-04-30,
-TX-P079,100% construction,2030-05-31,
-TX-P079,Service activation,2030-07-13,
-TX-P024,Subgrant agreement signed,2026-07-16,2026-07-17
-TX-P024,Environmental (NEPA) clearance,2026-11-09,2026-11-09
-TX-P024,BABA documentation,2027-01-07,2026-12-30
-TX-P024,Permits approved,2027-04-04,2027-04-12
-TX-P024,25% construction,2028-07-31,2028-07-31
-TX-P024,50% construction,2028-12-31,2028-11-30
-TX-P024,75% construction,2029-04-30,
-TX-P024,100% construction,2030-06-30,
-TX-P024,Service activation,2030-07-16,
-TX-P015,Subgrant agreement signed,2026-08-06,2026-08-09
-TX-P015,Environmental (NEPA) clearance,2026-11-30,2026-12-05
-TX-P015,BABA documentation,2027-01-28,2027-01-29
-TX-P015,Permits approved,2027-04-25,2027-05-03
-TX-P015,25% construction,2028-08-31,2028-08-31
-TX-P015,50% construction,2028-12-31,2029-01-31
-TX-P015,75% construction,2029-05-31,
-TX-P015,100% construction,2030-06-30,
-TX-P015,Service activation,2030-08-06,
-TX-P095,Subgrant agreement signed,2026-08-11,2026-08-16
-TX-P095,Environmental (NEPA) clearance,2026-12-05,2026-12-05
-TX-P095,BABA documentation,2027-02-02,2027-01-28
-TX-P095,Permits approved,2027-04-30,2027-05-09
-TX-P095,25% construction,2028-08-31,2028-07-31
-TX-P095,50% construction,2028-12-31,2028-12-31
-TX-P095,75% construction,2029-05-31,
-TX-P095,100% construction,2030-06-30,
-TX-P095,Service activation,2030-08-11,
-TX-P003,Subgrant agreement signed,2026-05-08,2026-05-15
-TX-P003,Environmental (NEPA) clearance,2026-09-01,2026-09-08
-TX-P003,BABA documentation,2026-10-30,2026-10-25
-TX-P003,Permits approved,2027-01-25,2027-01-20
-TX-P003,25% construction,2028-05-31,2028-04-30
-TX-P003,50% construction,2028-09-30,2028-09-30
-TX-P003,75% construction,2029-02-28,2029-02-28
-TX-P003,100% construction,2030-03-31,
-TX-P003,Service activation,2030-05-08,
-TX-P087,Subgrant agreement signed,2026-07-23,2026-07-24
-TX-P087,Environmental (NEPA) clearance,2026-11-16,2026-11-25
-TX-P087,BABA documentation,2027-01-14,2027-01-21
-TX-P087,Permits approved,2027-04-11,2027-04-15
-TX-P087,25% construction,2028-07-31,2028-07-31
-TX-P087,50% construction,2028-12-31,2028-12-31
-TX-P087,75% construction,2029-05-31,
-TX-P087,100% construction,2030-06-30,
-TX-P087,Service activation,2030-07-23,
-TX-P025,Subgrant agreement signed,2026-04-15,2026-04-22
-TX-P025,Environmental (NEPA) clearance,2026-08-09,2026-08-19
-TX-P025,BABA documentation,2026-10-07,2026-09-23
-TX-P025,Permits approved,2027-01-02,2026-12-20
-TX-P025,25% construction,2028-04-30,2028-04-30
-TX-P025,50% construction,2028-09-30,2028-08-31
-TX-P025,75% construction,2029-01-31,2029-01-31
-TX-P025,100% construction,2030-02-28,
-TX-P025,Service activation,2030-04-15,
-TX-P080,Subgrant agreement signed,2026-04-27,2026-04-30
-TX-P080,Environmental (NEPA) clearance,2026-08-21,2026-09-01
-TX-P080,BABA documentation,2026-10-19,2026-10-10
-TX-P080,Permits approved,2027-01-14,2027-01-15
-TX-P080,25% construction,2028-04-30,2028-04-30
-TX-P080,50% construction,2028-09-30,2028-09-30
-TX-P080,75% construction,2029-02-28,2029-01-31
-TX-P080,100% construction,2030-03-31,
-TX-P080,Service activation,2030-04-27,
-TX-P058,Subgrant agreement signed,2026-08-20,2026-08-28
-TX-P058,Environmental (NEPA) clearance,2026-12-14,2026-12-19
-TX-P058,BABA documentation,2027-02-11,2027-02-03
-TX-P058,Permits approved,2027-05-09,2027-04-28
-TX-P058,25% construction,2028-08-31,2028-08-31
-TX-P058,50% construction,2029-01-31,2029-01-31
-TX-P058,75% construction,2029-05-31,
-TX-P058,100% construction,2030-07-31,
-TX-P058,Service activation,2030-08-20,
-TX-P039,Subgrant agreement signed,2026-05-20,2026-05-21
-TX-P039,Environmental (NEPA) clearance,2026-09-13,2026-11-26
-TX-P039,BABA documentation,2026-11-11,2027-02-05
-TX-P039,Permits approved,2027-02-06,2027-03-16
-TX-P039,25% construction,2028-05-31,2028-06-30
-TX-P039,50% construction,2028-10-31,2028-11-30
-TX-P039,75% construction,2029-02-28,
-TX-P039,100% construction,2030-04-30,
-TX-P039,Service activation,2030-05-20,
-TX-P088,Subgrant agreement signed,2026-05-23,2026-05-23
-TX-P088,Environmental (NEPA) clearance,2026-09-16,2026-09-15
-TX-P088,BABA documentation,2026-11-14,2026-11-22
-TX-P088,Permits approved,2027-02-09,2027-02-16
-TX-P088,25% construction,2028-05-31,2028-05-31
-TX-P088,50% construction,2028-10-31,2028-10-31
-TX-P088,75% construction,2029-02-28,2029-02-28
-TX-P088,100% construction,2030-04-30,
-TX-P088,Service activation,2030-05-23,
-TX-P132,Subgrant agreement signed,2026-07-18,2026-07-25
-TX-P132,Environmental (NEPA) clearance,2026-11-11,2026-11-15
-TX-P132,BABA documentation,2027-01-09,2027-01-06
-TX-P132,Permits approved,2027-04-06,2027-04-13
-TX-P132,25% construction,2028-07-31,2028-07-31
-TX-P132,50% construction,2028-12-31,2028-12-31
-TX-P132,75% construction,2029-04-30,
-TX-P132,100% construction,2030-06-30,
-TX-P132,Service activation,2030-07-18,
-TX-P063,Subgrant agreement signed,2026-06-14,2026-06-23
-TX-P063,Environmental (NEPA) clearance,2026-10-08,2026-09-30
-TX-P063,BABA documentation,2026-12-06,2026-11-27
-TX-P063,Permits approved,2027-03-03,2027-02-19
-TX-P063,25% construction,2028-06-30,2028-06-30
-TX-P063,50% construction,2028-11-30,2028-10-31
-TX-P063,75% construction,2029-03-31,2029-03-31
-TX-P063,100% construction,2030-05-31,
-TX-P063,Service activation,2030-06-14,
-TX-P120,Subgrant agreement signed,2026-07-26,2026-07-27
-TX-P120,Environmental (NEPA) clearance,2026-11-19,2027-01-24
-TX-P120,BABA documentation,2027-01-17,2027-03-28
-TX-P120,Permits approved,2027-04-14,2027-05-24
-TX-P120,25% construction,2028-07-31,2028-08-31
-TX-P120,50% construction,2028-12-31,2029-03-31
-TX-P120,75% construction,2029-05-31,
-TX-P120,100% construction,2030-06-30,
-TX-P120,Service activation,2030-07-26,
-TX-P035,Subgrant agreement signed,2026-09-13,2026-09-15
-TX-P035,Environmental (NEPA) clearance,2027-01-07,2026-12-30
-TX-P035,BABA documentation,2027-03-07,2027-02-22
-TX-P035,Permits approved,2027-06-02,2027-06-10
-TX-P035,25% construction,2028-09-30,2028-09-30
-TX-P035,50% construction,2029-01-31,2029-01-31
-TX-P035,75% construction,2029-06-30,
-TX-P035,100% construction,2030-08-31,
-TX-P035,Service activation,2030-09-13,
-TX-P082,Subgrant agreement signed,2026-06-04,2026-06-13
-TX-P082,Environmental (NEPA) clearance,2026-09-28,2026-12-22
-TX-P082,BABA documentation,2026-11-26,2027-01-25
-TX-P082,Permits approved,2027-02-21,2027-03-30
-TX-P082,25% construction,2028-05-31,2028-06-30
-TX-P082,50% construction,2028-10-31,2028-12-31
-TX-P082,75% construction,2029-03-31,
-TX-P082,100% construction,2030-04-30,
-TX-P082,Service activation,2030-06-04,
-TX-P091,Subgrant agreement signed,2026-07-22,2026-07-24
-TX-P091,Environmental (NEPA) clearance,2026-11-15,2026-11-06
-TX-P091,BABA documentation,2027-01-13,2027-01-07
-TX-P091,Permits approved,2027-04-10,2027-03-29
-TX-P091,25% construction,2028-07-31,2028-07-31
-TX-P091,50% construction,2028-12-31,2028-12-31
-TX-P091,75% construction,2029-05-31,
-TX-P091,100% construction,2030-06-30,
-TX-P091,Service activation,2030-07-22,
-TX-P036,Subgrant agreement signed,2026-08-15,2026-08-15
-TX-P036,Environmental (NEPA) clearance,2026-12-09,2026-12-17
-TX-P036,BABA documentation,2027-02-06,2027-02-16
-TX-P036,Permits approved,2027-05-04,2027-05-08
-TX-P036,25% construction,2028-08-31,2028-08-31
-TX-P036,50% construction,2029-01-31,2028-12-31
-TX-P036,75% construction,2029-05-31,
-TX-P036,100% construction,2030-07-31,
-TX-P036,Service activation,2030-08-15,
-TX-P140,Subgrant agreement signed,2026-06-21,2026-06-30
-TX-P140,Environmental (NEPA) clearance,2026-10-15,2026-12-25
-TX-P140,BABA documentation,2026-12-13,2027-01-09
-TX-P140,Permits approved,2027-03-10,2027-06-07
-TX-P140,25% construction,2028-06-30,2028-07-31
-TX-P140,50% construction,2028-11-30,2029-01-31
-TX-P140,75% construction,2029-04-30,
-TX-P140,100% construction,2030-05-31,
-TX-P140,Service activation,2030-06-21,
-TX-P014,Subgrant agreement signed,2026-06-27,2026-06-30
-TX-P014,Environmental (NEPA) clearance,2026-10-21,2026-10-19
-TX-P014,BABA documentation,2026-12-19,2026-12-18
-TX-P014,Permits approved,2027-03-16,2027-03-11
-TX-P014,25% construction,2028-06-30,2028-06-30
-TX-P014,50% construction,2028-11-30,2028-11-30
-TX-P014,75% construction,2029-04-30,2029-03-31
-TX-P014,100% construction,2030-05-31,
-TX-P014,Service activation,2030-06-27,
-TX-P092,Subgrant agreement signed,2026-06-10,2026-06-13
-TX-P092,Environmental (NEPA) clearance,2026-10-04,2026-12-05
-TX-P092,BABA documentation,2026-12-02,2027-01-29
-TX-P092,Permits approved,2027-02-27,2027-04-21
-TX-P092,25% construction,2028-06-30,2028-06-30
-TX-P092,50% construction,2028-10-31,2028-12-31
-TX-P092,75% construction,2029-03-31,
-TX-P092,100% construction,2030-04-30,
-TX-P092,Service activation,2030-06-10,
-TX-P057,Subgrant agreement signed,2026-05-23,2026-05-30
-TX-P057,Environmental (NEPA) clearance,2026-09-16,2026-09-04
-TX-P057,BABA documentation,2026-11-14,2026-11-06
-TX-P057,Permits approved,2027-02-09,2027-02-05
-TX-P057,25% construction,2028-05-31,2028-05-31
-TX-P057,50% construction,2028-10-31,2028-10-31
-TX-P057,75% construction,2029-02-28,2029-02-28
-TX-P057,100% construction,2030-04-30,
-TX-P057,Service activation,2030-05-23,
-TX-P135,Subgrant agreement signed,2026-08-10,2026-08-10
-TX-P135,Environmental (NEPA) clearance,2026-12-04,2027-01-21
-TX-P135,BABA documentation,2027-02-01,2027-03-03
-TX-P135,Permits approved,2027-04-29,2027-05-20
-TX-P135,25% construction,2028-08-31,2028-08-31
-TX-P135,50% construction,2028-12-31,2029-02-28
-TX-P135,75% construction,2029-05-31,
-TX-P135,100% construction,2030-06-30,
-TX-P135,Service activation,2030-08-10,
-TX-P102,Subgrant agreement signed,2026-07-01,2026-07-02
-TX-P102,Environmental (NEPA) clearance,2026-10-25,2026-11-30
-TX-P102,BABA documentation,2026-12-23,2027-02-27
-TX-P102,Permits approved,2027-03-20,2027-05-15
-TX-P102,25% construction,2028-06-30,2028-08-31
-TX-P102,50% construction,2028-11-30,2029-01-31
-TX-P102,75% construction,2029-04-30,
-TX-P102,100% construction,2030-05-31,
-TX-P102,Service activation,2030-07-01,
-TX-P031,Subgrant agreement signed,2026-06-03,2026-06-11
-TX-P031,Environmental (NEPA) clearance,2026-09-27,2026-09-25
-TX-P031,BABA documentation,2026-11-25,2026-11-22
-TX-P031,Permits approved,2027-02-20,2027-03-01
-TX-P031,25% construction,2028-05-31,2028-05-31
-TX-P031,50% construction,2028-10-31,2028-10-31
-TX-P031,75% construction,2029-03-31,2029-02-28
-TX-P031,100% construction,2030-04-30,
-TX-P031,Service activation,2030-06-03,
-TX-P137,Subgrant agreement signed,2026-06-15,2026-06-18
-TX-P137,Environmental (NEPA) clearance,2026-10-09,2026-10-04
-TX-P137,BABA documentation,2026-12-07,2026-12-18
-TX-P137,Permits approved,2027-03-04,2027-02-24
-TX-P137,25% construction,2028-06-30,2028-06-30
-TX-P137,50% construction,2028-11-30,2028-10-31
-TX-P137,75% construction,2029-03-31,2029-03-31
-TX-P137,100% construction,2030-05-31,
-TX-P137,Service activation,2030-06-15,
-TX-P004,Subgrant agreement signed,2026-07-05,2026-07-08
-TX-P004,Environmental (NEPA) clearance,2026-10-29,2026-11-08
-TX-P004,BABA documentation,2026-12-27,2027-01-06
-TX-P004,Permits approved,2027-03-24,2027-03-26
-TX-P004,25% construction,2028-06-30,2028-07-31
-TX-P004,50% construction,2028-11-30,2028-12-31
-TX-P004,75% construction,2029-04-30,
-TX-P004,100% construction,2030-05-31,
-TX-P004,Service activation,2030-07-05,
-TX-P072,Subgrant agreement signed,2026-07-24,2026-07-30
-TX-P072,Environmental (NEPA) clearance,2026-11-17,2026-11-20
-TX-P072,BABA documentation,2027-01-15,2027-01-09
-TX-P072,Permits approved,2027-04-12,2027-04-06
-TX-P072,25% construction,2028-07-31,2028-07-31
-TX-P072,50% construction,2028-12-31,2028-12-31
-TX-P072,75% construction,2029-05-31,
-TX-P072,100% construction,2030-06-30,
-TX-P072,Service activation,2030-07-24,
-TX-P047,Subgrant agreement signed,2026-04-10,2026-04-12
-TX-P047,Environmental (NEPA) clearance,2026-08-04,2026-07-22
-TX-P047,BABA documentation,2026-10-02,2026-09-27
-TX-P047,Permits approved,2026-12-28,2027-01-08
-TX-P047,25% construction,2028-04-30,2028-04-30
-TX-P047,50% construction,2028-08-31,2028-09-30
-TX-P047,75% construction,2029-01-31,2029-01-31
-TX-P047,100% construction,2030-02-28,
-TX-P047,Service activation,2030-04-10,
-TX-P052,Subgrant agreement signed,2026-04-08,2026-04-11
-TX-P052,Environmental (NEPA) clearance,2026-08-02,2026-07-31
-TX-P052,BABA documentation,2026-09-30,2026-10-10
-TX-P052,Permits approved,2026-12-26,2026-12-20
-TX-P052,25% construction,2028-04-30,2028-04-30
-TX-P052,50% construction,2028-08-31,2028-08-31
-TX-P052,75% construction,2029-01-31,2029-01-31
-TX-P052,100% construction,2030-02-28,
-TX-P052,Service activation,2030-04-08,
-TX-P049,Subgrant agreement signed,2026-07-13,2026-07-19
-TX-P049,Environmental (NEPA) clearance,2026-11-06,2026-10-31
-TX-P049,BABA documentation,2027-01-04,2027-01-11
-TX-P049,Permits approved,2027-04-01,2027-03-31
-TX-P049,25% construction,2028-07-31,2028-07-31
-TX-P049,50% construction,2028-11-30,2028-12-31
-TX-P049,75% construction,2029-04-30,
-TX-P049,100% construction,2030-05-31,
-TX-P049,Service activation,2030-07-13,
-TX-P149,Subgrant agreement signed,2026-07-09,2026-07-09
-TX-P149,Environmental (NEPA) clearance,2026-11-02,2026-10-21
-TX-P149,BABA documentation,2026-12-31,2027-01-04
-TX-P149,Permits approved,2027-03-28,2027-03-25
-TX-P149,25% construction,2028-07-31,2028-07-31
-TX-P149,50% construction,2028-11-30,2028-11-30
-TX-P149,75% construction,2029-04-30,
-TX-P149,100% construction,2030-05-31,
-TX-P149,Service activation,2030-07-09,
-TX-P011,Subgrant agreement signed,2026-05-23,2026-05-31
-TX-P011,Environmental (NEPA) clearance,2026-09-16,2026-09-11
-TX-P011,BABA documentation,2026-11-14,2026-11-24
-TX-P011,Permits approved,2027-02-09,2027-01-26
-TX-P011,25% construction,2028-05-31,2028-05-31
-TX-P011,50% construction,2028-10-31,2028-10-31
-TX-P011,75% construction,2029-02-28,2029-02-28
-TX-P011,100% construction,2030-04-30,
-TX-P011,Service activation,2030-05-23,
-TX-P028,Subgrant agreement signed,2026-07-13,2026-07-20
-TX-P028,Environmental (NEPA) clearance,2026-11-06,2027-01-12
-TX-P028,BABA documentation,2027-01-04,2027-03-29
-TX-P028,Permits approved,2027-04-01,2027-05-01
-TX-P028,25% construction,2028-07-31,2028-08-31
-TX-P028,50% construction,2028-11-30,2029-02-28
-TX-P028,75% construction,2029-04-30,
-TX-P028,100% construction,2030-05-31,
-TX-P028,Service activation,2030-07-13,
-TX-P147,Subgrant agreement signed,2026-04-07,2026-04-07
-TX-P147,Environmental (NEPA) clearance,2026-08-01,2026-07-26
-TX-P147,BABA documentation,2026-09-29,2026-09-28
-TX-P147,Permits approved,2026-12-25,2027-01-04
-TX-P147,25% construction,2028-04-30,2028-03-31
-TX-P147,50% construction,2028-08-31,2028-08-31
-TX-P147,75% construction,2029-01-31,2029-01-31
-TX-P147,100% construction,2030-02-28,
-TX-P147,Service activation,2030-04-07,
-TX-P144,Subgrant agreement signed,2026-06-28,2026-07-02
-TX-P144,Environmental (NEPA) clearance,2026-10-22,2026-10-09
-TX-P144,BABA documentation,2026-12-20,2026-12-06
-TX-P144,Permits approved,2027-03-17,2027-03-17
-TX-P144,25% construction,2028-06-30,2028-06-30
-TX-P144,50% construction,2028-11-30,2028-11-30
-TX-P144,75% construction,2029-04-30,
-TX-P144,100% construction,2030-05-31,
-TX-P144,Service activation,2030-06-28,
-TX-P032,Subgrant agreement signed,2026-07-13,2026-07-21
-TX-P032,Environmental (NEPA) clearance,2026-11-06,2026-11-30
-TX-P032,BABA documentation,2027-01-04,2027-02-26
-TX-P032,Permits approved,2027-04-01,2027-06-15
-TX-P032,25% construction,2028-07-31,2028-08-31
-TX-P032,50% construction,2028-11-30,2029-02-28
-TX-P032,75% construction,2029-04-30,
-TX-P032,100% construction,2030-05-31,
-TX-P032,Service activation,2030-07-13,
-TX-P134,Subgrant agreement signed,2026-04-29,2026-05-08
-TX-P134,Environmental (NEPA) clearance,2026-08-23,2026-10-16
-TX-P134,BABA documentation,2026-10-21,2026-12-02
-TX-P134,Permits approved,2027-01-16,2027-03-03
-TX-P134,25% construction,2028-04-30,2028-05-31
-TX-P134,50% construction,2028-09-30,2028-12-31
-TX-P134,75% construction,2029-02-28,
-TX-P134,100% construction,2030-03-31,
-TX-P134,Service activation,2030-04-29,
-TX-P098,Subgrant agreement signed,2026-04-02,2026-04-06
-TX-P098,Environmental (NEPA) clearance,2026-07-27,2026-09-24
-TX-P098,BABA documentation,2026-09-24,2026-11-23
-TX-P098,Permits approved,2026-12-20,2027-03-16
-TX-P098,25% construction,2028-03-31,2028-04-30
-TX-P098,50% construction,2028-08-31,2028-10-31
-TX-P098,75% construction,2029-01-31,
-TX-P098,100% construction,2030-02-28,
-TX-P098,Service activation,2030-04-02,
-TX-P012,Subgrant agreement signed,2026-04-17,2026-04-20
-TX-P012,Environmental (NEPA) clearance,2026-08-11,2026-08-02
-TX-P012,BABA documentation,2026-10-09,2026-10-04
-TX-P012,Permits approved,2027-01-04,2026-12-24
-TX-P012,25% construction,2028-04-30,2028-04-30
-TX-P012,50% construction,2028-09-30,2028-09-30
-TX-P012,75% construction,2029-01-31,2029-02-28
-TX-P012,100% construction,2030-03-31,
-TX-P012,Service activation,2030-04-17,
-TX-P125,Subgrant agreement signed,2026-05-09,2026-05-10
-TX-P125,Environmental (NEPA) clearance,2026-09-02,2026-09-07
-TX-P125,BABA documentation,2026-10-31,2026-11-08
-TX-P125,Permits approved,2027-01-26,2027-01-27
-TX-P125,25% construction,2028-05-31,2028-05-31
-TX-P125,50% construction,2028-09-30,2028-09-30
-TX-P125,75% construction,2029-02-28,2029-02-28
-TX-P125,100% construction,2030-03-31,
-TX-P125,Service activation,2030-05-09,
-TX-P085,Subgrant agreement signed,2026-08-16,2026-08-18
-TX-P085,Environmental (NEPA) clearance,2026-12-10,2027-02-19
-TX-P085,BABA documentation,2027-02-07,2027-04-13
-TX-P085,Permits approved,2027-05-05,2027-07-13
-TX-P085,25% construction,2028-08-31,2028-09-30
-TX-P085,50% construction,2029-01-31,
-TX-P085,75% construction,2029-05-31,
-TX-P085,100% construction,2030-07-31,
-TX-P085,Service activation,2030-08-16,
-TX-P119,Subgrant agreement signed,2026-05-30,2026-05-30
-TX-P119,Environmental (NEPA) clearance,2026-09-23,2026-09-23
-TX-P119,BABA documentation,2026-11-21,2026-11-08
-TX-P119,Permits approved,2027-02-16,2027-02-21
-TX-P119,25% construction,2028-05-31,2028-05-31
-TX-P119,50% construction,2028-10-31,2028-10-31
-TX-P119,75% construction,2029-03-31,2029-03-31
-TX-P119,100% construction,2030-04-30,
-TX-P119,Service activation,2030-05-30,
-TX-P017,Subgrant agreement signed,2026-08-19,2026-08-27
-TX-P017,Environmental (NEPA) clearance,2026-12-13,2027-07-02
-TX-P017,BABA documentation,2027-02-10,2027-08-07
-TX-P017,Permits approved,2027-05-08,2027-12-29
-TX-P017,25% construction,2028-08-31,2028-11-30
-TX-P017,50% construction,2029-01-31,
-TX-P017,75% construction,2029-05-31,
-TX-P017,100% construction,2030-07-31,
-TX-P017,Service activation,2030-08-19,
-TX-P126,Subgrant agreement signed,2026-04-12,2026-04-16
-TX-P126,Environmental (NEPA) clearance,2026-08-06,2026-07-30
-TX-P126,BABA documentation,2026-10-04,2026-09-28
-TX-P126,Permits approved,2026-12-30,2027-01-09
-TX-P126,25% construction,2028-04-30,2028-04-30
-TX-P126,50% construction,2028-08-31,2028-09-30
-TX-P126,75% construction,2029-01-31,2029-01-31
-TX-P126,100% construction,2030-02-28,
-TX-P126,Service activation,2030-04-12,
-TX-P016,Subgrant agreement signed,2026-07-26,2026-07-28
-TX-P016,Environmental (NEPA) clearance,2026-11-19,2026-11-11
-TX-P016,BABA documentation,2027-01-17,2027-01-16
-TX-P016,Permits approved,2027-04-14,2027-04-21
-TX-P016,25% construction,2028-07-31,2028-07-31
-TX-P016,50% construction,2028-12-31,2028-12-31
-TX-P016,75% construction,2029-05-31,
-TX-P016,100% construction,2030-06-30,
-TX-P016,Service activation,2030-07-26,
-TX-P040,Subgrant agreement signed,2026-09-01,2026-09-03
-TX-P040,Environmental (NEPA) clearance,2026-12-26,2026-12-24
-TX-P040,BABA documentation,2027-02-23,2027-02-15
-TX-P040,Permits approved,2027-05-21,2027-05-31
-TX-P040,25% construction,2028-08-31,2028-09-30
-TX-P040,50% construction,2029-01-31,2029-01-31
-TX-P040,75% construction,2029-06-30,
-TX-P040,100% construction,2030-07-31,
-TX-P040,Service activation,2030-09-01,
-TX-P113,Subgrant agreement signed,2026-05-01,2026-05-01
-TX-P113,Environmental (NEPA) clearance,2026-08-25,2026-09-02
-TX-P113,BABA documentation,2026-10-23,2026-10-23
-TX-P113,Permits approved,2027-01-18,2027-01-26
-TX-P113,25% construction,2028-04-30,2028-04-30
-TX-P113,50% construction,2028-09-30,2028-09-30
-TX-P113,75% construction,2029-02-28,2029-02-28
-TX-P113,100% construction,2030-03-31,
-TX-P113,Service activation,2030-05-01,
-TX-P022,Subgrant agreement signed,2026-07-13,2026-07-18
-TX-P022,Environmental (NEPA) clearance,2026-11-06,2026-12-06
-TX-P022,BABA documentation,2027-01-04,2027-02-12
-TX-P022,Permits approved,2027-04-01,2027-05-29
-TX-P022,25% construction,2028-07-31,2028-08-31
-TX-P022,50% construction,2028-11-30,2029-02-28
-TX-P022,75% construction,2029-04-30,
-TX-P022,100% construction,2030-05-31,
-TX-P022,Service activation,2030-07-13,
-TX-P030,Subgrant agreement signed,2026-05-18,2026-05-20
-TX-P030,Environmental (NEPA) clearance,2026-09-11,2026-11-29
-TX-P030,BABA documentation,2026-11-09,2026-12-03
-TX-P030,Permits approved,2027-02-04,2027-04-29
-TX-P030,25% construction,2028-05-31,2028-06-30
-TX-P030,50% construction,2028-10-31,2028-12-31
-TX-P030,75% construction,2029-02-28,
-TX-P030,100% construction,2030-04-30,
-TX-P030,Service activation,2030-05-18,
-TX-P071,Subgrant agreement signed,2026-05-08,2026-05-16
-TX-P071,Environmental (NEPA) clearance,2026-09-01,2026-08-26
-TX-P071,BABA documentation,2026-10-30,2026-10-18
-TX-P071,Permits approved,2027-01-25,2027-01-21
-TX-P071,25% construction,2028-05-31,2028-05-31
-TX-P071,50% construction,2028-09-30,2028-09-30
-TX-P071,75% construction,2029-02-28,2029-01-31
-TX-P071,100% construction,2030-03-31,
-TX-P071,Service activation,2030-05-08,
-TX-P146,Subgrant agreement signed,2026-05-15,2026-05-15
-TX-P146,Environmental (NEPA) clearance,2026-09-08,2026-09-18
-TX-P146,BABA documentation,2026-11-06,2026-11-12
-TX-P146,Permits approved,2027-02-01,2027-01-31
-TX-P146,25% construction,2028-05-31,2028-05-31
-TX-P146,50% construction,2028-10-31,2028-09-30
-TX-P146,75% construction,2029-02-28,2029-02-28
-TX-P146,100% construction,2030-04-30,
-TX-P146,Service activation,2030-05-15,
-TX-P108,Subgrant agreement signed,2026-06-16,2026-06-19
-TX-P108,Environmental (NEPA) clearance,2026-10-10,2026-11-08
-TX-P108,BABA documentation,2026-12-08,2027-02-20
-TX-P108,Permits approved,2027-03-05,2027-04-09
-TX-P108,25% construction,2028-06-30,2028-07-31
-TX-P108,50% construction,2028-11-30,2028-12-31
-TX-P108,75% construction,2029-03-31,
-TX-P108,100% construction,2030-05-31,
-TX-P108,Service activation,2030-06-16,
-TX-P142,Subgrant agreement signed,2026-06-03,2026-06-06
-TX-P142,Environmental (NEPA) clearance,2026-09-27,2026-12-09
-TX-P142,BABA documentation,2026-11-25,2027-02-14
-TX-P142,Permits approved,2027-02-20,2027-04-20
-TX-P142,25% construction,2028-05-31,2028-06-30
-TX-P142,50% construction,2028-10-31,2028-12-31
-TX-P142,75% construction,2029-03-31,
-TX-P142,100% construction,2030-04-30,
-TX-P142,Service activation,2030-06-03,
-TX-P130,Subgrant agreement signed,2026-06-07,2026-06-09
-TX-P130,Environmental (NEPA) clearance,2026-10-01,2026-09-22
-TX-P130,BABA documentation,2026-11-29,2026-11-18
-TX-P130,Permits approved,2027-02-24,2027-02-21
-TX-P130,25% construction,2028-06-30,2028-06-30
-TX-P130,50% construction,2028-10-31,2028-10-31
-TX-P130,75% construction,2029-03-31,2029-03-31
-TX-P130,100% construction,2030-04-30,
-TX-P130,Service activation,2030-06-07,
-TX-P037,Subgrant agreement signed,2026-05-13,2026-05-21
-TX-P037,Environmental (NEPA) clearance,2026-09-06,2026-08-26
-TX-P037,BABA documentation,2026-11-04,2026-11-06
-TX-P037,Permits approved,2027-01-30,2027-02-08
-TX-P037,25% construction,2028-05-31,2028-05-31
-TX-P037,50% construction,2028-09-30,2028-10-31
-TX-P037,75% construction,2029-02-28,2029-02-28
-TX-P037,100% construction,2030-03-31,
-TX-P037,Service activation,2030-05-13,
-TX-P074,Subgrant agreement signed,2026-09-30,2026-09-30
-TX-P074,Environmental (NEPA) clearance,2027-01-24,2027-01-20
-TX-P074,BABA documentation,2027-03-24,2027-03-20
-TX-P074,Permits approved,2027-06-19,2027-06-30
-TX-P074,25% construction,2028-09-30,2028-09-30
-TX-P074,50% construction,2029-02-28,2029-02-28
-TX-P074,75% construction,2029-07-31,
-TX-P074,100% construction,2030-08-31,
-TX-P074,Service activation,2030-09-30,
-TX-P009,Subgrant agreement signed,2026-06-23,2026-07-01
-TX-P009,Environmental (NEPA) clearance,2026-10-17,2026-10-25
-TX-P009,BABA documentation,2026-12-15,2026-12-16
-TX-P009,Permits approved,2027-03-12,2027-03-19
-TX-P009,25% construction,2028-06-30,2028-06-30
-TX-P009,50% construction,2028-11-30,2028-11-30
-TX-P009,75% construction,2029-04-30,2029-03-31
-TX-P009,100% construction,2030-05-31,
-TX-P009,Service activation,2030-06-23,
-TX-P007,Subgrant agreement signed,2026-08-29,2026-08-30
-TX-P007,Environmental (NEPA) clearance,2026-12-23,2026-12-23
-TX-P007,BABA documentation,2027-02-20,2027-02-21
-TX-P007,Permits approved,2027-05-18,2027-05-29
-TX-P007,25% construction,2028-08-31,2028-08-31
-TX-P007,50% construction,2029-01-31,2029-01-31
-TX-P007,75% construction,2029-06-30,
-TX-P007,100% construction,2030-07-31,
-TX-P007,Service activation,2030-08-29,
-TX-P056,Subgrant agreement signed,2026-05-08,2026-05-15
-TX-P056,Environmental (NEPA) clearance,2026-09-01,2026-08-18
-TX-P056,BABA documentation,2026-10-30,2026-10-31
-TX-P056,Permits approved,2027-01-25,2027-02-01
-TX-P056,25% construction,2028-05-31,2028-04-30
-TX-P056,50% construction,2028-09-30,2028-09-30
-TX-P056,75% construction,2029-02-28,2029-02-28
-TX-P056,100% construction,2030-03-31,
-TX-P056,Service activation,2030-05-08,
-TX-P083,Subgrant agreement signed,2026-04-11,2026-04-18
-TX-P083,Environmental (NEPA) clearance,2026-08-05,2026-07-30
-TX-P083,BABA documentation,2026-10-03,2026-10-05
-TX-P083,Permits approved,2026-12-29,2026-12-28
-TX-P083,25% construction,2028-04-30,2028-04-30
-TX-P083,50% construction,2028-08-31,2028-09-30
-TX-P083,75% construction,2029-01-31,2029-01-31
-TX-P083,100% construction,2030-02-28,
-TX-P083,Service activation,2030-04-11,
-TX-P138,Subgrant agreement signed,2026-07-24,2026-07-30
-TX-P138,Environmental (NEPA) clearance,2026-11-17,2026-11-14
-TX-P138,BABA documentation,2027-01-15,2027-01-21
-TX-P138,Permits approved,2027-04-12,2027-04-06
-TX-P138,25% construction,2028-07-31,2028-07-31
-TX-P138,50% construction,2028-12-31,2028-12-31
-TX-P138,75% construction,2029-05-31,
-TX-P138,100% construction,2030-06-30,
-TX-P138,Service activation,2030-07-24,
-TX-P026,Subgrant agreement signed,2026-08-17,2026-08-23
-TX-P026,Environmental (NEPA) clearance,2026-12-11,2026-12-09
-TX-P026,BABA documentation,2027-02-08,2027-01-27
-TX-P026,Permits approved,2027-05-06,2027-04-29
-TX-P026,25% construction,2028-08-31,2028-08-31
-TX-P026,50% construction,2029-01-31,2028-12-31
-TX-P026,75% construction,2029-05-31,
-TX-P026,100% construction,2030-07-31,
-TX-P026,Service activation,2030-08-17,
-TX-P041,Subgrant agreement signed,2026-07-19,2026-07-27
-TX-P041,Environmental (NEPA) clearance,2026-11-12,2026-10-29
-TX-P041,BABA documentation,2027-01-10,2027-01-19
-TX-P041,Permits approved,2027-04-07,2027-04-02
-TX-P041,25% construction,2028-07-31,2028-07-31
-TX-P041,50% construction,2028-12-31,2028-12-31
-TX-P041,75% construction,2029-04-30,
-TX-P041,100% construction,2030-06-30,
-TX-P041,Service activation,2030-07-19,
-TX-P002,Subgrant agreement signed,2026-08-16,2026-08-20
-TX-P002,Environmental (NEPA) clearance,2026-12-10,2026-12-15
-TX-P002,BABA documentation,2027-02-07,2027-02-02
-TX-P002,Permits approved,2027-05-05,2027-05-02
-TX-P002,25% construction,2028-08-31,2028-08-31
-TX-P002,50% construction,2029-01-31,2029-01-31
-TX-P002,75% construction,2029-05-31,
-TX-P002,100% construction,2030-07-31,
-TX-P002,Service activation,2030-08-16,
-TX-P005,Subgrant agreement signed,2026-07-14,2026-07-18
-TX-P005,Environmental (NEPA) clearance,2026-11-07,2026-12-23
-TX-P005,BABA documentation,2027-01-05,2027-02-07
-TX-P005,Permits approved,2027-04-02,2027-05-10
-TX-P005,25% construction,2028-07-31,2028-08-31
-TX-P005,50% construction,2028-11-30,2029-02-28
-TX-P005,75% construction,2029-04-30,
-TX-P005,100% construction,2030-06-30,
-TX-P005,Service activation,2030-07-14,
-TX-P075,Subgrant agreement signed,2026-06-20,2026-06-28
-TX-P075,Environmental (NEPA) clearance,2026-10-14,2026-10-11
-TX-P075,BABA documentation,2026-12-12,2026-12-11
-TX-P075,Permits approved,2027-03-09,2027-03-17
-TX-P075,25% construction,2028-06-30,2028-06-30
-TX-P075,50% construction,2028-11-30,2028-11-30
-TX-P075,75% construction,2029-03-31,
-TX-P075,100% construction,2030-05-31,
-TX-P075,Service activation,2030-06-20,
-TX-P078,Subgrant agreement signed,2026-06-20,2026-06-21
-TX-P078,Environmental (NEPA) clearance,2026-10-14,2026-10-06
-TX-P078,BABA documentation,2026-12-12,2026-12-14
-TX-P078,Permits approved,2027-03-09,2027-03-09
-TX-P078,25% construction,2028-06-30,2028-06-30
-TX-P078,50% construction,2028-11-30,2028-10-31
-TX-P078,75% construction,2029-03-31,2029-03-31
-TX-P078,100% construction,2030-05-31,
-TX-P078,Service activation,2030-06-20,
-TX-P084,Subgrant agreement signed,2026-06-16,2026-06-25
-TX-P084,Environmental (NEPA) clearance,2026-10-10,2026-10-10
-TX-P084,BABA documentation,2026-12-08,2026-12-04
-TX-P084,Permits approved,2027-03-05,2027-03-06
-TX-P084,25% construction,2028-06-30,2028-06-30
-TX-P084,50% construction,2028-11-30,2028-11-30
-TX-P084,75% construction,2029-03-31,2029-03-31
-TX-P084,100% construction,2030-05-31,
-TX-P084,Service activation,2030-06-16,
-TX-P043,Subgrant agreement signed,2026-05-10,2026-05-13
-TX-P043,Environmental (NEPA) clearance,2026-09-03,2026-09-03
-TX-P043,BABA documentation,2026-11-01,2026-10-24
-TX-P043,Permits approved,2027-01-27,2027-02-01
-TX-P043,25% construction,2028-05-31,2028-04-30
-TX-P043,50% construction,2028-09-30,2028-09-30
-TX-P043,75% construction,2029-02-28,2029-02-28
-TX-P043,100% construction,2030-03-31,
-TX-P043,Service activation,2030-05-10,
-TX-P067,Subgrant agreement signed,2026-04-16,2026-04-22
-TX-P067,Environmental (NEPA) clearance,2026-08-10,2026-08-04
-TX-P067,BABA documentation,2026-10-08,2026-09-25
-TX-P067,Permits approved,2027-01-03,2027-01-06
-TX-P067,25% construction,2028-04-30,2028-04-30
-TX-P067,50% construction,2028-09-30,2028-09-30
-TX-P067,75% construction,2029-01-31,2029-02-28
-TX-P067,100% construction,2030-03-31,
-TX-P067,Service activation,2030-04-16,
-TX-P129,Subgrant agreement signed,2026-05-05,2026-05-13
-TX-P129,Environmental (NEPA) clearance,2026-08-29,2026-08-24
-TX-P129,BABA documentation,2026-10-27,2026-10-18
-TX-P129,Permits approved,2027-01-22,2027-01-27
-TX-P129,25% construction,2028-04-30,2028-05-31
-TX-P129,50% construction,2028-09-30,2028-09-30
-TX-P129,75% construction,2029-02-28,2029-02-28
-TX-P129,100% construction,2030-03-31,
-TX-P129,Service activation,2030-05-05,
-TX-P143,Subgrant agreement signed,2026-06-13,2026-06-17
-TX-P143,Environmental (NEPA) clearance,2026-10-07,2027-03-04
-TX-P143,BABA documentation,2026-12-05,2027-05-31
-TX-P143,Permits approved,2027-03-02,2027-06-04
-TX-P143,25% construction,2028-06-30,2028-08-31
-TX-P143,50% construction,2028-10-31,
-TX-P143,75% construction,2029-03-31,
-TX-P143,100% construction,2030-04-30,
-TX-P143,Service activation,2030-06-13,
-TX-P010,Subgrant agreement signed,2026-04-23,2026-04-30
-TX-P010,Environmental (NEPA) clearance,2026-08-17,2026-09-30
-TX-P010,BABA documentation,2026-10-15,2026-12-17
-TX-P010,Permits approved,2027-01-10,2027-03-08
-TX-P010,25% construction,2028-04-30,2028-05-31
-TX-P010,50% construction,2028-09-30,2028-10-31
-TX-P010,75% construction,2029-02-28,
-TX-P010,100% construction,2030-03-31,
-TX-P010,Service activation,2030-04-23,
-TX-P018,Subgrant agreement signed,2026-06-13,2026-06-16
-TX-P018,Environmental (NEPA) clearance,2026-10-07,2026-10-03
-TX-P018,BABA documentation,2026-12-05,2026-12-02
-TX-P018,Permits approved,2027-03-02,2027-03-09
-TX-P018,25% construction,2028-06-30,2028-06-30
-TX-P018,50% construction,2028-10-31,2028-10-31
-TX-P018,75% construction,2029-03-31,2029-03-31
-TX-P018,100% construction,2030-04-30,
-TX-P018,Service activation,2030-06-13,
-TX-P099,Subgrant agreement signed,2026-08-11,2026-08-16
-TX-P099,Environmental (NEPA) clearance,2026-12-05,2026-11-26
-TX-P099,BABA documentation,2027-02-02,2027-01-30
-TX-P099,Permits approved,2027-04-30,2027-04-22
-TX-P099,25% construction,2028-08-31,2028-08-31
-TX-P099,50% construction,2028-12-31,2028-12-31
-TX-P099,75% construction,2029-05-31,
-TX-P099,100% construction,2030-06-30,
-TX-P099,Service activation,2030-08-11,
-TX-P141,Subgrant agreement signed,2026-06-05,2026-06-10
-TX-P141,Environmental (NEPA) clearance,2026-09-29,2026-10-05
-TX-P141,BABA documentation,2026-11-27,2026-11-22
-TX-P141,Permits approved,2027-02-22,2027-02-24
-TX-P141,25% construction,2028-06-30,2028-05-31
-TX-P141,50% construction,2028-10-31,2028-10-31
-TX-P141,75% construction,2029-03-31,2029-02-28
-TX-P141,100% construction,2030-04-30,
-TX-P141,Service activation,2030-06-05,
-TX-P068,Subgrant agreement signed,2026-08-09,2026-08-14
-TX-P068,Environmental (NEPA) clearance,2026-12-03,2026-12-11
-TX-P068,BABA documentation,2027-01-31,2027-01-28
-TX-P068,Permits approved,2027-04-28,2027-05-05
-TX-P068,25% construction,2028-08-31,2028-07-31
-TX-P068,50% construction,2028-12-31,2028-12-31
-TX-P068,75% construction,2029-05-31,
-TX-P068,100% construction,2030-06-30,
-TX-P068,Service activation,2030-08-09,
-TX-P131,Subgrant agreement signed,2026-08-23,2026-08-30
-TX-P131,Environmental (NEPA) clearance,2026-12-17,2027-02-21
-TX-P131,BABA documentation,2027-02-14,2027-04-28
-TX-P131,Permits approved,2027-05-12,2027-08-02
-TX-P131,25% construction,2028-08-31,2028-09-30
-TX-P131,50% construction,2029-01-31,2029-03-31
-TX-P131,75% construction,2029-06-30,
-TX-P131,100% construction,2030-07-31,
-TX-P131,Service activation,2030-08-23,
-TX-P044,Subgrant agreement signed,2026-08-29,2026-09-07
-TX-P044,Environmental (NEPA) clearance,2026-12-23,2026-12-29
-TX-P044,BABA documentation,2027-02-20,2027-02-16
-TX-P044,Permits approved,2027-05-18,2027-05-25
-TX-P044,25% construction,2028-08-31,2028-08-31
-TX-P044,50% construction,2029-01-31,2029-01-31
-TX-P044,75% construction,2029-06-30,
-TX-P044,100% construction,2030-07-31,
-TX-P044,Service activation,2030-08-29,
-TX-P109,Subgrant agreement signed,2026-08-27,2026-08-29
-TX-P109,Environmental (NEPA) clearance,2026-12-21,2026-12-30
-TX-P109,BABA documentation,2027-02-18,2027-02-25
-TX-P109,Permits approved,2027-05-16,2027-05-09
-TX-P109,25% construction,2028-08-31,2028-08-31
-TX-P109,50% construction,2029-01-31,2029-01-31
-TX-P109,75% construction,2029-06-30,
-TX-P109,100% construction,2030-07-31,
-TX-P109,Service activation,2030-08-27,
-TX-P136,Subgrant agreement signed,2026-05-25,2026-05-26
-TX-P136,Environmental (NEPA) clearance,2026-09-18,2026-09-12
-TX-P136,BABA documentation,2026-11-16,2026-11-13
-TX-P136,Permits approved,2027-02-11,2027-02-13
-TX-P136,25% construction,2028-05-31,2028-05-31
-TX-P136,50% construction,2028-10-31,2028-10-31
-TX-P136,75% construction,2029-03-31,2029-02-28
-TX-P136,100% construction,2030-04-30,
-TX-P136,Service activation,2030-05-25,
-TX-P115,Subgrant agreement signed,2026-05-29,2026-06-03
-TX-P115,Environmental (NEPA) clearance,2026-09-22,2026-09-14
-TX-P115,BABA documentation,2026-11-20,2026-11-16
-TX-P115,Permits approved,2027-02-15,2027-02-03
-TX-P115,25% construction,2028-05-31,2028-05-31
-TX-P115,50% construction,2028-10-31,2028-10-31
-TX-P115,75% construction,2029-03-31,2029-02-28
-TX-P115,100% construction,2030-04-30,
-TX-P115,Service activation,2030-05-29,
-TX-P086,Subgrant agreement signed,2026-05-16,2026-05-19
-TX-P086,Environmental (NEPA) clearance,2026-09-09,2026-09-01
-TX-P086,BABA documentation,2026-11-07,2026-10-27
-TX-P086,Permits approved,2027-02-02,2027-02-05
-TX-P086,25% construction,2028-05-31,2028-05-31
-TX-P086,50% construction,2028-10-31,2028-10-31
-TX-P086,75% construction,2029-02-28,2029-02-28
-TX-P086,100% construction,2030-04-30,
-TX-P086,Service activation,2030-05-16,
-TX-P027,Subgrant agreement signed,2026-06-11,2026-06-13
-TX-P027,Environmental (NEPA) clearance,2026-10-05,2026-10-06
-TX-P027,BABA documentation,2026-12-03,2026-11-26
-TX-P027,Permits approved,2027-02-28,2027-02-26
-TX-P027,25% construction,2028-06-30,2028-06-30
-TX-P027,50% construction,2028-10-31,2028-10-31
-TX-P027,75% construction,2029-03-31,2029-03-31
-TX-P027,100% construction,2030-04-30,
-TX-P027,Service activation,2030-06-11,
-TX-P094,Subgrant agreement signed,2026-08-20,2026-08-27
-TX-P094,Environmental (NEPA) clearance,2026-12-14,2026-12-19
-TX-P094,BABA documentation,2027-02-11,2027-02-21
-TX-P094,Permits approved,2027-05-09,2027-04-29
-TX-P094,25% construction,2028-08-31,2028-08-31
-TX-P094,50% construction,2029-01-31,2029-01-31
-TX-P094,75% construction,2029-05-31,
-TX-P094,100% construction,2030-07-31,
-TX-P094,Service activation,2030-08-20,
-TX-P053,Subgrant agreement signed,2026-09-05,2026-09-12
-TX-P053,Environmental (NEPA) clearance,2026-12-30,2027-03-04
-TX-P053,BABA documentation,2027-02-27,2027-04-10
-TX-P053,Permits approved,2027-05-25,2027-07-29
-TX-P053,25% construction,2028-09-30,2028-09-30
-TX-P053,50% construction,2029-01-31,2029-03-31
-TX-P053,75% construction,2029-06-30,
-TX-P053,100% construction,2030-07-31,
-TX-P053,Service activation,2030-09-05,
-TX-P150,Subgrant agreement signed,2026-07-21,2026-07-23
-TX-P150,Environmental (NEPA) clearance,2026-11-14,2027-01-15
-TX-P150,BABA documentation,2027-01-12,2027-02-02
-TX-P150,Permits approved,2027-04-09,2027-06-30
-TX-P150,25% construction,2028-07-31,2028-08-31
-TX-P150,50% construction,2028-12-31,2029-01-31
-TX-P150,75% construction,2029-04-30,
-TX-P150,100% construction,2030-06-30,
-TX-P150,Service activation,2030-07-21,
-TX-P019,Subgrant agreement signed,2026-08-17,2026-08-26
-TX-P019,Environmental (NEPA) clearance,2026-12-11,2027-01-03
-TX-P019,BABA documentation,2027-02-08,2027-03-04
-TX-P019,Permits approved,2027-05-06,2027-07-18
-TX-P019,25% construction,2028-08-31,2028-09-30
-TX-P019,50% construction,2029-01-31,
-TX-P019,75% construction,2029-05-31,
-TX-P019,100% construction,2030-07-31,
-TX-P019,Service activation,2030-08-17,
-TX-P029,Subgrant agreement signed,2026-06-02,2026-06-04
-TX-P029,Environmental (NEPA) clearance,2026-09-26,2026-09-29
-TX-P029,BABA documentation,2026-11-24,2026-11-17
-TX-P029,Permits approved,2027-02-19,2027-02-20
-TX-P029,25% construction,2028-05-31,2028-05-31
-TX-P029,50% construction,2028-10-31,2028-10-31
-TX-P029,75% construction,2029-03-31,2029-03-31
-TX-P029,100% construction,2030-04-30,
-TX-P029,Service activation,2030-06-02,
-TX-P139,Subgrant agreement signed,2026-04-02,2026-04-07
-TX-P139,Environmental (NEPA) clearance,2026-07-27,2026-07-28
-TX-P139,BABA documentation,2026-09-24,2026-09-22
-TX-P139,Permits approved,2026-12-20,2026-12-26
-TX-P139,25% construction,2028-03-31,2028-03-31
-TX-P139,50% construction,2028-08-31,2028-08-31
-TX-P139,75% construction,2029-01-31,2028-12-31
-TX-P139,100% construction,2030-02-28,
-TX-P139,Service activation,2030-04-02,
-TX-P054,Subgrant agreement signed,2026-05-22,2026-05-28
-TX-P054,Environmental (NEPA) clearance,2026-09-15,2026-09-22
-TX-P054,BABA documentation,2026-11-13,2026-11-23
-TX-P054,Permits approved,2027-02-08,2027-02-08
-TX-P054,25% construction,2028-05-31,2028-05-31
-TX-P054,50% construction,2028-10-31,2028-10-31
-TX-P054,75% construction,2029-02-28,2029-02-28
-TX-P054,100% construction,2030-04-30,
-TX-P054,Service activation,2030-05-22,
-TX-P001,Subgrant agreement signed,2026-04-13,2026-04-16
-TX-P001,Environmental (NEPA) clearance,2026-08-07,2026-09-11
-TX-P001,BABA documentation,2026-10-05,2026-11-27
-TX-P001,Permits approved,2026-12-31,2027-02-27
-TX-P001,25% construction,2028-04-30,2028-05-31
-TX-P001,50% construction,2028-08-31,2028-10-31
-TX-P001,75% construction,2029-01-31,
-TX-P001,100% construction,2030-02-28,
-TX-P001,Service activation,2030-04-13,
-TX-P062,Subgrant agreement signed,2026-06-18,2026-06-26
-TX-P062,Environmental (NEPA) clearance,2026-10-12,2026-10-20
-TX-P062,BABA documentation,2026-12-10,2026-12-17
-TX-P062,Permits approved,2027-03-07,2027-03-04
-TX-P062,25% construction,2028-06-30,2028-06-30
-TX-P062,50% construction,2028-11-30,2028-10-31
-TX-P062,75% construction,2029-03-31,2029-03-31
-TX-P062,100% construction,2030-05-31,
-TX-P062,Service activation,2030-06-18,
-TX-P073,Subgrant agreement signed,2026-06-14,2026-06-20
-TX-P073,Environmental (NEPA) clearance,2026-10-08,2026-10-07
-TX-P073,BABA documentation,2026-12-06,2026-11-26
-TX-P073,Permits approved,2027-03-03,2027-02-18
-TX-P073,25% construction,2028-06-30,2028-06-30
-TX-P073,50% construction,2028-11-30,2028-10-31
-TX-P073,75% construction,2029-03-31,2029-03-31
-TX-P073,100% construction,2030-05-31,
-TX-P073,Service activation,2030-06-14,
-TX-P116,Subgrant agreement signed,2026-05-09,2026-05-12
-TX-P116,Environmental (NEPA) clearance,2026-09-02,2026-09-12
-TX-P116,BABA documentation,2026-10-31,2026-11-11
-TX-P116,Permits approved,2027-01-26,2027-01-12
-TX-P116,25% construction,2028-05-31,2028-05-31
-TX-P116,50% construction,2028-09-30,2028-09-30
-TX-P116,75% construction,2029-02-28,2029-02-28
-TX-P116,100% construction,2030-03-31,
-TX-P116,Service activation,2030-05-09,
-TX-P111,Subgrant agreement signed,2026-07-14,2026-07-20
-TX-P111,Environmental (NEPA) clearance,2026-11-07,2026-11-08
-TX-P111,BABA documentation,2027-01-05,2027-01-10
-TX-P111,Permits approved,2027-04-02,2027-03-19
-TX-P111,25% construction,2028-07-31,2028-07-31
-TX-P111,50% construction,2028-11-30,2028-12-31
-TX-P111,75% construction,2029-04-30,
-TX-P111,100% construction,2030-06-30,
-TX-P111,Service activation,2030-07-14,
-TX-P145,Subgrant agreement signed,2026-07-19,2026-07-22
-TX-P145,Environmental (NEPA) clearance,2026-11-12,2026-11-19
-TX-P145,BABA documentation,2027-01-10,2027-01-06
-TX-P145,Permits approved,2027-04-07,2027-04-16
-TX-P145,25% construction,2028-07-31,2028-07-31
-TX-P145,50% construction,2028-12-31,2028-12-31
-TX-P145,75% construction,2029-04-30,
-TX-P145,100% construction,2030-06-30,
-TX-P145,Service activation,2030-07-19,
-TX-P069,Subgrant agreement signed,2026-08-24,2026-09-02
-TX-P069,Environmental (NEPA) clearance,2026-12-18,2026-12-23
-TX-P069,BABA documentation,2027-02-15,2027-02-15
-TX-P069,Permits approved,2027-05-13,2027-05-14
-TX-P069,25% construction,2028-08-31,2028-08-31
-TX-P069,50% construction,2029-01-31,2029-01-31
-TX-P069,75% construction,2029-06-30,
-TX-P069,100% construction,2030-07-31,
-TX-P069,Service activation,2030-08-24,
-TX-P070,Subgrant agreement signed,2026-08-27,2026-08-31
-TX-P070,Environmental (NEPA) clearance,2026-12-21,2027-02-15
-TX-P070,BABA documentation,2027-02-18,2027-05-07
-TX-P070,Permits approved,2027-05-16,2027-06-06
-TX-P070,25% construction,2028-08-31,2028-09-30
-TX-P070,50% construction,2029-01-31,2029-03-31
-TX-P070,75% construction,2029-06-30,
-TX-P070,100% construction,2030-07-31,
-TX-P070,Service activation,2030-08-27,
-TX-P013,Subgrant agreement signed,2026-07-05,2026-07-11
-TX-P013,Environmental (NEPA) clearance,2026-10-29,2026-10-19
-TX-P013,BABA documentation,2026-12-27,2027-01-07
-TX-P013,Permits approved,2027-03-24,2027-03-26
-TX-P013,25% construction,2028-06-30,2028-07-31
-TX-P013,50% construction,2028-11-30,2028-11-30
-TX-P013,75% construction,2029-04-30,
-TX-P013,100% construction,2030-05-31,
-TX-P013,Service activation,2030-07-05,
-TX-P046,Subgrant agreement signed,2026-09-05,2026-09-14
-TX-P046,Environmental (NEPA) clearance,2026-12-30,2027-01-06
-TX-P046,BABA documentation,2027-02-27,2027-02-22
-TX-P046,Permits approved,2027-05-25,2027-05-23
-TX-P046,25% construction,2028-09-30,2028-09-30
-TX-P046,50% construction,2029-01-31,2029-01-31
-TX-P046,75% construction,2029-06-30,
-TX-P046,100% construction,2030-07-31,
-TX-P046,Service activation,2030-09-05,
-TX-P103,Subgrant agreement signed,2026-04-04,2026-04-11
-TX-P103,Environmental (NEPA) clearance,2026-07-29,2026-07-31
-TX-P103,BABA documentation,2026-09-26,2026-10-04
-TX-P103,Permits approved,2026-12-22,2026-12-08
-TX-P103,25% construction,2028-03-31,2028-03-31
-TX-P103,50% construction,2028-08-31,2028-08-31
-TX-P103,75% construction,2029-01-31,2029-01-31
-TX-P103,100% construction,2030-02-28,
-TX-P103,Service activation,2030-04-04,
-TX-P101,Subgrant agreement signed,2026-06-12,2026-06-12
-TX-P101,Environmental (NEPA) clearance,2026-10-06,2026-10-12
-TX-P101,BABA documentation,2026-12-04,2026-12-13
-TX-P101,Permits approved,2027-03-01,2027-02-18
-TX-P101,25% construction,2028-06-30,2028-06-30
-TX-P101,50% construction,2028-10-31,2028-10-31
-TX-P101,75% construction,2029-03-31,2029-03-31
-TX-P101,100% construction,2030-04-30,
-TX-P101,Service activation,2030-06-12,
-TX-P105,Subgrant agreement signed,2026-06-04,2026-06-04
-TX-P105,Environmental (NEPA) clearance,2026-09-28,2026-10-03
-TX-P105,BABA documentation,2026-11-26,2026-11-15
-TX-P105,Permits approved,2027-02-21,2027-02-10
-TX-P105,25% construction,2028-05-31,2028-05-31
-TX-P105,50% construction,2028-10-31,2028-10-31
-TX-P105,75% construction,2029-03-31,2029-03-31
-TX-P105,100% construction,2030-04-30,
-TX-P105,Service activation,2030-06-04,
-TX-P038,Subgrant agreement signed,2026-08-17,2026-08-25
-TX-P038,Environmental (NEPA) clearance,2026-12-11,2026-12-01
-TX-P038,BABA documentation,2027-02-08,2027-02-09
-TX-P038,Permits approved,2027-05-06,2027-05-13
-TX-P038,25% construction,2028-08-31,2028-08-31
-TX-P038,50% construction,2029-01-31,2029-01-31
-TX-P038,75% construction,2029-05-31,
-TX-P038,100% construction,2030-07-31,
-TX-P038,Service activation,2030-08-17,
-TX-P055,Subgrant agreement signed,2026-05-21,2026-05-28
-TX-P055,Environmental (NEPA) clearance,2026-09-14,2026-11-11
-TX-P055,BABA documentation,2026-11-12,2026-12-26
-TX-P055,Permits approved,2027-02-07,2027-04-14
-TX-P055,25% construction,2028-05-31,2028-06-30
-TX-P055,50% construction,2028-10-31,2028-11-30
-TX-P055,75% construction,2029-02-28,
-TX-P055,100% construction,2030-04-30,
-TX-P055,Service activation,2030-05-21,
-TX-P107,Subgrant agreement signed,2026-05-31,2026-06-09
-TX-P107,Environmental (NEPA) clearance,2026-09-24,2026-09-28
-TX-P107,BABA documentation,2026-11-22,2026-11-12
-TX-P107,Permits approved,2027-02-17,2027-02-24
-TX-P107,25% construction,2028-05-31,2028-05-31
-TX-P107,50% construction,2028-10-31,2028-10-31
-TX-P107,75% construction,2029-03-31,2029-02-28
-TX-P107,100% construction,2030-04-30,
-TX-P107,Service activation,2030-05-31,
-TX-P093,Subgrant agreement signed,2026-04-21,2026-04-26
-TX-P093,Environmental (NEPA) clearance,2026-08-15,2026-09-23
-TX-P093,BABA documentation,2026-10-13,2026-11-25
-TX-P093,Permits approved,2027-01-08,2027-02-18
-TX-P093,25% construction,2028-04-30,2028-05-31
-TX-P093,50% construction,2028-09-30,2028-11-30
-TX-P093,75% construction,2029-01-31,
-TX-P093,100% construction,2030-03-31,
-TX-P093,Service activation,2030-04-21,
-TX-P117,Subgrant agreement signed,2026-08-07,2026-08-15
-TX-P117,Environmental (NEPA) clearance,2026-12-01,2026-12-07
-TX-P117,BABA documentation,2027-01-29,2027-01-20
-TX-P117,Permits approved,2027-04-26,2027-04-17
-TX-P117,25% construction,2028-08-31,2028-07-31
-TX-P117,50% construction,2028-12-31,2028-12-31
-TX-P117,75% construction,2029-05-31,
-TX-P117,100% construction,2030-06-30,
-TX-P117,Service activation,2030-08-07,
-TX-P050,Subgrant agreement signed,2026-05-15,2026-05-18
-TX-P050,Environmental (NEPA) clearance,2026-09-08,2026-09-02
-TX-P050,BABA documentation,2026-11-06,2026-10-28
-TX-P050,Permits approved,2027-02-01,2027-02-04
-TX-P050,25% construction,2028-05-31,2028-05-31
-TX-P050,50% construction,2028-10-31,2028-10-31
-TX-P050,75% construction,2029-02-28,2029-03-31
-TX-P050,100% construction,2030-04-30,
-TX-P050,Service activation,2030-05-15,
-TX-P110,Subgrant agreement signed,2026-09-18,2026-09-25
-TX-P110,Environmental (NEPA) clearance,2027-01-12,2027-01-02
-TX-P110,BABA documentation,2027-03-12,2027-03-20
-TX-P110,Permits approved,2027-06-07,2027-06-18
-TX-P110,25% construction,2028-09-30,2028-09-30
-TX-P110,50% construction,2029-02-28,2029-02-28
-TX-P110,75% construction,2029-06-30,
-TX-P110,100% construction,2030-08-31,
-TX-P110,Service activation,2030-09-18,
-TX-P090,Subgrant agreement signed,2026-08-10,2026-08-19
-TX-P090,Environmental (NEPA) clearance,2026-12-04,2026-12-11
-TX-P090,BABA documentation,2027-02-01,2027-02-07
-TX-P090,Permits approved,2027-04-29,2027-05-01
-TX-P090,25% construction,2028-08-31,2028-08-31
-TX-P090,50% construction,2028-12-31,2028-12-31
-TX-P090,75% construction,2029-05-31,
-TX-P090,100% construction,2030-06-30,
-TX-P090,Service activation,2030-08-10,
-TX-P122,Subgrant agreement signed,2026-05-13,2026-05-14
-TX-P122,Environmental (NEPA) clearance,2026-09-06,2026-10-22
-TX-P122,BABA documentation,2026-11-04,2027-01-17
-TX-P122,Permits approved,2027-01-30,2027-04-22
-TX-P122,25% construction,2028-05-31,2028-06-30
-TX-P122,50% construction,2028-09-30,2028-12-31
-TX-P122,75% construction,2029-02-28,
-TX-P122,100% construction,2030-03-31,
-TX-P122,Service activation,2030-05-13,
-TX-P106,Subgrant agreement signed,2026-08-19,2026-08-19
-TX-P106,Environmental (NEPA) clearance,2026-12-13,2026-12-13
-TX-P106,BABA documentation,2027-02-10,2027-02-07
-TX-P106,Permits approved,2027-05-08,2027-05-17
-TX-P106,25% construction,2028-08-31,2028-08-31
-TX-P106,50% construction,2029-01-31,2029-01-31
-TX-P106,75% construction,2029-05-31,
-TX-P106,100% construction,2030-07-31,
-TX-P106,Service activation,2030-08-19,
-TX-P051,Subgrant agreement signed,2026-07-01,2026-07-05
-TX-P051,Environmental (NEPA) clearance,2026-10-25,2026-10-18
-TX-P051,BABA documentation,2026-12-23,2026-12-20
-TX-P051,Permits approved,2027-03-20,2027-03-20
-TX-P051,25% construction,2028-06-30,2028-06-30
-TX-P051,50% construction,2028-11-30,2028-11-30
-TX-P051,75% construction,2029-04-30,
-TX-P051,100% construction,2030-05-31,
-TX-P051,Service activation,2030-07-01,
-TX-P123,Subgrant agreement signed,2026-08-16,2026-08-21
-TX-P123,Environmental (NEPA) clearance,2026-12-10,2026-12-10
-TX-P123,BABA documentation,2027-02-07,2027-01-31
-TX-P123,Permits approved,2027-05-05,2027-05-08
-TX-P123,25% construction,2028-08-31,2028-08-31
-TX-P123,50% construction,2029-01-31,2028-12-31
-TX-P123,75% construction,2029-05-31,
-TX-P123,100% construction,2030-07-31,
-TX-P123,Service activation,2030-08-16,
-TX-P121,Subgrant agreement signed,2026-08-05,2026-08-11
-TX-P121,Environmental (NEPA) clearance,2026-11-29,2026-11-18
-TX-P121,BABA documentation,2027-01-27,2027-02-07
-TX-P121,Permits approved,2027-04-24,2027-04-19
-TX-P121,25% construction,2028-08-31,2028-07-31
-TX-P121,50% construction,2028-12-31,2028-12-31
-TX-P121,75% construction,2029-05-31,
-TX-P121,100% construction,2030-06-30,
-TX-P121,Service activation,2030-08-05,
-TX-P061,Subgrant agreement signed,2026-09-18,2026-09-20
-TX-P061,Environmental (NEPA) clearance,2027-01-12,2027-01-07
-TX-P061,BABA documentation,2027-03-12,2027-03-04
-TX-P061,Permits approved,2027-06-07,2027-06-18
-TX-P061,25% construction,2028-09-30,2028-09-30
-TX-P061,50% construction,2029-02-28,2029-02-28
-TX-P061,75% construction,2029-06-30,
-TX-P061,100% construction,2030-08-31,
-TX-P061,Service activation,2030-09-18,
-TX-P065,Subgrant agreement signed,2026-06-02,2026-06-05
-TX-P065,Environmental (NEPA) clearance,2026-09-26,2026-09-24
-TX-P065,BABA documentation,2026-11-24,2026-11-24
-TX-P065,Permits approved,2027-02-19,2027-02-20
-TX-P065,25% construction,2028-05-31,2028-05-31
-TX-P065,50% construction,2028-10-31,2028-10-31
-TX-P065,75% construction,2029-03-31,2029-02-28
-TX-P065,100% construction,2030-04-30,
-TX-P065,Service activation,2030-06-02,
-TX-P112,Subgrant agreement signed,2026-05-02,2026-05-10
-TX-P112,Environmental (NEPA) clearance,2026-08-26,2026-09-04
-TX-P112,BABA documentation,2026-10-24,2026-10-20
-TX-P112,Permits approved,2027-01-19,2027-01-19
-TX-P112,25% construction,2028-04-30,2028-04-30
-TX-P112,50% construction,2028-09-30,2028-09-30
-TX-P112,75% construction,2029-02-28,2029-02-28
-TX-P112,100% construction,2030-03-31,
-TX-P112,Service activation,2030-05-02,
-TX-P097,Subgrant agreement signed,2026-06-27,2026-06-27
-TX-P097,Environmental (NEPA) clearance,2026-10-21,2026-10-13
-TX-P097,BABA documentation,2026-12-19,2026-12-18
-TX-P097,Permits approved,2027-03-16,2027-03-08
-TX-P097,25% construction,2028-06-30,2028-06-30
-TX-P097,50% construction,2028-11-30,2028-11-30
-TX-P097,75% construction,2029-04-30,
-TX-P097,100% construction,2030-05-31,
-TX-P097,Service activation,2030-06-27,
-TX-P089,Subgrant agreement signed,2026-04-13,2026-04-17
-TX-P089,Environmental (NEPA) clearance,2026-08-07,2026-08-13
-TX-P089,BABA documentation,2026-10-05,2026-10-02
-TX-P089,Permits approved,2026-12-31,2026-12-31
-TX-P089,25% construction,2028-04-30,2028-04-30
-TX-P089,50% construction,2028-08-31,2028-09-30
-TX-P089,75% construction,2029-01-31,2029-02-28
-TX-P089,100% construction,2030-02-28,
-TX-P089,Service activation,2030-04-13,
-TX-P034,Subgrant agreement signed,2026-08-25,2026-08-30
-TX-P034,Environmental (NEPA) clearance,2026-12-19,2027-03-06
-TX-P034,BABA documentation,2027-02-16,2027-05-15
-TX-P034,Permits approved,2027-05-14,2027-06-29
-TX-P034,25% construction,2028-08-31,2028-09-30
-TX-P034,50% construction,2029-01-31,
-TX-P034,75% construction,2029-06-30,
-TX-P034,100% construction,2030-07-31,
-TX-P034,Service activation,2030-08-25,
-TX-P064,Subgrant agreement signed,2026-04-23,2026-04-26
-TX-P064,Environmental (NEPA) clearance,2026-08-17,2026-08-24
-TX-P064,BABA documentation,2026-10-15,2026-10-26
-TX-P064,Permits approved,2027-01-10,2027-01-15
-TX-P064,25% construction,2028-04-30,2028-04-30
-TX-P064,50% construction,2028-09-30,2028-09-30
-TX-P064,75% construction,2029-02-28,2029-01-31
-TX-P064,100% construction,2030-03-31,
-TX-P064,Service activation,2030-04-23,
-TX-P048,Subgrant agreement signed,2026-07-20,2026-07-23
-TX-P048,Environmental (NEPA) clearance,2026-11-13,2026-11-10
-TX-P048,BABA documentation,2027-01-11,2026-12-28
-TX-P048,Permits approved,2027-04-08,2027-04-17
-TX-P048,25% construction,2028-07-31,2028-07-31
-TX-P048,50% construction,2028-12-31,2028-12-31
-TX-P048,75% construction,2029-04-30,
-TX-P048,100% construction,2030-06-30,
-TX-P048,Service activation,2030-07-20,
-TX-P060,Subgrant agreement signed,2026-09-19,2026-09-28
-TX-P060,Environmental (NEPA) clearance,2027-01-13,2027-01-13
-TX-P060,BABA documentation,2027-03-13,2027-03-04
-TX-P060,Permits approved,2027-06-08,2027-06-01
-TX-P060,25% construction,2028-09-30,2028-09-30
-TX-P060,50% construction,2029-02-28,2029-02-28
-TX-P060,75% construction,2029-06-30,
-TX-P060,100% construction,2030-08-31,
-TX-P060,Service activation,2030-09-19,
-TX-P096,Subgrant agreement signed,2026-07-15,2026-07-20
-TX-P096,Environmental (NEPA) clearance,2026-11-08,2026-11-19
-TX-P096,BABA documentation,2027-01-06,2027-01-08
-TX-P096,Permits approved,2027-04-03,2027-04-05
-TX-P096,25% construction,2028-07-31,2028-07-31
-TX-P096,50% construction,2028-12-31,2028-11-30
-TX-P096,75% construction,2029-04-30,
-TX-P096,100% construction,2030-06-30,
-TX-P096,Service activation,2030-07-15,
-TX-P033,Subgrant agreement signed,2026-07-14,2026-07-15
-TX-P033,Environmental (NEPA) clearance,2026-11-07,2026-11-11
-TX-P033,BABA documentation,2027-01-05,2027-01-10
-TX-P033,Permits approved,2027-04-02,2027-04-03
-TX-P033,25% construction,2028-07-31,2028-07-31
-TX-P033,50% construction,2028-11-30,2028-11-30
-TX-P033,75% construction,2029-04-30,
-TX-P033,100% construction,2030-06-30,
-TX-P033,Service activation,2030-07-14,
-TX-P008,Subgrant agreement signed,2026-05-06,2026-05-11
-TX-P008,Environmental (NEPA) clearance,2026-08-30,2026-08-22
-TX-P008,BABA documentation,2026-10-28,2026-10-21
-TX-P008,Permits approved,2027-01-23,2027-01-15
-TX-P008,25% construction,2028-05-31,2028-04-30
-TX-P008,50% construction,2028-09-30,2028-09-30
-TX-P008,75% construction,2029-02-28,2029-02-28
-TX-P008,100% construction,2030-03-31,
-TX-P008,Service activation,2030-05-06,
-TX-P021,Subgrant agreement signed,2026-07-02,2026-07-09
-TX-P021,Environmental (NEPA) clearance,2026-10-26,2026-12-29
-TX-P021,BABA documentation,2026-12-24,2027-01-30
-TX-P021,Permits approved,2027-03-21,2027-05-02
-TX-P021,25% construction,2028-06-30,2028-08-31
-TX-P021,50% construction,2028-11-30,2029-02-28
-TX-P021,75% construction,2029-04-30,
-TX-P021,100% construction,2030-05-31,
-TX-P021,Service activation,2030-07-02,
-TX-P077,Subgrant agreement signed,2026-05-19,2026-05-28
-TX-P077,Environmental (NEPA) clearance,2026-09-12,2026-09-17
-TX-P077,BABA documentation,2026-11-10,2026-11-10
-TX-P077,Permits approved,2027-02-05,2027-02-10
-TX-P077,25% construction,2028-05-31,2028-05-31
-TX-P077,50% construction,2028-10-31,2028-10-31
-TX-P077,75% construction,2029-02-28,2029-03-31
-TX-P077,100% construction,2030-04-30,
-TX-P077,Service activation,2030-05-19,
-TX-P066,Subgrant agreement signed,2026-07-04,2026-07-08
-TX-P066,Environmental (NEPA) clearance,2026-10-28,2026-10-21
-TX-P066,BABA documentation,2026-12-26,2026-12-25
-TX-P066,Permits approved,2027-03-23,2027-03-26
-TX-P066,25% construction,2028-06-30,2028-06-30
-TX-P066,50% construction,2028-11-30,2028-11-30
-TX-P066,75% construction,2029-04-30,
-TX-P066,100% construction,2030-05-31,
-TX-P066,Service activation,2030-07-04,
-TX-P127,Subgrant agreement signed,2026-05-27,2026-05-28
-TX-P127,Environmental (NEPA) clearance,2026-09-20,2026-09-20
-TX-P127,BABA documentation,2026-11-18,2026-11-15
-TX-P127,Permits approved,2027-02-13,2027-02-18
-TX-P127,25% construction,2028-05-31,2028-05-31
-TX-P127,50% construction,2028-10-31,2028-10-31
-TX-P127,75% construction,2029-03-31,2029-03-31
-TX-P127,100% construction,2030-04-30,
-TX-P127,Service activation,2030-05-27,
-NE-P001,Subgrant agreement signed,2026-03-04,2026-03-12
-NE-P001,Environmental (NEPA) clearance,2026-06-19,2026-06-19
-NE-P001,BABA documentation,2026-08-11,2026-08-13
-NE-P001,Permits approved,2026-10-30,2026-10-29
-NE-P001,25% construction,2028-01-31,2028-01-31
-NE-P001,50% construction,2028-05-31,2028-05-31
-NE-P001,75% construction,2028-09-30,2028-09-30
-NE-P001,100% construction,2029-09-30,
-NE-P001,Service activation,2029-11-01,
-NE-P056,Subgrant agreement signed,2026-03-04,2026-03-06
-NE-P056,Environmental (NEPA) clearance,2026-06-19,2026-06-29
-NE-P056,BABA documentation,2026-08-11,2026-08-05
-NE-P056,Permits approved,2026-10-30,2026-11-07
-NE-P056,25% construction,2028-01-31,2028-01-31
-NE-P056,50% construction,2028-05-31,2028-05-31
-NE-P056,75% construction,2028-09-30,2028-09-30
-NE-P056,100% construction,2029-09-30,
-NE-P056,Service activation,2029-11-01,
-NE-P102,Subgrant agreement signed,2026-03-04,2026-03-09
-NE-P102,Environmental (NEPA) clearance,2026-06-19,2026-06-22
-NE-P102,BABA documentation,2026-08-11,2026-07-30
-NE-P102,Permits approved,2026-10-30,2026-10-31
-NE-P102,25% construction,2028-01-31,2028-01-31
-NE-P102,50% construction,2028-05-31,2028-05-31
-NE-P102,75% construction,2028-09-30,2028-10-31
-NE-P102,100% construction,2029-09-30,
-NE-P102,Service activation,2029-11-01,
-NE-P137,Subgrant agreement signed,2026-03-04,2026-03-13
-NE-P137,Environmental (NEPA) clearance,2026-06-19,2026-06-19
-NE-P137,BABA documentation,2026-08-11,2026-08-13
-NE-P137,Permits approved,2026-10-30,2026-10-27
-NE-P137,25% construction,2028-01-31,2028-01-31
-NE-P137,50% construction,2028-05-31,2028-05-31
-NE-P137,75% construction,2028-09-30,2028-09-30
-NE-P137,100% construction,2029-09-30,
-NE-P137,Service activation,2029-11-01,
-NE-P052,Subgrant agreement signed,2026-03-04,2026-03-06
-NE-P052,Environmental (NEPA) clearance,2026-06-19,2026-06-29
-NE-P052,BABA documentation,2026-08-11,2026-08-12
-NE-P052,Permits approved,2026-10-30,2026-11-04
-NE-P052,25% construction,2028-01-31,2027-12-31
-NE-P052,50% construction,2028-05-31,2028-05-31
-NE-P052,75% construction,2028-09-30,2028-09-30
-NE-P052,100% construction,2029-09-30,
-NE-P052,Service activation,2029-11-01,
-NE-P041,Subgrant agreement signed,2026-03-04,2026-03-07
-NE-P041,Environmental (NEPA) clearance,2026-06-19,2026-06-23
-NE-P041,BABA documentation,2026-08-11,2026-08-04
-NE-P041,Permits approved,2026-10-30,2026-10-24
-NE-P041,25% construction,2028-01-31,2028-01-31
-NE-P041,50% construction,2028-05-31,2028-05-31
-NE-P041,75% construction,2028-09-30,2028-09-30
-NE-P041,100% construction,2029-09-30,
-NE-P041,Service activation,2029-11-01,
-NE-P086,Subgrant agreement signed,2026-03-04,2026-03-07
-NE-P086,Environmental (NEPA) clearance,2026-06-19,2026-09-13
-NE-P086,BABA documentation,2026-08-11,2026-10-29
-NE-P086,Permits approved,2026-10-30,2026-12-27
-NE-P086,25% construction,2028-01-31,2028-01-31
-NE-P086,50% construction,2028-05-31,2028-07-31
-NE-P086,75% construction,2028-09-30,
-NE-P086,100% construction,2029-09-30,
-NE-P086,Service activation,2029-11-01,
-NE-P007,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P007,Environmental (NEPA) clearance,2026-06-19,2026-06-24
-NE-P007,BABA documentation,2026-08-11,2026-08-15
-NE-P007,Permits approved,2026-10-30,2026-10-17
-NE-P007,25% construction,2028-01-31,2027-12-31
-NE-P007,50% construction,2028-05-31,2028-05-31
-NE-P007,75% construction,2028-09-30,2028-09-30
-NE-P007,100% construction,2029-09-30,
-NE-P007,Service activation,2029-11-01,
-NE-P037,Subgrant agreement signed,2026-03-04,2026-03-13
-NE-P037,Environmental (NEPA) clearance,2026-06-19,2026-07-09
-NE-P037,BABA documentation,2026-08-11,2026-09-06
-NE-P037,Permits approved,2026-10-30,2027-01-07
-NE-P037,25% construction,2028-01-31,2028-01-31
-NE-P037,50% construction,2028-05-31,2028-06-30
-NE-P037,75% construction,2028-09-30,2028-12-31
-NE-P037,100% construction,2029-09-30,
-NE-P037,Service activation,2029-11-01,
-NE-P021,Subgrant agreement signed,2026-03-04,2026-03-08
-NE-P021,Environmental (NEPA) clearance,2026-06-19,2026-06-07
-NE-P021,BABA documentation,2026-08-11,2026-08-10
-NE-P021,Permits approved,2026-10-30,2026-10-23
-NE-P021,25% construction,2028-01-31,2028-01-31
-NE-P021,50% construction,2028-05-31,2028-05-31
-NE-P021,75% construction,2028-09-30,2028-09-30
-NE-P021,100% construction,2029-09-30,
-NE-P021,Service activation,2029-11-01,
-NE-P032,Subgrant agreement signed,2026-03-04,2026-03-06
-NE-P032,Environmental (NEPA) clearance,2026-06-19,2026-06-09
-NE-P032,BABA documentation,2026-08-11,2026-07-28
-NE-P032,Permits approved,2026-10-30,2026-10-17
-NE-P032,25% construction,2028-01-31,2027-12-31
-NE-P032,50% construction,2028-05-31,2028-05-31
-NE-P032,75% construction,2028-09-30,2028-09-30
-NE-P032,100% construction,2029-09-30,
-NE-P032,Service activation,2029-11-01,
-NE-P130,Subgrant agreement signed,2026-03-04,2026-03-08
-NE-P130,Environmental (NEPA) clearance,2026-06-19,2026-06-11
-NE-P130,BABA documentation,2026-08-11,2026-08-07
-NE-P130,Permits approved,2026-10-30,2026-10-23
-NE-P130,25% construction,2028-01-31,2027-12-31
-NE-P130,50% construction,2028-05-31,2028-05-31
-NE-P130,75% construction,2028-09-30,2028-09-30
-NE-P130,100% construction,2029-09-30,
-NE-P130,Service activation,2029-11-01,
-NE-P061,Subgrant agreement signed,2026-03-04,2026-03-04
-NE-P061,Environmental (NEPA) clearance,2026-06-19,2026-08-10
-NE-P061,BABA documentation,2026-08-11,2026-10-15
-NE-P061,Permits approved,2026-10-30,2027-01-21
-NE-P061,25% construction,2028-01-31,2028-01-31
-NE-P061,50% construction,2028-05-31,2028-06-30
-NE-P061,75% construction,2028-09-30,2029-01-31
-NE-P061,100% construction,2029-09-30,
-NE-P061,Service activation,2029-11-01,
-NE-P098,Subgrant agreement signed,2026-03-04,2026-03-06
-NE-P098,Environmental (NEPA) clearance,2026-06-19,2026-06-06
-NE-P098,BABA documentation,2026-08-11,2026-08-22
-NE-P098,Permits approved,2026-10-30,2026-10-27
-NE-P098,25% construction,2028-01-31,2028-01-31
-NE-P098,50% construction,2028-05-31,2028-05-31
-NE-P098,75% construction,2028-09-30,2028-09-30
-NE-P098,100% construction,2029-09-30,
-NE-P098,Service activation,2029-11-01,
-NE-P002,Subgrant agreement signed,2026-03-04,2026-03-11
-NE-P002,Environmental (NEPA) clearance,2026-06-19,2026-08-02
-NE-P002,BABA documentation,2026-08-11,2026-10-09
-NE-P002,Permits approved,2026-10-30,2026-12-20
-NE-P002,25% construction,2028-01-31,2028-01-31
-NE-P002,50% construction,2028-05-31,2028-07-31
-NE-P002,75% construction,2028-09-30,
-NE-P002,100% construction,2029-09-30,
-NE-P002,Service activation,2029-11-01,
-NE-P080,Subgrant agreement signed,2026-03-04,2026-03-12
-NE-P080,Environmental (NEPA) clearance,2026-06-19,2026-06-18
-NE-P080,BABA documentation,2026-08-11,2026-08-11
-NE-P080,Permits approved,2026-10-30,2026-11-08
-NE-P080,25% construction,2028-01-31,2028-01-31
-NE-P080,50% construction,2028-05-31,2028-05-31
-NE-P080,75% construction,2028-09-30,2028-09-30
-NE-P080,100% construction,2029-09-30,
-NE-P080,Service activation,2029-11-01,
-NE-P073,Subgrant agreement signed,2026-03-04,2026-03-12
-NE-P073,Environmental (NEPA) clearance,2026-06-19,2026-08-20
-NE-P073,BABA documentation,2026-08-11,2026-10-19
-NE-P073,Permits approved,2026-10-30,2026-12-15
-NE-P073,25% construction,2028-01-31,2028-01-31
-NE-P073,50% construction,2028-05-31,2028-06-30
-NE-P073,75% construction,2028-09-30,2029-02-28
-NE-P073,100% construction,2029-09-30,
-NE-P073,Service activation,2029-11-01,
-NE-P136,Subgrant agreement signed,2026-03-04,2026-03-12
-NE-P136,Environmental (NEPA) clearance,2026-06-19,2026-06-07
-NE-P136,BABA documentation,2026-08-11,2026-08-16
-NE-P136,Permits approved,2026-10-30,2026-11-02
-NE-P136,25% construction,2028-01-31,2028-01-31
-NE-P136,50% construction,2028-05-31,2028-05-31
-NE-P136,75% construction,2028-09-30,2028-10-31
-NE-P136,100% construction,2029-09-30,
-NE-P136,Service activation,2029-11-01,
-NE-P082,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P082,Environmental (NEPA) clearance,2026-06-19,2026-06-21
-NE-P082,BABA documentation,2026-08-11,2026-08-12
-NE-P082,Permits approved,2026-10-30,2026-11-08
-NE-P082,25% construction,2028-01-31,2027-12-31
-NE-P082,50% construction,2028-05-31,2028-05-31
-NE-P082,75% construction,2028-09-30,2028-09-30
-NE-P082,100% construction,2029-09-30,
-NE-P082,Service activation,2029-11-01,
-NE-P058,Subgrant agreement signed,2026-03-04,2026-03-13
-NE-P058,Environmental (NEPA) clearance,2026-06-19,2026-07-14
-NE-P058,BABA documentation,2026-08-11,2026-09-30
-NE-P058,Permits approved,2026-10-30,2026-12-21
-NE-P058,25% construction,2028-01-31,2028-01-31
-NE-P058,50% construction,2028-05-31,2028-07-31
-NE-P058,75% construction,2028-09-30,
-NE-P058,100% construction,2029-09-30,
-NE-P058,Service activation,2029-11-01,
-NE-P095,Subgrant agreement signed,2026-03-04,2026-03-09
-NE-P095,Environmental (NEPA) clearance,2026-06-19,2026-06-14
-NE-P095,BABA documentation,2026-08-11,2026-08-03
-NE-P095,Permits approved,2026-10-30,2026-10-31
-NE-P095,25% construction,2028-01-31,2028-01-31
-NE-P095,50% construction,2028-05-31,2028-05-31
-NE-P095,75% construction,2028-09-30,2028-09-30
-NE-P095,100% construction,2029-09-30,
-NE-P095,Service activation,2029-11-01,
-NE-P101,Subgrant agreement signed,2026-03-04,2026-03-07
-NE-P101,Environmental (NEPA) clearance,2026-06-19,2026-08-02
-NE-P101,BABA documentation,2026-08-11,2026-10-19
-NE-P101,Permits approved,2026-10-30,2026-12-21
-NE-P101,25% construction,2028-01-31,2028-01-31
-NE-P101,50% construction,2028-05-31,2028-07-31
-NE-P101,75% construction,2028-09-30,
-NE-P101,100% construction,2029-09-30,
-NE-P101,Service activation,2029-11-01,
-NE-P011,Subgrant agreement signed,2026-03-04,2026-03-07
-NE-P011,Environmental (NEPA) clearance,2026-06-19,2026-06-09
-NE-P011,BABA documentation,2026-08-11,2026-08-12
-NE-P011,Permits approved,2026-10-30,2026-10-26
-NE-P011,25% construction,2028-01-31,2028-01-31
-NE-P011,50% construction,2028-05-31,2028-05-31
-NE-P011,75% construction,2028-09-30,2028-09-30
-NE-P011,100% construction,2029-09-30,
-NE-P011,Service activation,2029-11-01,
-NE-P140,Subgrant agreement signed,2026-03-04,2026-03-05
-NE-P140,Environmental (NEPA) clearance,2026-06-19,2026-06-29
-NE-P140,BABA documentation,2026-08-11,2026-08-15
-NE-P140,Permits approved,2026-10-30,2026-10-31
-NE-P140,25% construction,2028-01-31,2027-12-31
-NE-P140,50% construction,2028-05-31,2028-05-31
-NE-P140,75% construction,2028-09-30,2028-08-31
-NE-P140,100% construction,2029-09-30,
-NE-P140,Service activation,2029-11-01,
-NE-P016,Subgrant agreement signed,2026-03-04,2026-03-13
-NE-P016,Environmental (NEPA) clearance,2026-06-19,2026-06-29
-NE-P016,BABA documentation,2026-08-11,2026-08-15
-NE-P016,Permits approved,2026-10-30,2026-10-19
-NE-P016,25% construction,2028-01-31,2027-12-31
-NE-P016,50% construction,2028-05-31,2028-05-31
-NE-P016,75% construction,2028-09-30,2028-09-30
-NE-P016,100% construction,2029-09-30,
-NE-P016,Service activation,2029-11-01,
-NE-P047,Subgrant agreement signed,2026-03-04,2026-03-11
-NE-P047,Environmental (NEPA) clearance,2026-06-19,2026-06-10
-NE-P047,BABA documentation,2026-08-11,2026-08-19
-NE-P047,Permits approved,2026-10-30,2026-10-22
-NE-P047,25% construction,2028-01-31,2028-01-31
-NE-P047,50% construction,2028-05-31,2028-05-31
-NE-P047,75% construction,2028-09-30,2028-09-30
-NE-P047,100% construction,2029-09-30,
-NE-P047,Service activation,2029-11-01,
-NE-P020,Subgrant agreement signed,2026-03-04,2026-03-06
-NE-P020,Environmental (NEPA) clearance,2026-06-19,2026-06-20
-NE-P020,BABA documentation,2026-08-11,2026-08-12
-NE-P020,Permits approved,2026-10-30,2026-10-20
-NE-P020,25% construction,2028-01-31,2027-12-31
-NE-P020,50% construction,2028-05-31,2028-05-31
-NE-P020,75% construction,2028-09-30,2028-09-30
-NE-P020,100% construction,2029-09-30,
-NE-P020,Service activation,2029-11-01,
-NE-P060,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P060,Environmental (NEPA) clearance,2026-06-19,2026-06-20
-NE-P060,BABA documentation,2026-08-11,2026-08-14
-NE-P060,Permits approved,2026-10-30,2026-10-18
-NE-P060,25% construction,2028-01-31,2027-12-31
-NE-P060,50% construction,2028-05-31,2028-05-31
-NE-P060,75% construction,2028-09-30,2028-09-30
-NE-P060,100% construction,2029-09-30,
-NE-P060,Service activation,2029-11-01,
-NE-P100,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P100,Environmental (NEPA) clearance,2026-06-19,2026-06-30
-NE-P100,BABA documentation,2026-08-11,2026-08-07
-NE-P100,Permits approved,2026-10-30,2026-10-21
-NE-P100,25% construction,2028-01-31,2027-12-31
-NE-P100,50% construction,2028-05-31,2028-05-31
-NE-P100,75% construction,2028-09-30,2028-09-30
-NE-P100,100% construction,2029-09-30,
-NE-P100,Service activation,2029-11-01,
-NE-P004,Subgrant agreement signed,2026-03-04,2026-03-06
-NE-P004,Environmental (NEPA) clearance,2026-06-19,2026-06-19
-NE-P004,BABA documentation,2026-08-11,2026-08-10
-NE-P004,Permits approved,2026-10-30,2026-10-31
-NE-P004,25% construction,2028-01-31,2028-01-31
-NE-P004,50% construction,2028-05-31,2028-05-31
-NE-P004,75% construction,2028-09-30,2028-09-30
-NE-P004,100% construction,2029-09-30,
-NE-P004,Service activation,2029-11-01,
-NE-P022,Subgrant agreement signed,2026-03-04,2026-03-07
-NE-P022,Environmental (NEPA) clearance,2026-06-19,2026-06-11
-NE-P022,BABA documentation,2026-08-11,2026-07-29
-NE-P022,Permits approved,2026-10-30,2026-11-08
-NE-P022,25% construction,2028-01-31,2027-12-31
-NE-P022,50% construction,2028-05-31,2028-05-31
-NE-P022,75% construction,2028-09-30,2028-09-30
-NE-P022,100% construction,2029-09-30,
-NE-P022,Service activation,2029-11-01,
-NE-P139,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P139,Environmental (NEPA) clearance,2026-06-19,2026-07-29
-NE-P139,BABA documentation,2026-08-11,2026-10-12
-NE-P139,Permits approved,2026-10-30,2026-12-21
-NE-P139,25% construction,2028-01-31,2028-02-29
-NE-P139,50% construction,2028-05-31,2028-07-31
-NE-P139,75% construction,2028-09-30,
-NE-P139,100% construction,2029-09-30,
-NE-P139,Service activation,2029-11-01,
-NE-P099,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P099,Environmental (NEPA) clearance,2026-06-19,2026-06-23
-NE-P099,BABA documentation,2026-08-11,2026-08-22
-NE-P099,Permits approved,2026-10-30,2026-10-18
-NE-P099,25% construction,2028-01-31,2028-01-31
-NE-P099,50% construction,2028-05-31,2028-05-31
-NE-P099,75% construction,2028-09-30,2028-09-30
-NE-P099,100% construction,2029-09-30,
-NE-P099,Service activation,2029-11-01,
-NE-P112,Subgrant agreement signed,2026-03-04,2026-03-05
-NE-P112,Environmental (NEPA) clearance,2026-06-19,2026-07-22
-NE-P112,BABA documentation,2026-08-11,2026-09-18
-NE-P112,Permits approved,2026-10-30,2027-01-27
-NE-P112,25% construction,2028-01-31,2028-02-29
-NE-P112,50% construction,2028-05-31,2028-07-31
-NE-P112,75% construction,2028-09-30,
-NE-P112,100% construction,2029-09-30,
-NE-P112,Service activation,2029-11-01,
-NE-P051,Subgrant agreement signed,2026-03-04,2026-03-08
-NE-P051,Environmental (NEPA) clearance,2026-06-19,2026-06-26
-NE-P051,BABA documentation,2026-08-11,2026-08-21
-NE-P051,Permits approved,2026-10-30,2026-10-22
-NE-P051,25% construction,2028-01-31,2028-01-31
-NE-P051,50% construction,2028-05-31,2028-05-31
-NE-P051,75% construction,2028-09-30,2028-10-31
-NE-P051,100% construction,2029-09-30,
-NE-P051,Service activation,2029-11-01,
-NE-P118,Subgrant agreement signed,2026-03-04,2026-03-06
-NE-P118,Environmental (NEPA) clearance,2026-06-19,2026-07-16
-NE-P118,BABA documentation,2026-08-11,2026-10-26
-NE-P118,Permits approved,2026-10-30,2026-12-03
-NE-P118,25% construction,2028-01-31,2028-01-31
-NE-P118,50% construction,2028-05-31,2028-06-30
-NE-P118,75% construction,2028-09-30,2028-12-31
-NE-P118,100% construction,2029-09-30,
-NE-P118,Service activation,2029-11-01,
-NE-P043,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P043,Environmental (NEPA) clearance,2026-06-19,2026-06-07
-NE-P043,BABA documentation,2026-08-11,2026-08-02
-NE-P043,Permits approved,2026-10-30,2026-11-05
-NE-P043,25% construction,2028-01-31,2027-12-31
-NE-P043,50% construction,2028-05-31,2028-05-31
-NE-P043,75% construction,2028-09-30,2028-09-30
-NE-P043,100% construction,2029-09-30,
-NE-P043,Service activation,2029-11-01,
-NE-P107,Subgrant agreement signed,2026-03-04,2026-03-13
-NE-P107,Environmental (NEPA) clearance,2026-06-19,2026-06-14
-NE-P107,BABA documentation,2026-08-11,2026-08-03
-NE-P107,Permits approved,2026-10-30,2026-10-28
-NE-P107,25% construction,2028-01-31,2028-01-31
-NE-P107,50% construction,2028-05-31,2028-04-30
-NE-P107,75% construction,2028-09-30,2028-09-30
-NE-P107,100% construction,2029-09-30,
-NE-P107,Service activation,2029-11-01,
-NE-P025,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P025,Environmental (NEPA) clearance,2026-06-19,2026-06-20
-NE-P025,BABA documentation,2026-08-11,2026-08-09
-NE-P025,Permits approved,2026-10-30,2026-11-08
-NE-P025,25% construction,2028-01-31,2028-01-31
-NE-P025,50% construction,2028-05-31,2028-05-31
-NE-P025,75% construction,2028-09-30,2028-09-30
-NE-P025,100% construction,2029-09-30,
-NE-P025,Service activation,2029-11-01,
-NE-P132,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P132,Environmental (NEPA) clearance,2026-06-19,2026-06-21
-NE-P132,BABA documentation,2026-08-11,2026-08-13
-NE-P132,Permits approved,2026-10-30,2026-10-20
-NE-P132,25% construction,2028-01-31,2027-12-31
-NE-P132,50% construction,2028-05-31,2028-05-31
-NE-P132,75% construction,2028-09-30,2028-09-30
-NE-P132,100% construction,2029-09-30,
-NE-P132,Service activation,2029-11-01,
-NE-P062,Subgrant agreement signed,2026-03-04,2026-03-06
-NE-P062,Environmental (NEPA) clearance,2026-06-19,2026-06-26
-NE-P062,BABA documentation,2026-08-11,2026-08-04
-NE-P062,Permits approved,2026-10-30,2026-10-16
-NE-P062,25% construction,2028-01-31,2028-01-31
-NE-P062,50% construction,2028-05-31,2028-05-31
-NE-P062,75% construction,2028-09-30,2028-09-30
-NE-P062,100% construction,2029-09-30,
-NE-P062,Service activation,2029-11-01,
-NE-P034,Subgrant agreement signed,2026-03-04,2026-03-13
-NE-P034,Environmental (NEPA) clearance,2026-06-19,2026-06-30
-NE-P034,BABA documentation,2026-08-11,2026-08-19
-NE-P034,Permits approved,2026-10-30,2026-11-04
-NE-P034,25% construction,2028-01-31,2028-01-31
-NE-P034,50% construction,2028-05-31,2028-05-31
-NE-P034,75% construction,2028-09-30,2028-09-30
-NE-P034,100% construction,2029-09-30,
-NE-P034,Service activation,2029-11-01,
-NE-P019,Subgrant agreement signed,2026-03-04,2026-03-07
-NE-P019,Environmental (NEPA) clearance,2026-06-19,2026-06-10
-NE-P019,BABA documentation,2026-08-11,2026-08-17
-NE-P019,Permits approved,2026-10-30,2026-10-17
-NE-P019,25% construction,2028-01-31,2028-01-31
-NE-P019,50% construction,2028-05-31,2028-05-31
-NE-P019,75% construction,2028-09-30,2028-09-30
-NE-P019,100% construction,2029-09-30,
-NE-P019,Service activation,2029-11-01,
-NE-P049,Subgrant agreement signed,2026-03-04,2026-03-08
-NE-P049,Environmental (NEPA) clearance,2026-06-19,2026-06-13
-NE-P049,BABA documentation,2026-08-11,2026-08-17
-NE-P049,Permits approved,2026-10-30,2026-10-17
-NE-P049,25% construction,2028-01-31,2027-12-31
-NE-P049,50% construction,2028-05-31,2028-05-31
-NE-P049,75% construction,2028-09-30,2028-09-30
-NE-P049,100% construction,2029-09-30,
-NE-P049,Service activation,2029-11-01,
-NE-P091,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P091,Environmental (NEPA) clearance,2026-06-19,2026-06-08
-NE-P091,BABA documentation,2026-08-11,2026-08-01
-NE-P091,Permits approved,2026-10-30,2026-10-30
-NE-P091,25% construction,2028-01-31,2027-12-31
-NE-P091,50% construction,2028-05-31,2028-04-30
-NE-P091,75% construction,2028-09-30,2028-08-31
-NE-P091,100% construction,2029-09-30,
-NE-P091,Service activation,2029-11-01,
-NE-P033,Subgrant agreement signed,2026-03-04,2026-03-12
-NE-P033,Environmental (NEPA) clearance,2026-06-19,2026-06-25
-NE-P033,BABA documentation,2026-08-11,2026-08-11
-NE-P033,Permits approved,2026-10-30,2026-10-23
-NE-P033,25% construction,2028-01-31,2027-12-31
-NE-P033,50% construction,2028-05-31,2028-05-31
-NE-P033,75% construction,2028-09-30,2028-09-30
-NE-P033,100% construction,2029-09-30,
-NE-P033,Service activation,2029-11-01,
-NE-P135,Subgrant agreement signed,2026-03-04,2026-03-11
-NE-P135,Environmental (NEPA) clearance,2026-06-19,2026-06-15
-NE-P135,BABA documentation,2026-08-11,2026-08-22
-NE-P135,Permits approved,2026-10-30,2026-10-30
-NE-P135,25% construction,2028-01-31,2027-12-31
-NE-P135,50% construction,2028-05-31,2028-05-31
-NE-P135,75% construction,2028-09-30,2028-09-30
-NE-P135,100% construction,2029-09-30,
-NE-P135,Service activation,2029-11-01,
-NE-P069,Subgrant agreement signed,2026-03-04,2026-03-06
-NE-P069,Environmental (NEPA) clearance,2026-06-19,2026-08-18
-NE-P069,BABA documentation,2026-08-11,2026-10-22
-NE-P069,Permits approved,2026-10-30,2027-01-22
-NE-P069,25% construction,2028-01-31,2028-01-31
-NE-P069,50% construction,2028-05-31,2028-06-30
-NE-P069,75% construction,2028-09-30,2029-02-28
-NE-P069,100% construction,2029-09-30,
-NE-P069,Service activation,2029-11-01,
-NE-P077,Subgrant agreement signed,2026-03-04,2026-03-11
-NE-P077,Environmental (NEPA) clearance,2026-06-19,2026-06-21
-NE-P077,BABA documentation,2026-08-11,2026-08-19
-NE-P077,Permits approved,2026-10-30,2026-10-21
-NE-P077,25% construction,2028-01-31,2027-12-31
-NE-P077,50% construction,2028-05-31,2028-05-31
-NE-P077,75% construction,2028-09-30,2028-09-30
-NE-P077,100% construction,2029-09-30,
-NE-P077,Service activation,2029-11-01,
-NE-P072,Subgrant agreement signed,2026-03-04,2026-03-08
-NE-P072,Environmental (NEPA) clearance,2026-06-19,2026-06-07
-NE-P072,BABA documentation,2026-08-11,2026-08-21
-NE-P072,Permits approved,2026-10-30,2026-10-28
-NE-P072,25% construction,2028-01-31,2028-01-31
-NE-P072,50% construction,2028-05-31,2028-05-31
-NE-P072,75% construction,2028-09-30,2028-09-30
-NE-P072,100% construction,2029-09-30,
-NE-P072,Service activation,2029-11-01,
-NE-P119,Subgrant agreement signed,2026-03-04,2026-03-09
-NE-P119,Environmental (NEPA) clearance,2026-06-19,2026-06-07
-NE-P119,BABA documentation,2026-08-11,2026-08-14
-NE-P119,Permits approved,2026-10-30,2026-10-31
-NE-P119,25% construction,2028-01-31,2028-01-31
-NE-P119,50% construction,2028-05-31,2028-05-31
-NE-P119,75% construction,2028-09-30,2028-10-31
-NE-P119,100% construction,2029-09-30,
-NE-P119,Service activation,2029-11-01,
-NE-P129,Subgrant agreement signed,2026-03-04,2026-03-04
-NE-P129,Environmental (NEPA) clearance,2026-06-19,2026-07-09
-NE-P129,BABA documentation,2026-08-11,2026-09-21
-NE-P129,Permits approved,2026-10-30,2026-12-23
-NE-P129,25% construction,2028-01-31,2028-01-31
-NE-P129,50% construction,2028-05-31,2028-06-30
-NE-P129,75% construction,2028-09-30,2029-01-31
-NE-P129,100% construction,2029-09-30,
-NE-P129,Service activation,2029-11-01,
-NE-P103,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P103,Environmental (NEPA) clearance,2026-06-19,2026-06-30
-NE-P103,BABA documentation,2026-08-11,2026-08-17
-NE-P103,Permits approved,2026-10-30,2026-10-16
-NE-P103,25% construction,2028-01-31,2028-01-31
-NE-P103,50% construction,2028-05-31,2028-05-31
-NE-P103,75% construction,2028-09-30,2028-09-30
-NE-P103,100% construction,2029-09-30,
-NE-P103,Service activation,2029-11-01,
-NE-P078,Subgrant agreement signed,2026-03-04,2026-03-13
-NE-P078,Environmental (NEPA) clearance,2026-06-19,2026-06-22
-NE-P078,BABA documentation,2026-08-11,2026-08-06
-NE-P078,Permits approved,2026-10-30,2026-10-25
-NE-P078,25% construction,2028-01-31,2027-12-31
-NE-P078,50% construction,2028-05-31,2028-04-30
-NE-P078,75% construction,2028-09-30,2028-09-30
-NE-P078,100% construction,2029-09-30,
-NE-P078,Service activation,2029-11-01,
-NE-P065,Subgrant agreement signed,2026-03-04,2026-03-07
-NE-P065,Environmental (NEPA) clearance,2026-06-19,2026-09-16
-NE-P065,BABA documentation,2026-08-11,2026-10-10
-NE-P065,Permits approved,2026-10-30,2026-11-23
-NE-P065,25% construction,2028-01-31,2028-01-31
-NE-P065,50% construction,2028-05-31,2028-06-30
-NE-P065,75% construction,2028-09-30,2029-02-28
-NE-P065,100% construction,2029-09-30,
-NE-P065,Service activation,2029-11-01,
-NE-P074,Subgrant agreement signed,2026-03-04,2026-03-13
-NE-P074,Environmental (NEPA) clearance,2026-06-19,2026-06-24
-NE-P074,BABA documentation,2026-08-11,2026-08-11
-NE-P074,Permits approved,2026-10-30,2026-10-17
-NE-P074,25% construction,2028-01-31,2028-01-31
-NE-P074,50% construction,2028-05-31,2028-05-31
-NE-P074,75% construction,2028-09-30,2028-09-30
-NE-P074,100% construction,2029-09-30,
-NE-P074,Service activation,2029-11-01,
-NE-P124,Subgrant agreement signed,2026-03-04,2026-03-05
-NE-P124,Environmental (NEPA) clearance,2026-06-19,2026-06-30
-NE-P124,BABA documentation,2026-08-11,2026-08-22
-NE-P124,Permits approved,2026-10-30,2026-10-23
-NE-P124,25% construction,2028-01-31,2028-01-31
-NE-P124,50% construction,2028-05-31,2028-05-31
-NE-P124,75% construction,2028-09-30,2028-09-30
-NE-P124,100% construction,2029-09-30,
-NE-P124,Service activation,2029-11-01,
-NE-P123,Subgrant agreement signed,2026-03-04,2026-03-05
-NE-P123,Environmental (NEPA) clearance,2026-06-19,2026-06-12
-NE-P123,BABA documentation,2026-08-11,2026-07-30
-NE-P123,Permits approved,2026-10-30,2026-10-25
-NE-P123,25% construction,2028-01-31,2028-01-31
-NE-P123,50% construction,2028-05-31,2028-05-31
-NE-P123,75% construction,2028-09-30,2028-10-31
-NE-P123,100% construction,2029-09-30,
-NE-P123,Service activation,2029-11-01,
-NE-P070,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P070,Environmental (NEPA) clearance,2026-06-19,2026-06-27
-NE-P070,BABA documentation,2026-08-11,2026-08-05
-NE-P070,Permits approved,2026-10-30,2026-11-03
-NE-P070,25% construction,2028-01-31,2027-12-31
-NE-P070,50% construction,2028-05-31,2028-05-31
-NE-P070,75% construction,2028-09-30,2028-09-30
-NE-P070,100% construction,2029-09-30,
-NE-P070,Service activation,2029-11-01,
-NE-P053,Subgrant agreement signed,2026-03-04,2026-03-06
-NE-P053,Environmental (NEPA) clearance,2026-06-19,2026-07-19
-NE-P053,BABA documentation,2026-08-11,2026-10-21
-NE-P053,Permits approved,2026-10-30,2026-11-26
-NE-P053,25% construction,2028-01-31,2028-01-31
-NE-P053,50% construction,2028-05-31,2028-07-31
-NE-P053,75% construction,2028-09-30,
-NE-P053,100% construction,2029-09-30,
-NE-P053,Service activation,2029-11-01,
-NE-P071,Subgrant agreement signed,2026-03-04,2026-03-09
-NE-P071,Environmental (NEPA) clearance,2026-06-19,2026-06-19
-NE-P071,BABA documentation,2026-08-11,2026-08-13
-NE-P071,Permits approved,2026-10-30,2026-11-06
-NE-P071,25% construction,2028-01-31,2027-12-31
-NE-P071,50% construction,2028-05-31,2028-05-31
-NE-P071,75% construction,2028-09-30,2028-09-30
-NE-P071,100% construction,2029-09-30,
-NE-P071,Service activation,2029-11-01,
-NE-P097,Subgrant agreement signed,2026-03-04,2026-03-05
-NE-P097,Environmental (NEPA) clearance,2026-06-19,2026-06-25
-NE-P097,BABA documentation,2026-08-11,2026-08-13
-NE-P097,Permits approved,2026-10-30,2026-10-23
-NE-P097,25% construction,2028-01-31,2027-12-31
-NE-P097,50% construction,2028-05-31,2028-05-31
-NE-P097,75% construction,2028-09-30,2028-10-31
-NE-P097,100% construction,2029-09-30,
-NE-P097,Service activation,2029-11-01,
-NE-P008,Subgrant agreement signed,2026-03-04,2026-03-09
-NE-P008,Environmental (NEPA) clearance,2026-06-19,2026-07-25
-NE-P008,BABA documentation,2026-08-11,2026-10-18
-NE-P008,Permits approved,2026-10-30,2027-01-05
-NE-P008,25% construction,2028-01-31,2028-01-31
-NE-P008,50% construction,2028-05-31,2028-06-30
-NE-P008,75% construction,2028-09-30,
-NE-P008,100% construction,2029-09-30,
-NE-P008,Service activation,2029-11-01,
-NE-P010,Subgrant agreement signed,2026-03-04,2026-03-08
-NE-P010,Environmental (NEPA) clearance,2026-06-19,2026-06-05
-NE-P010,BABA documentation,2026-08-11,2026-08-20
-NE-P010,Permits approved,2026-10-30,2026-10-16
-NE-P010,25% construction,2028-01-31,2028-01-31
-NE-P010,50% construction,2028-05-31,2028-05-31
-NE-P010,75% construction,2028-09-30,2028-09-30
-NE-P010,100% construction,2029-09-30,
-NE-P010,Service activation,2029-11-01,
-NE-P040,Subgrant agreement signed,2026-03-04,2026-03-05
-NE-P040,Environmental (NEPA) clearance,2026-06-19,2026-06-19
-NE-P040,BABA documentation,2026-08-11,2026-08-07
-NE-P040,Permits approved,2026-10-30,2026-11-01
-NE-P040,25% construction,2028-01-31,2027-12-31
-NE-P040,50% construction,2028-05-31,2028-05-31
-NE-P040,75% construction,2028-09-30,2028-09-30
-NE-P040,100% construction,2029-09-30,
-NE-P040,Service activation,2029-11-01,
-NE-P028,Subgrant agreement signed,2026-02-12,2026-02-21
-NE-P028,Environmental (NEPA) clearance,2026-06-08,2026-06-03
-NE-P028,BABA documentation,2026-08-06,2026-08-06
-NE-P028,Permits approved,2026-11-01,2026-10-31
-NE-P028,25% construction,2028-02-29,2028-02-29
-NE-P028,50% construction,2028-06-30,2028-06-30
-NE-P028,75% construction,2028-11-30,2028-10-31
-NE-P028,100% construction,2029-12-31,
-NE-P028,Service activation,2030-02-11,
-NE-P105,Subgrant agreement signed,2026-02-12,2026-02-17
-NE-P105,Environmental (NEPA) clearance,2026-06-08,2026-06-03
-NE-P105,BABA documentation,2026-08-06,2026-08-12
-NE-P105,Permits approved,2026-11-01,2026-10-18
-NE-P105,25% construction,2028-02-29,2028-02-29
-NE-P105,50% construction,2028-06-30,2028-06-30
-NE-P105,75% construction,2028-11-30,2028-11-30
-NE-P105,100% construction,2029-12-31,
-NE-P105,Service activation,2030-02-11,
-NE-P050,Subgrant agreement signed,2026-02-12,2026-02-19
-NE-P050,Environmental (NEPA) clearance,2026-06-08,2026-07-27
-NE-P050,BABA documentation,2026-08-06,2026-09-16
-NE-P050,Permits approved,2026-11-01,2027-01-10
-NE-P050,25% construction,2028-02-29,2028-03-31
-NE-P050,50% construction,2028-06-30,2028-09-30
-NE-P050,75% construction,2028-11-30,
-NE-P050,100% construction,2029-12-31,
-NE-P050,Service activation,2030-02-11,
-NE-P079,Subgrant agreement signed,2026-05-01,2026-05-06
-NE-P079,Environmental (NEPA) clearance,2026-08-25,2026-08-15
-NE-P079,BABA documentation,2026-10-23,2026-10-26
-NE-P079,Permits approved,2027-01-18,2027-01-10
-NE-P079,25% construction,2028-04-30,2028-04-30
-NE-P079,50% construction,2028-09-30,2028-09-30
-NE-P079,75% construction,2029-02-28,2029-02-28
-NE-P079,100% construction,2030-03-31,
-NE-P079,Service activation,2030-04-30,
-NE-P024,Subgrant agreement signed,2026-10-01,2026-10-09
-NE-P024,Environmental (NEPA) clearance,2027-01-25,2027-02-05
-NE-P024,BABA documentation,2027-03-25,2027-03-13
-NE-P024,Permits approved,2027-06-20,2027-06-18
-NE-P024,25% construction,2028-09-30,2028-09-30
-NE-P024,50% construction,2029-02-28,2029-02-28
-NE-P024,75% construction,2029-07-31,
-NE-P024,100% construction,2030-08-31,
-NE-P024,Service activation,2030-09-30,
-NE-P057,Subgrant agreement signed,2026-10-01,2026-10-02
-NE-P057,Environmental (NEPA) clearance,2027-01-25,2027-05-22
-NE-P057,BABA documentation,2027-03-25,2027-07-30
-NE-P057,Permits approved,2027-06-20,2027-12-30
-NE-P057,25% construction,2028-09-30,2029-01-31
-NE-P057,50% construction,2029-02-28,
-NE-P057,75% construction,2029-07-31,
-NE-P057,100% construction,2030-08-31,
-NE-P057,Service activation,2030-09-30,
-NE-P127,Subgrant agreement signed,2026-10-01,2026-10-02
-NE-P127,Environmental (NEPA) clearance,2027-01-25,2027-01-12
-NE-P127,BABA documentation,2027-03-25,2027-03-20
-NE-P127,Permits approved,2027-06-20,2027-06-10
-NE-P127,25% construction,2028-09-30,2028-09-30
-NE-P127,50% construction,2029-02-28,2029-02-28
-NE-P127,75% construction,2029-07-31,
-NE-P127,100% construction,2030-08-31,
-NE-P127,Service activation,2030-09-30,
-NE-P076,Subgrant agreement signed,2026-03-04,2026-03-07
-NE-P076,Environmental (NEPA) clearance,2026-06-19,2026-06-11
-NE-P076,BABA documentation,2026-08-11,2026-07-28
-NE-P076,Permits approved,2026-10-30,2026-10-21
-NE-P076,25% construction,2028-01-31,2027-12-31
-NE-P076,50% construction,2028-05-31,2028-05-31
-NE-P076,75% construction,2028-09-30,2028-09-30
-NE-P076,100% construction,2029-09-30,
-NE-P076,Service activation,2029-11-01,
-NE-P092,Subgrant agreement signed,2026-03-04,2026-03-10
-NE-P092,Environmental (NEPA) clearance,2026-06-19,2026-08-23
-NE-P092,BABA documentation,2026-08-11,2026-09-23
-NE-P092,Permits approved,2026-10-30,2027-01-16
-NE-P092,25% construction,2028-01-31,2028-01-31
-NE-P092,50% construction,2028-05-31,2028-06-30
-NE-P092,75% construction,2028-09-30,2029-02-28
-NE-P092,100% construction,2029-09-30,
-NE-P092,Service activation,2029-11-01,
-NE-P106,Subgrant agreement signed,2026-01-30,2026-02-08
-NE-P106,Environmental (NEPA) clearance,2026-05-26,2026-07-14
-NE-P106,BABA documentation,2026-07-24,2026-10-05
-NE-P106,Permits approved,2026-10-19,2027-01-04
-NE-P106,25% construction,2028-01-31,2028-02-29
-NE-P106,50% construction,2028-06-30,2028-08-31
-NE-P106,75% construction,2028-11-30,
-NE-P106,100% construction,2029-12-31,
-NE-P106,Service activation,2030-01-29,
-NE-P088,Subgrant agreement signed,2026-01-30,2026-02-04
-NE-P088,Environmental (NEPA) clearance,2026-05-26,2026-05-23
-NE-P088,BABA documentation,2026-07-24,2026-07-14
-NE-P088,Permits approved,2026-10-19,2026-10-18
-NE-P088,25% construction,2028-01-31,2028-01-31
-NE-P088,50% construction,2028-06-30,2028-06-30
-NE-P088,75% construction,2028-11-30,2028-11-30
-NE-P088,100% construction,2029-12-31,
-NE-P088,Service activation,2030-01-29,
-NE-P126,Subgrant agreement signed,2026-10-01,2026-10-01
-NE-P126,Environmental (NEPA) clearance,2027-01-25,2027-01-18
-NE-P126,BABA documentation,2027-03-25,2027-03-15
-NE-P126,Permits approved,2027-06-20,2027-06-29
-NE-P126,25% construction,2028-09-30,2028-09-30
-NE-P126,50% construction,2029-02-28,2029-02-28
-NE-P126,75% construction,2029-07-31,
-NE-P126,100% construction,2030-08-31,
-NE-P126,Service activation,2030-09-30,
-NE-P036,Subgrant agreement signed,2026-10-01,2026-10-07
-NE-P036,Environmental (NEPA) clearance,2027-01-25,2027-01-23
-NE-P036,BABA documentation,2027-03-25,2027-03-30
-NE-P036,Permits approved,2027-06-20,2027-06-20
-NE-P036,25% construction,2028-09-30,2028-09-30
-NE-P036,50% construction,2029-02-28,
-NE-P036,75% construction,2029-07-31,
-NE-P036,100% construction,2030-08-31,
-NE-P036,Service activation,2030-09-30,
-NE-P084,Subgrant agreement signed,2026-10-01,2026-10-03
-NE-P084,Environmental (NEPA) clearance,2027-01-25,2027-01-11
-NE-P084,BABA documentation,2027-03-25,2027-03-18
-NE-P084,Permits approved,2027-06-20,2027-06-12
-NE-P084,25% construction,2028-09-30,2028-09-30
-NE-P084,50% construction,2029-02-28,2029-02-28
-NE-P084,75% construction,2029-07-31,
-NE-P084,100% construction,2030-08-31,
-NE-P084,Service activation,2030-09-30,
-NE-P044,Subgrant agreement signed,2026-10-01,2026-10-08
-NE-P044,Environmental (NEPA) clearance,2027-01-25,2027-01-17
-NE-P044,BABA documentation,2027-03-25,2027-03-17
-NE-P044,Permits approved,2027-06-20,2027-06-13
-NE-P044,25% construction,2028-09-30,2028-09-30
-NE-P044,50% construction,2029-02-28,2029-02-28
-NE-P044,75% construction,2029-07-31,
-NE-P044,100% construction,2030-08-31,
-NE-P044,Service activation,2030-09-30,
-NE-P093,Subgrant agreement signed,2026-10-01,2026-10-02
-NE-P093,Environmental (NEPA) clearance,2027-01-25,2027-01-20
-NE-P093,BABA documentation,2027-03-25,2027-04-01
-NE-P093,Permits approved,2027-06-20,2027-06-09
-NE-P093,25% construction,2028-09-30,2028-09-30
-NE-P093,50% construction,2029-02-28,2029-02-28
-NE-P093,75% construction,2029-07-31,
-NE-P093,100% construction,2030-08-31,
-NE-P093,Service activation,2030-09-30,
-NE-P046,Subgrant agreement signed,2026-05-01,2026-05-03
-NE-P046,Environmental (NEPA) clearance,2026-08-25,2026-08-27
-NE-P046,BABA documentation,2026-10-23,2026-10-23
-NE-P046,Permits approved,2027-01-18,2027-01-04
-NE-P046,25% construction,2028-04-30,2028-04-30
-NE-P046,50% construction,2028-09-30,2028-09-30
-NE-P046,75% construction,2029-02-28,2029-01-31
-NE-P046,100% construction,2030-03-31,
-NE-P046,Service activation,2030-04-30,
-NE-P114,Subgrant agreement signed,2026-05-01,2026-05-04
-NE-P114,Environmental (NEPA) clearance,2026-08-25,2026-08-17
-NE-P114,BABA documentation,2026-10-23,2026-10-09
-NE-P114,25% construction,2028-04-30,2028-04-30
-NE-P114,50% construction,2028-09-30,2028-09-30
-NE-P114,75% construction,2029-02-28,2029-01-31
-NE-P114,100% construction,2030-03-31,
-NE-P114,Service activation,2030-04-30,
-NE-P045,Subgrant agreement signed,2026-05-01,2026-05-08
-NE-P045,Environmental (NEPA) clearance,2026-08-25,2026-08-30
-NE-P045,BABA documentation,2026-10-23,2026-10-21
-NE-P045,25% construction,2028-04-30,2028-04-30
-NE-P045,50% construction,2028-09-30,2028-09-30
-NE-P045,75% construction,2029-02-28,2029-02-28
-NE-P045,100% construction,2030-03-31,
-NE-P045,Service activation,2030-04-30,
-NE-P138,Subgrant agreement signed,2026-05-01,2026-05-05
-NE-P138,Environmental (NEPA) clearance,2026-08-25,2026-08-11
-NE-P138,BABA documentation,2026-10-23,2026-11-02
-NE-P138,25% construction,2028-04-30,2028-04-30
-NE-P138,50% construction,2028-09-30,2028-09-30
-NE-P138,75% construction,2029-02-28,2029-02-28
-NE-P138,100% construction,2030-03-31,
-NE-P138,Service activation,2030-04-30,
-NE-P143,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P143,Environmental (NEPA) clearance,2026-08-25,2026-09-01
-NE-P143,BABA documentation,2026-10-23,2026-10-30
-NE-P143,25% construction,2028-04-30,2028-04-30
-NE-P143,50% construction,2028-09-30,2028-09-30
-NE-P143,75% construction,2029-02-28,2029-02-28
-NE-P143,100% construction,2030-03-31,
-NE-P143,Service activation,2030-04-30,
-NE-P122,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P122,Environmental (NEPA) clearance,2026-08-25,2026-11-15
-NE-P122,BABA documentation,2026-10-23,2026-12-07
-NE-P122,25% construction,2028-04-30,2028-05-31
-NE-P122,50% construction,2028-09-30,2028-11-30
-NE-P122,75% construction,2029-02-28,
-NE-P122,100% construction,2030-03-31,
-NE-P122,Service activation,2030-04-30,
-NE-P035,Subgrant agreement signed,2026-05-01,2026-05-05
-NE-P035,Environmental (NEPA) clearance,2026-08-25,2026-08-25
-NE-P035,BABA documentation,2026-10-23,2026-11-01
-NE-P035,25% construction,2028-04-30,2028-04-30
-NE-P035,50% construction,2028-09-30,2028-09-30
-NE-P035,75% construction,2029-02-28,2029-02-28
-NE-P035,100% construction,2030-03-31,
-NE-P035,Service activation,2030-04-30,
-NE-P038,Subgrant agreement signed,2026-05-01,2026-05-07
-NE-P038,Environmental (NEPA) clearance,2026-08-25,2026-11-21
-NE-P038,BABA documentation,2026-10-23,2026-12-27
-NE-P038,25% construction,2028-04-30,2028-06-30
-NE-P038,50% construction,2028-09-30,2028-12-31
-NE-P038,75% construction,2029-02-28,
-NE-P038,100% construction,2030-03-31,
-NE-P038,Service activation,2030-04-30,
-NE-P023,Subgrant agreement signed,2026-05-01,2026-05-08
-NE-P023,Environmental (NEPA) clearance,2026-08-25,2026-08-25
-NE-P023,BABA documentation,2026-10-23,2026-10-11
-NE-P023,25% construction,2028-04-30,2028-04-30
-NE-P023,50% construction,2028-09-30,2028-09-30
-NE-P023,75% construction,2029-02-28,2029-02-28
-NE-P023,100% construction,2030-03-31,
-NE-P023,Service activation,2030-04-30,
-NE-P090,Subgrant agreement signed,2026-05-01,2026-05-03
-NE-P090,Environmental (NEPA) clearance,2026-08-25,2026-08-29
-NE-P090,BABA documentation,2026-10-23,2026-10-30
-NE-P090,25% construction,2028-04-30,2028-05-31
-NE-P090,50% construction,2028-09-30,2028-09-30
-NE-P090,75% construction,2029-02-28,2029-02-28
-NE-P090,100% construction,2030-03-31,
-NE-P090,Service activation,2030-04-30,
-NE-P117,Subgrant agreement signed,2026-05-01,2026-05-05
-NE-P117,Environmental (NEPA) clearance,2026-08-25,2026-08-17
-NE-P117,BABA documentation,2026-10-23,2026-10-11
-NE-P117,25% construction,2028-04-30,2028-04-30
-NE-P117,50% construction,2028-09-30,2028-09-30
-NE-P117,75% construction,2029-02-28,2029-02-28
-NE-P117,100% construction,2030-03-31,
-NE-P117,Service activation,2030-04-30,
-NE-P116,Subgrant agreement signed,2026-05-01,2026-05-07
-NE-P116,Environmental (NEPA) clearance,2026-08-25,2026-09-01
-NE-P116,BABA documentation,2026-10-23,2026-10-31
-NE-P116,25% construction,2028-04-30,2028-04-30
-NE-P116,50% construction,2028-09-30,2028-09-30
-NE-P116,75% construction,2029-02-28,2029-02-28
-NE-P116,100% construction,2030-03-31,
-NE-P116,Service activation,2030-04-30,
-NE-P085,Subgrant agreement signed,2026-05-01,2026-05-08
-NE-P085,Environmental (NEPA) clearance,2026-08-25,2026-08-22
-NE-P085,BABA documentation,2026-10-23,2026-10-30
-NE-P085,25% construction,2028-04-30,2028-04-30
-NE-P085,50% construction,2028-09-30,2028-09-30
-NE-P085,75% construction,2029-02-28,2029-02-28
-NE-P085,100% construction,2030-03-31,
-NE-P085,Service activation,2030-04-30,
-NE-P063,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P063,Environmental (NEPA) clearance,2026-08-25,2026-08-24
-NE-P063,BABA documentation,2026-10-23,2026-10-23
-NE-P063,25% construction,2028-04-30,2028-04-30
-NE-P063,50% construction,2028-09-30,2028-09-30
-NE-P063,75% construction,2029-02-28,2029-02-28
-NE-P063,100% construction,2030-03-31,
-NE-P063,Service activation,2030-04-30,
-NE-P141,Subgrant agreement signed,2026-05-01,2026-05-09
-NE-P141,Environmental (NEPA) clearance,2026-08-25,2026-09-03
-NE-P141,BABA documentation,2026-10-23,2026-10-23
-NE-P141,25% construction,2028-04-30,2028-04-30
-NE-P141,50% construction,2028-09-30,2028-09-30
-NE-P141,75% construction,2029-02-28,2029-03-31
-NE-P141,100% construction,2030-03-31,
-NE-P141,Service activation,2030-04-30,
-NE-P115,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P115,Environmental (NEPA) clearance,2026-08-25,2026-08-24
-NE-P115,BABA documentation,2026-10-23,2026-10-23
-NE-P115,25% construction,2028-04-30,2028-05-31
-NE-P115,50% construction,2028-09-30,2028-09-30
-NE-P115,75% construction,2029-02-28,2029-02-28
-NE-P115,100% construction,2030-03-31,
-NE-P115,Service activation,2030-04-30,
-NE-P075,Subgrant agreement signed,2026-05-01,2026-05-04
-NE-P075,Environmental (NEPA) clearance,2026-08-25,2026-11-17
-NE-P075,BABA documentation,2026-10-23,2026-11-19
-NE-P075,25% construction,2028-04-30,2028-05-31
-NE-P075,50% construction,2028-09-30,2028-12-31
-NE-P075,75% construction,2029-02-28,
-NE-P075,100% construction,2030-03-31,
-NE-P075,Service activation,2030-04-30,
-NE-P142,Subgrant agreement signed,2026-05-01,2026-05-04
-NE-P142,Environmental (NEPA) clearance,2026-08-25,2026-09-27
-NE-P142,BABA documentation,2026-10-23,2026-12-07
-NE-P142,25% construction,2028-04-30,2028-05-31
-NE-P142,50% construction,2028-09-30,2028-11-30
-NE-P142,75% construction,2029-02-28,
-NE-P142,100% construction,2030-03-31,
-NE-P142,Service activation,2030-04-30,
-NE-P087,Subgrant agreement signed,2026-05-01,2026-05-07
-NE-P087,Environmental (NEPA) clearance,2026-08-25,2026-08-19
-NE-P087,BABA documentation,2026-10-23,2026-10-11
-NE-P087,25% construction,2028-04-30,2028-04-30
-NE-P087,50% construction,2028-09-30,2028-09-30
-NE-P087,75% construction,2029-02-28,2029-01-31
-NE-P087,100% construction,2030-03-31,
-NE-P087,Service activation,2030-04-30,
-NE-P017,Subgrant agreement signed,2026-05-01,2026-05-04
-NE-P017,Environmental (NEPA) clearance,2026-08-25,2026-08-14
-NE-P017,BABA documentation,2026-10-23,2026-10-17
-NE-P017,25% construction,2028-04-30,2028-04-30
-NE-P017,50% construction,2028-09-30,2028-09-30
-NE-P017,75% construction,2029-02-28,2029-02-28
-NE-P017,100% construction,2030-03-31,
-NE-P017,Service activation,2030-04-30,
-NE-P009,Subgrant agreement signed,2026-05-01,2026-05-06
-NE-P009,Environmental (NEPA) clearance,2026-08-25,2026-08-22
-NE-P009,BABA documentation,2026-10-23,2026-10-28
-NE-P009,25% construction,2028-04-30,2028-04-30
-NE-P009,50% construction,2028-09-30,2028-09-30
-NE-P009,75% construction,2029-02-28,2029-02-28
-NE-P009,100% construction,2030-03-31,
-NE-P009,Service activation,2030-04-30,
-NE-P128,Subgrant agreement signed,2026-05-01,2026-05-09
-NE-P128,Environmental (NEPA) clearance,2026-08-25,2026-08-16
-NE-P128,BABA documentation,2026-10-23,2026-10-23
-NE-P128,25% construction,2028-04-30,2028-04-30
-NE-P128,50% construction,2028-09-30,2028-09-30
-NE-P128,75% construction,2029-02-28,2029-02-28
-NE-P128,100% construction,2030-03-31,
-NE-P128,Service activation,2030-04-30,
-NE-P121,Subgrant agreement signed,2026-05-01,2026-05-05
-NE-P121,Environmental (NEPA) clearance,2026-08-25,2026-08-29
-NE-P121,BABA documentation,2026-10-23,2026-10-09
-NE-P121,25% construction,2028-04-30,2028-04-30
-NE-P121,50% construction,2028-09-30,2028-09-30
-NE-P121,75% construction,2029-02-28,2029-02-28
-NE-P121,100% construction,2030-03-31,
-NE-P121,Service activation,2030-04-30,
-NE-P055,Subgrant agreement signed,2026-05-01,2026-05-02
-NE-P055,Environmental (NEPA) clearance,2026-08-25,2026-08-17
-NE-P055,BABA documentation,2026-10-23,2026-10-28
-NE-P055,25% construction,2028-04-30,2028-04-30
-NE-P055,50% construction,2028-09-30,2028-09-30
-NE-P055,75% construction,2029-02-28,2029-02-28
-NE-P055,100% construction,2030-03-31,
-NE-P055,Service activation,2030-04-30,
-NE-P015,Subgrant agreement signed,2026-05-01,2026-05-05
-NE-P015,Environmental (NEPA) clearance,2026-08-25,2026-08-14
-NE-P015,BABA documentation,2026-10-23,2026-10-11
-NE-P015,25% construction,2028-04-30,2028-04-30
-NE-P015,50% construction,2028-09-30,2028-09-30
-NE-P015,75% construction,2029-02-28,2029-02-28
-NE-P015,100% construction,2030-03-31,
-NE-P015,Service activation,2030-04-30,
-NE-P068,Subgrant agreement signed,2026-05-01,2026-05-01
-NE-P068,Environmental (NEPA) clearance,2026-08-25,2026-09-15
-NE-P068,BABA documentation,2026-10-23,2026-11-13
-NE-P068,25% construction,2028-04-30,2028-05-31
-NE-P068,50% construction,2028-09-30,2028-11-30
-NE-P068,75% construction,2029-02-28,
-NE-P068,100% construction,2030-03-31,
-NE-P068,Service activation,2030-04-30,
-NE-P111,Subgrant agreement signed,2026-05-01,2026-05-06
-NE-P111,Environmental (NEPA) clearance,2026-08-25,2026-09-01
-NE-P111,BABA documentation,2026-10-23,2026-10-15
-NE-P111,25% construction,2028-04-30,2028-04-30
-NE-P111,50% construction,2028-09-30,2028-09-30
-NE-P111,75% construction,2029-02-28,2029-02-28
-NE-P111,100% construction,2030-03-31,
-NE-P111,Service activation,2030-04-30,
-NE-P094,Subgrant agreement signed,2026-05-01,2026-05-05
-NE-P094,Environmental (NEPA) clearance,2026-08-25,2026-08-30
-NE-P094,BABA documentation,2026-10-23,2026-10-28
-NE-P094,25% construction,2028-04-30,2028-04-30
-NE-P094,50% construction,2028-09-30,2028-09-30
-NE-P094,75% construction,2029-02-28,2029-02-28
-NE-P094,100% construction,2030-03-31,
-NE-P094,Service activation,2030-04-30,
-NE-P012,Subgrant agreement signed,2026-05-01,2026-05-06
-NE-P012,Environmental (NEPA) clearance,2026-08-25,2026-08-28
-NE-P012,BABA documentation,2026-10-23,2026-10-23
-NE-P012,25% construction,2028-04-30,2028-04-30
-NE-P012,50% construction,2028-09-30,2028-09-30
-NE-P012,75% construction,2029-02-28,2029-01-31
-NE-P012,100% construction,2030-03-31,
-NE-P012,Service activation,2030-04-30,
-NE-P113,Subgrant agreement signed,2026-05-01,2026-05-07
-NE-P113,Environmental (NEPA) clearance,2026-08-25,2026-08-31
-NE-P113,BABA documentation,2026-10-23,2026-10-25
-NE-P113,25% construction,2028-04-30,2028-04-30
-NE-P113,50% construction,2028-09-30,2028-09-30
-NE-P113,75% construction,2029-02-28,2029-02-28
-NE-P113,100% construction,2030-03-31,
-NE-P113,Service activation,2030-04-30,
-NE-P027,Subgrant agreement signed,2026-05-01,2026-05-05
-NE-P027,Environmental (NEPA) clearance,2026-08-25,2026-08-12
-NE-P027,BABA documentation,2026-10-23,2026-10-11
-NE-P027,25% construction,2028-04-30,2028-04-30
-NE-P027,50% construction,2028-09-30,2028-09-30
-NE-P027,75% construction,2029-02-28,2029-01-31
-NE-P027,100% construction,2030-03-31,
-NE-P027,Service activation,2030-04-30,
-NE-P059,Subgrant agreement signed,2026-05-01,2026-05-02
-NE-P059,Environmental (NEPA) clearance,2026-08-25,2026-08-25
-NE-P059,BABA documentation,2026-10-23,2026-10-30
-NE-P059,25% construction,2028-04-30,2028-04-30
-NE-P059,50% construction,2028-09-30,2028-09-30
-NE-P059,75% construction,2029-02-28,2029-02-28
-NE-P059,100% construction,2030-03-31,
-NE-P059,Service activation,2030-04-30,
-NE-P096,Subgrant agreement signed,2026-05-01,2026-05-07
-NE-P096,Environmental (NEPA) clearance,2026-08-25,2026-09-02
-NE-P096,BABA documentation,2026-10-23,2026-10-13
-NE-P096,25% construction,2028-04-30,2028-04-30
-NE-P096,50% construction,2028-09-30,2028-09-30
-NE-P096,75% construction,2029-02-28,2029-02-28
-NE-P096,100% construction,2030-03-31,
-NE-P096,Service activation,2030-04-30,
-NE-P120,Subgrant agreement signed,2026-05-01,2026-05-08
-NE-P120,Environmental (NEPA) clearance,2026-08-25,2026-10-09
-NE-P120,BABA documentation,2026-10-23,2026-12-09
-NE-P120,25% construction,2028-04-30,2028-05-31
-NE-P120,50% construction,2028-09-30,2028-11-30
-NE-P120,75% construction,2029-02-28,
-NE-P120,100% construction,2030-03-31,
-NE-P120,Service activation,2030-04-30,
-NE-P029,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P029,Environmental (NEPA) clearance,2026-08-25,2026-08-14
-NE-P029,BABA documentation,2026-10-23,2026-10-15
-NE-P029,25% construction,2028-04-30,2028-04-30
-NE-P029,50% construction,2028-09-30,2028-09-30
-NE-P029,75% construction,2029-02-28,2029-01-31
-NE-P029,100% construction,2030-03-31,
-NE-P029,Service activation,2030-04-30,
-NE-P144,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P144,Environmental (NEPA) clearance,2026-08-25,2026-08-25
-NE-P144,BABA documentation,2026-10-23,2026-10-25
-NE-P144,25% construction,2028-04-30,2028-04-30
-NE-P144,50% construction,2028-09-30,2028-09-30
-NE-P144,75% construction,2029-02-28,2029-01-31
-NE-P144,100% construction,2030-03-31,
-NE-P144,Service activation,2030-04-30,
-NE-P133,Subgrant agreement signed,2026-05-01,2026-05-08
-NE-P133,Environmental (NEPA) clearance,2026-08-25,2026-08-15
-NE-P133,BABA documentation,2026-10-23,2026-10-29
-NE-P133,25% construction,2028-04-30,2028-05-31
-NE-P133,50% construction,2028-09-30,2028-09-30
-NE-P133,75% construction,2029-02-28,2029-02-28
-NE-P133,100% construction,2030-03-31,
-NE-P133,Service activation,2030-04-30,
-NE-P067,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P067,Environmental (NEPA) clearance,2026-08-25,2026-08-26
-NE-P067,BABA documentation,2026-10-23,2026-10-21
-NE-P067,25% construction,2028-04-30,2028-04-30
-NE-P067,50% construction,2028-09-30,2028-09-30
-NE-P067,75% construction,2029-02-28,2029-02-28
-NE-P067,100% construction,2030-03-31,
-NE-P067,Service activation,2030-04-30,
-NE-P018,Subgrant agreement signed,2026-05-01,2026-05-09
-NE-P018,Environmental (NEPA) clearance,2026-08-25,2026-08-25
-NE-P018,BABA documentation,2026-10-23,2026-10-20
-NE-P018,25% construction,2028-04-30,2028-04-30
-NE-P018,50% construction,2028-09-30,2028-09-30
-NE-P018,75% construction,2029-02-28,2029-02-28
-NE-P018,100% construction,2030-03-31,
-NE-P018,Service activation,2030-04-30,
-NE-P048,Subgrant agreement signed,2026-05-01,2026-05-08
-NE-P048,Environmental (NEPA) clearance,2026-08-25,2026-11-21
-NE-P048,BABA documentation,2026-10-23,2026-12-03
-NE-P048,25% construction,2028-04-30,2028-05-31
-NE-P048,50% construction,2028-09-30,2028-12-31
-NE-P048,75% construction,2029-02-28,
-NE-P048,100% construction,2030-03-31,
-NE-P048,Service activation,2030-04-30,
-NE-P131,Subgrant agreement signed,2026-05-01,2026-05-01
-NE-P131,Environmental (NEPA) clearance,2026-08-25,2026-08-22
-NE-P131,BABA documentation,2026-10-23,2026-10-10
-NE-P131,25% construction,2028-04-30,2028-04-30
-NE-P131,50% construction,2028-09-30,2028-09-30
-NE-P131,75% construction,2029-02-28,2029-01-31
-NE-P131,100% construction,2030-03-31,
-NE-P131,Service activation,2030-04-30,
-NE-P026,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P026,Environmental (NEPA) clearance,2026-08-25,2026-08-23
-NE-P026,BABA documentation,2026-10-23,2026-10-21
-NE-P026,25% construction,2028-04-30,2028-04-30
-NE-P026,50% construction,2028-09-30,2028-09-30
-NE-P026,75% construction,2029-02-28,2029-02-28
-NE-P026,100% construction,2030-03-31,
-NE-P026,Service activation,2030-04-30,
-NE-P083,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P083,Environmental (NEPA) clearance,2026-08-25,2026-08-28
-NE-P083,BABA documentation,2026-10-23,2026-10-11
-NE-P083,25% construction,2028-04-30,2028-04-30
-NE-P083,50% construction,2028-09-30,2028-09-30
-NE-P083,75% construction,2029-02-28,2029-02-28
-NE-P083,100% construction,2030-03-31,
-NE-P083,Service activation,2030-04-30,
-NE-P039,Subgrant agreement signed,2026-05-01,2026-05-02
-NE-P039,Environmental (NEPA) clearance,2026-08-25,2026-08-12
-NE-P039,BABA documentation,2026-10-23,2026-10-12
-NE-P039,25% construction,2028-04-30,2028-04-30
-NE-P039,50% construction,2028-09-30,2028-09-30
-NE-P039,75% construction,2029-02-28,2029-02-28
-NE-P039,100% construction,2030-03-31,
-NE-P039,Service activation,2030-04-30,
-NE-P104,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P104,Environmental (NEPA) clearance,2026-08-25,2026-08-30
-NE-P104,BABA documentation,2026-10-23,2026-10-11
-NE-P104,25% construction,2028-04-30,2028-04-30
-NE-P104,50% construction,2028-09-30,2028-09-30
-NE-P104,75% construction,2029-02-28,2029-02-28
-NE-P104,100% construction,2030-03-31,
-NE-P104,Service activation,2030-04-30,
-NE-P031,Subgrant agreement signed,2026-05-01,2026-05-03
-NE-P031,Environmental (NEPA) clearance,2026-08-25,2026-09-21
-NE-P031,BABA documentation,2026-10-23,2026-11-23
-NE-P031,25% construction,2028-04-30,2028-05-31
-NE-P031,50% construction,2028-09-30,2028-11-30
-NE-P031,75% construction,2029-02-28,
-NE-P031,100% construction,2030-03-31,
-NE-P031,Service activation,2030-04-30,
-NE-P030,Subgrant agreement signed,2026-05-01,2026-05-09
-NE-P030,Environmental (NEPA) clearance,2026-08-25,2026-08-22
-NE-P030,BABA documentation,2026-10-23,2026-10-14
-NE-P030,25% construction,2028-04-30,2028-04-30
-NE-P030,50% construction,2028-09-30,2028-09-30
-NE-P030,75% construction,2029-02-28,2029-01-31
-NE-P030,100% construction,2030-03-31,
-NE-P030,Service activation,2030-04-30,
-NE-P108,Subgrant agreement signed,2026-05-01,2026-05-05
-NE-P108,Environmental (NEPA) clearance,2026-08-25,2026-08-12
-NE-P108,BABA documentation,2026-10-23,2026-10-13
-NE-P108,25% construction,2028-04-30,2028-04-30
-NE-P108,50% construction,2028-09-30,2028-09-30
-NE-P108,75% construction,2029-02-28,2029-01-31
-NE-P108,100% construction,2030-03-31,
-NE-P108,Service activation,2030-04-30,
-NE-P006,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P006,Environmental (NEPA) clearance,2026-08-25,2026-08-26
-NE-P006,BABA documentation,2026-10-23,2026-10-10
-NE-P006,25% construction,2028-04-30,2028-04-30
-NE-P006,50% construction,2028-09-30,2028-09-30
-NE-P006,75% construction,2029-02-28,2029-03-31
-NE-P006,100% construction,2030-03-31,
-NE-P006,Service activation,2030-04-30,
-NE-P081,Subgrant agreement signed,2026-05-01,2026-05-08
-NE-P081,Environmental (NEPA) clearance,2026-08-25,2026-08-20
-NE-P081,BABA documentation,2026-10-23,2026-10-16
-NE-P081,25% construction,2028-04-30,2028-05-31
-NE-P081,50% construction,2028-09-30,2028-09-30
-NE-P081,75% construction,2029-02-28,2029-03-31
-NE-P081,100% construction,2030-03-31,
-NE-P081,Service activation,2030-04-30,
-NE-P125,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P125,Environmental (NEPA) clearance,2026-08-25,2026-08-22
-NE-P125,BABA documentation,2026-10-23,2026-10-17
-NE-P125,25% construction,2028-04-30,2028-04-30
-NE-P125,50% construction,2028-09-30,2028-09-30
-NE-P125,75% construction,2029-02-28,2029-02-28
-NE-P125,100% construction,2030-03-31,
-NE-P125,Service activation,2030-04-30,
-NE-P066,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P066,Environmental (NEPA) clearance,2026-08-25,2026-09-24
-NE-P066,BABA documentation,2026-10-23,2027-01-09
-NE-P066,25% construction,2028-04-30,2028-05-31
-NE-P066,50% construction,2028-09-30,2028-10-31
-NE-P066,75% construction,2029-02-28,
-NE-P066,100% construction,2030-03-31,
-NE-P066,Service activation,2030-04-30,
-NE-P064,Subgrant agreement signed,2026-05-01,2026-05-02
-NE-P064,Environmental (NEPA) clearance,2026-08-25,2026-08-21
-NE-P064,BABA documentation,2026-10-23,2026-10-14
-NE-P064,25% construction,2028-04-30,2028-04-30
-NE-P064,50% construction,2028-09-30,2028-09-30
-NE-P064,75% construction,2029-02-28,2029-02-28
-NE-P064,100% construction,2030-03-31,
-NE-P064,Service activation,2030-04-30,
-NE-P109,Subgrant agreement signed,2026-05-01,2026-05-03
-NE-P109,Environmental (NEPA) clearance,2026-08-25,2026-09-01
-NE-P109,BABA documentation,2026-10-23,2026-11-01
-NE-P109,25% construction,2028-04-30,2028-04-30
-NE-P109,50% construction,2028-09-30,2028-09-30
-NE-P109,75% construction,2029-02-28,2029-02-28
-NE-P109,100% construction,2030-03-31,
-NE-P109,Service activation,2030-04-30,
-NE-P089,Subgrant agreement signed,2026-05-01,2026-05-01
-NE-P089,Environmental (NEPA) clearance,2026-08-25,2026-10-24
-NE-P089,BABA documentation,2026-10-23,2026-12-17
-NE-P089,25% construction,2028-04-30,2028-05-31
-NE-P089,50% construction,2028-09-30,2028-11-30
-NE-P089,75% construction,2029-02-28,
-NE-P089,100% construction,2030-03-31,
-NE-P089,Service activation,2030-04-30,
-NE-P013,Subgrant agreement signed,2026-05-01,2026-05-03
-NE-P013,Environmental (NEPA) clearance,2026-08-25,2026-08-23
-NE-P013,BABA documentation,2026-10-23,2026-10-18
-NE-P013,25% construction,2028-04-30,2028-04-30
-NE-P013,50% construction,2028-09-30,2028-09-30
-NE-P013,75% construction,2029-02-28,2029-02-28
-NE-P013,100% construction,2030-03-31,
-NE-P013,Service activation,2030-04-30,
-NE-P145,Subgrant agreement signed,2026-05-01,2026-05-01
-NE-P145,Environmental (NEPA) clearance,2026-08-25,2026-08-17
-NE-P145,BABA documentation,2026-10-23,2026-10-16
-NE-P145,25% construction,2028-04-30,2028-04-30
-NE-P145,50% construction,2028-09-30,2028-09-30
-NE-P145,75% construction,2029-02-28,2029-02-28
-NE-P145,100% construction,2030-03-31,
-NE-P145,Service activation,2030-04-30,
-NE-P054,Subgrant agreement signed,2026-05-01,2026-05-04
-NE-P054,Environmental (NEPA) clearance,2026-08-25,2026-09-02
-NE-P054,BABA documentation,2026-10-23,2026-10-14
-NE-P054,25% construction,2028-04-30,2028-04-30
-NE-P054,50% construction,2028-09-30,2028-09-30
-NE-P054,75% construction,2029-02-28,2029-01-31
-NE-P054,100% construction,2030-03-31,
-NE-P054,Service activation,2030-04-30,
-NE-P014,Subgrant agreement signed,2026-05-01,2026-05-02
-NE-P014,Environmental (NEPA) clearance,2026-08-25,2026-08-23
-NE-P014,BABA documentation,2026-10-23,2026-10-22
-NE-P014,25% construction,2028-04-30,2028-04-30
-NE-P014,50% construction,2028-09-30,2028-09-30
-NE-P014,75% construction,2029-02-28,2029-02-28
-NE-P014,100% construction,2030-03-31,
-NE-P014,Service activation,2030-04-30,
-NE-P134,Subgrant agreement signed,2026-05-01,2026-05-09
-NE-P134,Environmental (NEPA) clearance,2026-08-25,2026-08-26
-NE-P134,BABA documentation,2026-10-23,2026-10-19
-NE-P134,25% construction,2028-04-30,2028-04-30
-NE-P134,50% construction,2028-09-30,2028-09-30
-NE-P134,75% construction,2029-02-28,2029-02-28
-NE-P134,100% construction,2030-03-31,
-NE-P134,Service activation,2030-04-30,
-NE-P003,Subgrant agreement signed,2026-05-01,2026-05-09
-NE-P003,Environmental (NEPA) clearance,2026-08-25,2026-08-25
-NE-P003,BABA documentation,2026-10-23,2026-10-30
-NE-P003,25% construction,2028-04-30,2028-04-30
-NE-P003,50% construction,2028-09-30,2028-09-30
-NE-P003,75% construction,2029-02-28,2029-01-31
-NE-P003,100% construction,2030-03-31,
-NE-P003,Service activation,2030-04-30,
-NE-P042,Subgrant agreement signed,2026-05-01,2026-05-05
-NE-P042,Environmental (NEPA) clearance,2026-08-25,2026-09-28
-NE-P042,BABA documentation,2026-10-23,2026-12-06
-NE-P042,25% construction,2028-04-30,2028-05-31
-NE-P042,50% construction,2028-09-30,2028-11-30
-NE-P042,75% construction,2029-02-28,
-NE-P042,100% construction,2030-03-31,
-NE-P042,Service activation,2030-04-30,
-NE-P005,Subgrant agreement signed,2026-05-01,2026-05-10
-NE-P005,Environmental (NEPA) clearance,2026-08-25,2026-08-29
-NE-P005,BABA documentation,2026-10-23,2026-10-20
-NE-P005,25% construction,2028-04-30,2028-05-31
-NE-P005,50% construction,2028-09-30,2028-09-30
-NE-P005,75% construction,2029-02-28,2029-02-28
-NE-P005,100% construction,2030-03-31,
-NE-P005,Service activation,2030-04-30,
-NE-P110,Subgrant agreement signed,2026-05-01,2026-05-05
-NE-P110,Environmental (NEPA) clearance,2026-08-25,2026-08-12
-NE-P110,BABA documentation,2026-10-23,2026-10-16
-NE-P110,25% construction,2028-04-30,2028-04-30
-NE-P110,50% construction,2028-09-30,2028-09-30
-NE-P110,75% construction,2029-02-28,2029-02-28
-NE-P110,100% construction,2030-03-31,
-NE-P110,Service activation,2030-04-30,
+CA-P013,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P013,Environmental (NEPA) clearance,2026-09-25,2026-10-06
+CA-P013,BABA documentation,2026-11-23,2026-11-23
+CA-P013,Permits approved,2027-02-18,2027-02-19
+CA-P013,25% construction,2028-05-31,2028-05-31
+CA-P013,50% construction,2028-10-31,2028-10-31
+CA-P013,75% construction,2029-03-31,
+CA-P013,100% construction,2030-04-30,
+CA-P013,Service activation,2030-06-01,
+CA-P053,Subgrant agreement signed,2026-06-01,2026-06-06
+CA-P053,Environmental (NEPA) clearance,2027-07-15,2027-07-21
+CA-P053,BABA documentation,2028-02-04,2028-02-14
+CA-P053,25% construction,2033-02-28,
+CA-P053,50% construction,2034-07-31,
+CA-P053,75% construction,2035-12-31,
+CA-P053,100% construction,2039-10-31,
+CA-P053,Service activation,2040-06-01,
+CA-P054,Subgrant agreement signed,2026-06-01,2026-06-07
+CA-P054,Environmental (NEPA) clearance,2026-09-25,2026-09-30
+CA-P054,BABA documentation,2026-11-23,2026-11-28
+CA-P054,Permits approved,2027-02-18,2027-02-27
+CA-P054,25% construction,2028-05-31,2028-06-30
+CA-P054,50% construction,2028-10-31,2028-10-31
+CA-P054,75% construction,2029-03-31,2029-03-31
+CA-P054,100% construction,2030-04-30,
+CA-P054,Service activation,2030-06-01,
+CA-P070,Subgrant agreement signed,2026-06-01,2026-06-07
+CA-P070,Environmental (NEPA) clearance,2026-09-25,2026-11-16
+CA-P070,BABA documentation,2026-11-23,2026-12-31
+CA-P070,Permits approved,2027-02-18,2027-05-08
+CA-P070,25% construction,2028-05-31,2028-06-30
+CA-P070,50% construction,2028-10-31,2028-12-31
+CA-P070,75% construction,2029-03-31,
+CA-P070,100% construction,2030-04-30,
+CA-P070,Service activation,2030-06-01,
+CA-P018,Subgrant agreement signed,2026-06-01,2026-06-03
+CA-P018,Environmental (NEPA) clearance,2026-09-25,2026-10-05
+CA-P018,BABA documentation,2026-11-23,2026-11-09
+CA-P018,Permits approved,2027-02-18,2027-02-07
+CA-P018,25% construction,2028-05-31,2028-05-31
+CA-P018,50% construction,2028-10-31,2028-10-31
+CA-P018,75% construction,2029-03-31,2029-03-31
+CA-P018,100% construction,2030-04-30,
+CA-P018,Service activation,2030-06-01,
+CA-P034,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P034,Environmental (NEPA) clearance,2026-09-25,2026-09-25
+CA-P034,BABA documentation,2026-11-23,2026-12-02
+CA-P034,Permits approved,2027-02-18,2027-02-07
+CA-P034,25% construction,2028-05-31,2028-05-31
+CA-P034,50% construction,2028-10-31,2028-10-31
+CA-P034,75% construction,2029-03-31,2029-03-31
+CA-P034,100% construction,2030-04-30,
+CA-P034,Service activation,2030-06-01,
+CA-P068,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P068,Environmental (NEPA) clearance,2026-09-25,2026-10-05
+CA-P068,BABA documentation,2026-11-23,2026-11-21
+CA-P068,Permits approved,2027-02-18,2027-02-26
+CA-P068,25% construction,2028-05-31,2028-05-31
+CA-P068,50% construction,2028-10-31,2028-10-31
+CA-P068,75% construction,2029-03-31,2029-03-31
+CA-P068,100% construction,2030-04-30,
+CA-P068,Service activation,2030-06-01,
+CA-P047,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P047,Environmental (NEPA) clearance,2026-09-25,2026-09-19
+CA-P047,BABA documentation,2026-11-23,2026-11-09
+CA-P047,Permits approved,2027-02-18,2027-02-06
+CA-P047,25% construction,2028-05-31,2028-06-30
+CA-P047,50% construction,2028-10-31,2028-10-31
+CA-P047,75% construction,2029-03-31,2029-03-31
+CA-P047,100% construction,2030-04-30,
+CA-P047,Service activation,2030-06-01,
+CA-P066,Subgrant agreement signed,2026-06-01,2026-06-10
+CA-P066,Environmental (NEPA) clearance,2027-07-15,2027-07-26
+CA-P066,BABA documentation,2028-02-04,2028-01-31
+CA-P066,25% construction,2033-02-28,
+CA-P066,50% construction,2034-07-31,
+CA-P066,75% construction,2035-12-31,
+CA-P066,100% construction,2039-10-31,
+CA-P066,Service activation,2040-06-01,
+CA-P014,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P014,Environmental (NEPA) clearance,2026-09-25,2027-01-24
+CA-P014,BABA documentation,2026-11-23,2027-05-17
+CA-P014,Permits approved,2027-02-18,2027-09-27
+CA-P014,25% construction,2028-05-31,2028-09-30
+CA-P014,50% construction,2028-10-31,
+CA-P014,75% construction,2029-03-31,
+CA-P014,100% construction,2030-04-30,
+CA-P014,Service activation,2030-06-01,
+CA-P024,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P024,Environmental (NEPA) clearance,2026-09-25,2026-09-17
+CA-P024,BABA documentation,2026-11-23,2026-11-09
+CA-P024,Permits approved,2027-02-18,2027-02-16
+CA-P024,25% construction,2028-05-31,2028-06-30
+CA-P024,50% construction,2028-10-31,2028-10-31
+CA-P024,75% construction,2029-03-31,2029-03-31
+CA-P024,100% construction,2030-04-30,
+CA-P024,Service activation,2030-06-01,
+CA-P052,Subgrant agreement signed,2026-06-01,2026-06-03
+CA-P052,Environmental (NEPA) clearance,2026-09-25,2026-09-11
+CA-P052,BABA documentation,2026-11-23,2026-11-29
+CA-P052,Permits approved,2027-02-18,2027-02-11
+CA-P052,25% construction,2028-05-31,2028-05-31
+CA-P052,50% construction,2028-10-31,2028-10-31
+CA-P052,75% construction,2029-03-31,
+CA-P052,100% construction,2030-04-30,
+CA-P052,Service activation,2030-06-01,
+CA-P057,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P057,Environmental (NEPA) clearance,2026-09-25,2026-09-26
+CA-P057,BABA documentation,2026-11-23,2026-11-29
+CA-P057,Permits approved,2027-02-18,2027-02-09
+CA-P057,25% construction,2028-05-31,2028-05-31
+CA-P057,50% construction,2028-10-31,2028-10-31
+CA-P057,75% construction,2029-03-31,2029-03-31
+CA-P057,100% construction,2030-04-30,
+CA-P057,Service activation,2030-06-01,
+CA-P008,Subgrant agreement signed,2026-06-01,2026-06-06
+CA-P008,Environmental (NEPA) clearance,2026-09-25,2026-09-27
+CA-P008,BABA documentation,2026-11-23,2026-11-16
+CA-P008,Permits approved,2027-02-18,2027-02-20
+CA-P008,25% construction,2028-05-31,2028-05-31
+CA-P008,50% construction,2028-10-31,2028-10-31
+CA-P008,75% construction,2029-03-31,2029-03-31
+CA-P008,100% construction,2030-04-30,
+CA-P008,Service activation,2030-06-01,
+CA-P078,Subgrant agreement signed,2026-06-01,2026-06-07
+CA-P078,Environmental (NEPA) clearance,2026-09-25,2026-10-01
+CA-P078,BABA documentation,2026-11-23,2026-11-19
+CA-P078,Permits approved,2027-02-18,2027-02-14
+CA-P078,25% construction,2028-05-31,2028-05-31
+CA-P078,50% construction,2028-10-31,2028-10-31
+CA-P078,75% construction,2029-03-31,2029-02-28
+CA-P078,100% construction,2030-04-30,
+CA-P078,Service activation,2030-06-01,
+CA-P041,Subgrant agreement signed,2026-06-01,2026-06-02
+CA-P041,Environmental (NEPA) clearance,2026-09-25,2026-10-05
+CA-P041,BABA documentation,2026-11-23,2026-11-28
+CA-P041,Permits approved,2027-02-18,2027-02-24
+CA-P041,25% construction,2028-05-31,2028-05-31
+CA-P041,50% construction,2028-10-31,2028-10-31
+CA-P041,75% construction,2029-03-31,2029-03-31
+CA-P041,100% construction,2030-04-30,
+CA-P041,Service activation,2030-06-01,
+CA-P035,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P035,Environmental (NEPA) clearance,2026-09-25,2026-09-18
+CA-P035,BABA documentation,2026-11-23,2026-11-24
+CA-P035,Permits approved,2027-02-18,2027-02-16
+CA-P035,25% construction,2028-05-31,2028-05-31
+CA-P035,50% construction,2028-10-31,2028-10-31
+CA-P035,75% construction,2029-03-31,2029-03-31
+CA-P035,100% construction,2030-04-30,
+CA-P035,Service activation,2030-06-01,
+CA-P003,Subgrant agreement signed,2026-06-01,2026-06-10
+CA-P003,Environmental (NEPA) clearance,2026-09-25,2026-09-16
+CA-P003,BABA documentation,2026-11-23,2026-11-20
+CA-P003,Permits approved,2027-02-18,2027-02-09
+CA-P003,25% construction,2028-05-31,2028-05-31
+CA-P003,50% construction,2028-10-31,2028-10-31
+CA-P003,75% construction,2029-03-31,
+CA-P003,100% construction,2030-04-30,
+CA-P003,Service activation,2030-06-01,
+CA-P005,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P005,Environmental (NEPA) clearance,2026-09-25,2026-09-28
+CA-P005,BABA documentation,2026-11-23,2026-11-12
+CA-P005,Permits approved,2027-02-18,2027-02-14
+CA-P005,25% construction,2028-05-31,2028-06-30
+CA-P005,50% construction,2028-10-31,2028-10-31
+CA-P005,75% construction,2029-03-31,2029-03-31
+CA-P005,100% construction,2030-04-30,
+CA-P005,Service activation,2030-06-01,
+CA-P019,Subgrant agreement signed,2026-06-01,2026-06-03
+CA-P019,Environmental (NEPA) clearance,2026-09-25,2026-10-02
+CA-P019,BABA documentation,2026-11-23,2026-11-23
+CA-P019,Permits approved,2027-02-18,2027-02-25
+CA-P019,25% construction,2028-05-31,2028-05-31
+CA-P019,50% construction,2028-10-31,2028-10-31
+CA-P019,75% construction,2029-03-31,2029-02-28
+CA-P019,100% construction,2030-04-30,
+CA-P019,Service activation,2030-06-01,
+CA-P073,Subgrant agreement signed,2026-06-01,2026-06-01
+CA-P073,Environmental (NEPA) clearance,2026-09-25,2026-10-04
+CA-P073,BABA documentation,2026-11-23,2026-12-01
+CA-P073,Permits approved,2027-02-18,2027-02-24
+CA-P073,25% construction,2028-05-31,2028-05-31
+CA-P073,50% construction,2028-10-31,2028-10-31
+CA-P073,75% construction,2029-03-31,2029-03-31
+CA-P073,100% construction,2030-04-30,
+CA-P073,Service activation,2030-06-01,
+CA-P074,Subgrant agreement signed,2026-06-01,2026-06-07
+CA-P074,Environmental (NEPA) clearance,2026-09-25,2026-11-17
+CA-P074,BABA documentation,2026-11-23,2026-12-27
+CA-P074,Permits approved,2027-02-18,2027-04-27
+CA-P074,25% construction,2028-05-31,2028-06-30
+CA-P074,50% construction,2028-10-31,2028-12-31
+CA-P074,75% construction,2029-03-31,
+CA-P074,100% construction,2030-04-30,
+CA-P074,Service activation,2030-06-01,
+CA-P039,Subgrant agreement signed,2026-06-01,2026-06-03
+CA-P039,Environmental (NEPA) clearance,2026-09-25,2026-11-06
+CA-P039,BABA documentation,2026-11-23,2026-12-19
+CA-P039,Permits approved,2027-02-18,2027-04-28
+CA-P039,25% construction,2028-05-31,2028-06-30
+CA-P039,50% construction,2028-10-31,2028-12-31
+CA-P039,75% construction,2029-03-31,
+CA-P039,100% construction,2030-04-30,
+CA-P039,Service activation,2030-06-01,
+CA-P038,Subgrant agreement signed,2026-06-01,2026-06-08
+CA-P038,Environmental (NEPA) clearance,2026-09-25,2026-10-04
+CA-P038,BABA documentation,2026-11-23,2026-12-03
+CA-P038,Permits approved,2027-02-18,2027-02-15
+CA-P038,25% construction,2028-05-31,2028-06-30
+CA-P038,50% construction,2028-10-31,2028-10-31
+CA-P038,75% construction,2029-03-31,2029-03-31
+CA-P038,100% construction,2030-04-30,
+CA-P038,Service activation,2030-06-01,
+CA-P060,Subgrant agreement signed,2026-06-01,2026-06-01
+CA-P060,Environmental (NEPA) clearance,2026-09-25,2027-01-15
+CA-P060,BABA documentation,2026-11-23,2027-07-02
+CA-P060,Permits approved,2027-02-18,2027-07-28
+CA-P060,25% construction,2028-05-31,2028-08-31
+CA-P060,50% construction,2028-10-31,
+CA-P060,75% construction,2029-03-31,
+CA-P060,100% construction,2030-04-30,
+CA-P060,Service activation,2030-06-01,
+CA-P037,Subgrant agreement signed,2026-06-01,2026-06-01
+CA-P037,Environmental (NEPA) clearance,2026-09-25,2026-09-16
+CA-P037,BABA documentation,2026-11-23,2026-12-03
+CA-P037,Permits approved,2027-02-18,2027-02-18
+CA-P037,25% construction,2028-05-31,2028-05-31
+CA-P037,50% construction,2028-10-31,2028-10-31
+CA-P037,75% construction,2029-03-31,2029-03-31
+CA-P037,100% construction,2030-04-30,
+CA-P037,Service activation,2030-06-01,
+CA-P006,Subgrant agreement signed,2026-06-01,2026-06-03
+CA-P006,Environmental (NEPA) clearance,2026-09-25,2026-10-05
+CA-P006,BABA documentation,2026-11-23,2026-11-19
+CA-P006,Permits approved,2027-02-18,2027-02-28
+CA-P006,25% construction,2028-05-31,2028-05-31
+CA-P006,50% construction,2028-10-31,2028-10-31
+CA-P006,75% construction,2029-03-31,2029-03-31
+CA-P006,100% construction,2030-04-30,
+CA-P006,Service activation,2030-06-01,
+CA-P007,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P007,Environmental (NEPA) clearance,2026-09-25,2026-11-26
+CA-P007,BABA documentation,2026-11-23,2026-12-21
+CA-P007,Permits approved,2027-02-18,2027-03-24
+CA-P007,25% construction,2028-05-31,2028-06-30
+CA-P007,50% construction,2028-10-31,2028-12-31
+CA-P007,75% construction,2029-03-31,
+CA-P007,100% construction,2030-04-30,
+CA-P007,Service activation,2030-06-01,
+CA-P069,Subgrant agreement signed,2026-06-01,2026-06-05
+CA-P069,Environmental (NEPA) clearance,2026-09-25,2026-09-26
+CA-P069,BABA documentation,2026-11-23,2026-11-27
+CA-P069,Permits approved,2027-02-18,2027-02-17
+CA-P069,25% construction,2028-05-31,2028-05-31
+CA-P069,50% construction,2028-10-31,2028-10-31
+CA-P069,75% construction,2029-03-31,2029-03-31
+CA-P069,100% construction,2030-04-30,
+CA-P069,Service activation,2030-06-01,
+CA-P063,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P063,Environmental (NEPA) clearance,2026-09-25,2026-10-03
+CA-P063,BABA documentation,2026-11-23,2026-12-04
+CA-P063,Permits approved,2027-02-18,2027-02-04
+CA-P063,25% construction,2028-05-31,2028-05-31
+CA-P063,50% construction,2028-10-31,2028-10-31
+CA-P063,75% construction,2029-03-31,2029-03-31
+CA-P063,100% construction,2030-04-30,
+CA-P063,Service activation,2030-06-01,
+CA-P030,Subgrant agreement signed,2026-06-01,2026-06-10
+CA-P030,Environmental (NEPA) clearance,2026-09-25,2026-09-25
+CA-P030,BABA documentation,2026-11-23,2026-11-17
+CA-P030,Permits approved,2027-02-18,2027-02-19
+CA-P030,25% construction,2028-05-31,2028-06-30
+CA-P030,50% construction,2028-10-31,2028-10-31
+CA-P030,75% construction,2029-03-31,2029-03-31
+CA-P030,100% construction,2030-04-30,
+CA-P030,Service activation,2030-06-01,
+CA-P027,Subgrant agreement signed,2026-06-01,2026-06-10
+CA-P027,Environmental (NEPA) clearance,2026-09-25,2026-10-05
+CA-P027,BABA documentation,2026-11-23,2026-11-18
+CA-P027,Permits approved,2027-02-18,2027-02-23
+CA-P027,25% construction,2028-05-31,2028-05-31
+CA-P027,50% construction,2028-10-31,2028-10-31
+CA-P027,75% construction,2029-03-31,
+CA-P027,100% construction,2030-04-30,
+CA-P027,Service activation,2030-06-01,
+CA-P023,Subgrant agreement signed,2026-06-01,2026-06-05
+CA-P023,Environmental (NEPA) clearance,2026-09-25,2026-10-05
+CA-P023,BABA documentation,2026-11-23,2026-11-18
+CA-P023,Permits approved,2027-02-18,2027-02-28
+CA-P023,25% construction,2028-05-31,2028-05-31
+CA-P023,50% construction,2028-10-31,2028-10-31
+CA-P023,75% construction,2029-03-31,2029-03-31
+CA-P023,100% construction,2030-04-30,
+CA-P023,Service activation,2030-06-01,
+CA-P059,Subgrant agreement signed,2026-06-01,2026-06-01
+CA-P059,Environmental (NEPA) clearance,2026-09-25,2026-10-25
+CA-P059,BABA documentation,2026-11-23,2026-12-31
+CA-P059,Permits approved,2027-02-18,2027-04-28
+CA-P059,25% construction,2028-05-31,2028-06-30
+CA-P059,50% construction,2028-10-31,2028-12-31
+CA-P059,75% construction,2029-03-31,
+CA-P059,100% construction,2030-04-30,
+CA-P059,Service activation,2030-06-01,
+CA-P001,Subgrant agreement signed,2026-06-01,2026-06-08
+CA-P001,Environmental (NEPA) clearance,2026-09-25,2026-09-12
+CA-P001,BABA documentation,2026-11-23,2026-11-14
+CA-P001,Permits approved,2027-02-18,2027-02-19
+CA-P001,25% construction,2028-05-31,2028-05-31
+CA-P001,50% construction,2028-10-31,2028-10-31
+CA-P001,75% construction,2029-03-31,2029-03-31
+CA-P001,100% construction,2030-04-30,
+CA-P001,Service activation,2030-06-01,
+CA-P061,Subgrant agreement signed,2026-06-01,2026-06-05
+CA-P061,Environmental (NEPA) clearance,2026-09-25,2026-09-26
+CA-P061,BABA documentation,2026-11-23,2026-11-23
+CA-P061,Permits approved,2027-02-18,2027-02-04
+CA-P061,25% construction,2028-05-31,2028-05-31
+CA-P061,50% construction,2028-10-31,2028-10-31
+CA-P061,75% construction,2029-03-31,2029-03-31
+CA-P061,100% construction,2030-04-30,
+CA-P061,Service activation,2030-06-01,
+CA-P012,Subgrant agreement signed,2026-06-01,2026-06-03
+CA-P012,Environmental (NEPA) clearance,2026-09-25,2026-09-25
+CA-P012,BABA documentation,2026-11-23,2026-11-16
+CA-P012,Permits approved,2027-02-18,2027-02-10
+CA-P012,25% construction,2028-05-31,2028-05-31
+CA-P012,50% construction,2028-10-31,2028-10-31
+CA-P012,75% construction,2029-03-31,2029-02-28
+CA-P012,100% construction,2030-04-30,
+CA-P012,Service activation,2030-06-01,
+CA-P064,Subgrant agreement signed,2026-06-01,2026-06-06
+CA-P064,Environmental (NEPA) clearance,2026-09-25,2026-10-03
+CA-P064,BABA documentation,2026-11-23,2026-11-11
+CA-P064,Permits approved,2027-02-18,2027-02-04
+CA-P064,25% construction,2028-05-31,2028-06-30
+CA-P064,50% construction,2028-10-31,2028-10-31
+CA-P064,75% construction,2029-03-31,2029-03-31
+CA-P064,100% construction,2030-04-30,
+CA-P064,Service activation,2030-06-01,
+CA-P033,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P033,Environmental (NEPA) clearance,2026-09-25,2026-10-29
+CA-P033,BABA documentation,2026-11-23,2026-12-21
+CA-P033,Permits approved,2027-02-18,2027-03-21
+CA-P033,25% construction,2028-05-31,2028-07-31
+CA-P033,50% construction,2028-10-31,2029-01-31
+CA-P033,75% construction,2029-03-31,
+CA-P033,100% construction,2030-04-30,
+CA-P033,Service activation,2030-06-01,
+CA-P002,Subgrant agreement signed,2026-06-01,2026-06-08
+CA-P002,Environmental (NEPA) clearance,2026-09-25,2026-09-11
+CA-P002,BABA documentation,2026-11-23,2026-11-18
+CA-P002,Permits approved,2027-02-18,2027-02-24
+CA-P002,25% construction,2028-05-31,2028-05-31
+CA-P002,50% construction,2028-10-31,2028-10-31
+CA-P002,75% construction,2029-03-31,2029-03-31
+CA-P002,100% construction,2030-04-30,
+CA-P002,Service activation,2030-06-01,
+CA-P067,Subgrant agreement signed,2026-06-01,2026-06-08
+CA-P067,Environmental (NEPA) clearance,2026-09-25,2026-10-02
+CA-P067,BABA documentation,2026-11-23,2026-11-14
+CA-P067,Permits approved,2027-02-18,2027-02-26
+CA-P067,25% construction,2028-05-31,2028-05-31
+CA-P067,50% construction,2028-10-31,2028-10-31
+CA-P067,75% construction,2029-03-31,2029-03-31
+CA-P067,100% construction,2030-04-30,
+CA-P067,Service activation,2030-06-01,
+CA-P036,Subgrant agreement signed,2026-06-01,2026-06-02
+CA-P036,Environmental (NEPA) clearance,2026-09-25,2026-10-05
+CA-P036,BABA documentation,2026-11-23,2026-11-16
+CA-P036,Permits approved,2027-02-18,2027-02-14
+CA-P036,25% construction,2028-05-31,2028-05-31
+CA-P036,50% construction,2028-10-31,2028-10-31
+CA-P036,75% construction,2029-03-31,2029-02-28
+CA-P036,100% construction,2030-04-30,
+CA-P036,Service activation,2030-06-01,
+CA-P032,Subgrant agreement signed,2026-06-01,2026-06-03
+CA-P032,Environmental (NEPA) clearance,2026-09-25,2026-09-25
+CA-P032,BABA documentation,2026-11-23,2026-11-20
+CA-P032,Permits approved,2027-02-18,2027-02-28
+CA-P032,25% construction,2028-05-31,2028-05-31
+CA-P032,50% construction,2028-10-31,2028-10-31
+CA-P032,75% construction,2029-03-31,2029-02-28
+CA-P032,100% construction,2030-04-30,
+CA-P032,Service activation,2030-06-01,
+CA-P020,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P020,Environmental (NEPA) clearance,2026-09-25,2026-09-17
+CA-P020,BABA documentation,2026-11-23,2026-12-01
+CA-P020,Permits approved,2027-02-18,2027-02-06
+CA-P020,25% construction,2028-05-31,2028-05-31
+CA-P020,50% construction,2028-10-31,2028-10-31
+CA-P020,75% construction,2029-03-31,2029-02-28
+CA-P020,100% construction,2030-04-30,
+CA-P020,Service activation,2030-06-01,
+CA-P022,Subgrant agreement signed,2026-06-01,2026-06-08
+CA-P022,Environmental (NEPA) clearance,2026-09-25,2026-10-02
+CA-P022,BABA documentation,2026-11-23,2026-12-03
+CA-P022,Permits approved,2027-02-18,2027-02-13
+CA-P022,25% construction,2028-05-31,2028-05-31
+CA-P022,50% construction,2028-10-31,2028-10-31
+CA-P022,75% construction,2029-03-31,2029-02-28
+CA-P022,100% construction,2030-04-30,
+CA-P022,Service activation,2030-06-01,
+CA-P026,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P026,Environmental (NEPA) clearance,2026-09-25,2026-10-04
+CA-P026,BABA documentation,2026-11-23,2026-11-18
+CA-P026,Permits approved,2027-02-18,2027-03-01
+CA-P026,25% construction,2028-05-31,2028-05-31
+CA-P026,50% construction,2028-10-31,2028-10-31
+CA-P026,75% construction,2029-03-31,2029-02-28
+CA-P026,100% construction,2030-04-30,
+CA-P026,Service activation,2030-06-01,
+CA-P062,Subgrant agreement signed,2026-06-01,2026-06-05
+CA-P062,Environmental (NEPA) clearance,2026-09-25,2026-10-04
+CA-P062,BABA documentation,2026-11-23,2026-11-30
+CA-P062,Permits approved,2027-02-18,2027-02-13
+CA-P062,25% construction,2028-05-31,2028-05-31
+CA-P062,50% construction,2028-10-31,2028-10-31
+CA-P062,75% construction,2029-03-31,2029-03-31
+CA-P062,100% construction,2030-04-30,
+CA-P062,Service activation,2030-06-01,
+CA-P031,Subgrant agreement signed,2026-06-01,2026-06-08
+CA-P031,Environmental (NEPA) clearance,2026-09-25,2026-12-04
+CA-P031,BABA documentation,2026-11-23,2027-01-13
+CA-P031,Permits approved,2027-02-18,2027-04-27
+CA-P031,25% construction,2028-05-31,2028-06-30
+CA-P031,50% construction,2028-10-31,2028-12-31
+CA-P031,75% construction,2029-03-31,
+CA-P031,100% construction,2030-04-30,
+CA-P031,Service activation,2030-06-01,
+CA-P021,Subgrant agreement signed,2026-06-01,2026-06-08
+CA-P021,Environmental (NEPA) clearance,2026-09-25,2026-12-19
+CA-P021,BABA documentation,2026-11-23,2027-01-13
+CA-P021,Permits approved,2027-02-18,2027-05-09
+CA-P021,25% construction,2028-05-31,2028-06-30
+CA-P021,50% construction,2028-10-31,2028-12-31
+CA-P021,75% construction,2029-03-31,
+CA-P021,100% construction,2030-04-30,
+CA-P021,Service activation,2030-06-01,
+CA-P050,Subgrant agreement signed,2026-06-01,2026-06-10
+CA-P050,Environmental (NEPA) clearance,2026-09-25,2026-09-22
+CA-P050,BABA documentation,2026-11-23,2026-12-04
+CA-P050,Permits approved,2027-02-18,2027-02-04
+CA-P050,25% construction,2028-05-31,2028-06-30
+CA-P050,50% construction,2028-10-31,2028-10-31
+CA-P050,75% construction,2029-03-31,2029-03-31
+CA-P050,100% construction,2030-04-30,
+CA-P050,Service activation,2030-06-01,
+CA-P025,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P025,Environmental (NEPA) clearance,2026-09-25,2026-11-21
+CA-P025,BABA documentation,2026-11-23,2027-02-19
+CA-P025,Permits approved,2027-02-18,2027-04-26
+CA-P025,25% construction,2028-05-31,2028-06-30
+CA-P025,50% construction,2028-10-31,2028-12-31
+CA-P025,75% construction,2029-03-31,
+CA-P025,100% construction,2030-04-30,
+CA-P025,Service activation,2030-06-01,
+CA-P072,Subgrant agreement signed,2026-06-01,2026-06-06
+CA-P072,Environmental (NEPA) clearance,2026-09-25,2026-09-29
+CA-P072,BABA documentation,2026-11-23,2026-12-01
+CA-P072,Permits approved,2027-02-18,2027-02-22
+CA-P072,25% construction,2028-05-31,2028-05-31
+CA-P072,50% construction,2028-10-31,2028-10-31
+CA-P072,75% construction,2029-03-31,2029-02-28
+CA-P072,100% construction,2030-04-30,
+CA-P072,Service activation,2030-06-01,
+CA-P081,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P081,Environmental (NEPA) clearance,2026-09-25,2026-09-11
+CA-P081,BABA documentation,2026-11-23,2026-12-02
+CA-P081,Permits approved,2027-02-18,2027-02-21
+CA-P081,25% construction,2028-05-31,2028-06-30
+CA-P081,50% construction,2028-10-31,2028-10-31
+CA-P081,75% construction,2029-03-31,
+CA-P081,100% construction,2030-04-30,
+CA-P081,Service activation,2030-06-01,
+CA-P040,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P040,Environmental (NEPA) clearance,2026-09-25,2026-09-26
+CA-P040,BABA documentation,2026-11-23,2026-11-29
+CA-P040,Permits approved,2027-02-18,2027-02-18
+CA-P040,25% construction,2028-05-31,2028-06-30
+CA-P040,50% construction,2028-10-31,2028-10-31
+CA-P040,75% construction,2029-03-31,2029-03-31
+CA-P040,100% construction,2030-04-30,
+CA-P040,Service activation,2030-06-01,
+CA-P055,Subgrant agreement signed,2026-06-01,2026-06-01
+CA-P055,Environmental (NEPA) clearance,2026-09-25,2026-09-11
+CA-P055,BABA documentation,2026-11-23,2026-11-09
+CA-P055,Permits approved,2027-02-18,2027-02-15
+CA-P055,25% construction,2028-05-31,2028-05-31
+CA-P055,50% construction,2028-10-31,2028-10-31
+CA-P055,75% construction,2029-03-31,2029-02-28
+CA-P055,100% construction,2030-04-30,
+CA-P055,Service activation,2030-06-01,
+CA-P048,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P048,Environmental (NEPA) clearance,2026-09-25,2026-09-17
+CA-P048,BABA documentation,2026-11-23,2026-11-22
+CA-P048,Permits approved,2027-02-18,2027-02-19
+CA-P048,25% construction,2028-05-31,2028-06-30
+CA-P048,50% construction,2028-10-31,2028-10-31
+CA-P048,75% construction,2029-03-31,2029-03-31
+CA-P048,100% construction,2030-04-30,
+CA-P048,Service activation,2030-06-01,
+CA-P017,Subgrant agreement signed,2026-06-01,2026-06-02
+CA-P017,Environmental (NEPA) clearance,2026-09-25,2026-10-03
+CA-P017,BABA documentation,2026-11-23,2026-11-28
+CA-P017,Permits approved,2027-02-18,2027-02-18
+CA-P017,25% construction,2028-05-31,2028-05-31
+CA-P017,50% construction,2028-10-31,2028-10-31
+CA-P017,75% construction,2029-03-31,2029-02-28
+CA-P017,100% construction,2030-04-30,
+CA-P017,Service activation,2030-06-01,
+CA-P075,Subgrant agreement signed,2026-06-01,2026-06-05
+CA-P075,Environmental (NEPA) clearance,2026-09-25,2026-09-21
+CA-P075,BABA documentation,2026-11-23,2026-11-13
+CA-P075,Permits approved,2027-02-18,2027-02-05
+CA-P075,25% construction,2028-05-31,2028-06-30
+CA-P075,50% construction,2028-10-31,2028-10-31
+CA-P075,75% construction,2029-03-31,2029-03-31
+CA-P075,100% construction,2030-04-30,
+CA-P075,Service activation,2030-06-01,
+CA-P042,Subgrant agreement signed,2026-06-01,2026-06-06
+CA-P042,Environmental (NEPA) clearance,2026-09-25,2026-09-23
+CA-P042,BABA documentation,2026-11-23,2026-11-16
+CA-P042,Permits approved,2027-02-18,2027-02-25
+CA-P042,25% construction,2028-05-31,2028-05-31
+CA-P042,50% construction,2028-10-31,2028-10-31
+CA-P042,75% construction,2029-03-31,2029-03-31
+CA-P042,100% construction,2030-04-30,
+CA-P042,Service activation,2030-06-01,
+CA-P079,Subgrant agreement signed,2026-06-01,2026-06-08
+CA-P079,Environmental (NEPA) clearance,2026-09-25,2026-12-13
+CA-P079,BABA documentation,2026-11-23,2026-12-17
+CA-P079,Permits approved,2027-02-18,2027-05-04
+CA-P079,25% construction,2028-05-31,2028-06-30
+CA-P079,50% construction,2028-10-31,2028-12-31
+CA-P079,75% construction,2029-03-31,
+CA-P079,100% construction,2030-04-30,
+CA-P079,Service activation,2030-06-01,
+CA-P077,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P077,Environmental (NEPA) clearance,2026-09-25,2026-11-17
+CA-P077,BABA documentation,2026-11-23,2027-01-23
+CA-P077,Permits approved,2027-02-18,2027-05-12
+CA-P077,25% construction,2028-05-31,2028-07-31
+CA-P077,50% construction,2028-10-31,2029-01-31
+CA-P077,75% construction,2029-03-31,
+CA-P077,100% construction,2030-04-30,
+CA-P077,Service activation,2030-06-01,
+CA-P045,Subgrant agreement signed,2026-06-01,2026-06-03
+CA-P045,Environmental (NEPA) clearance,2026-09-25,2026-09-17
+CA-P045,BABA documentation,2026-11-23,2026-11-12
+CA-P045,Permits approved,2027-02-18,2027-02-16
+CA-P045,25% construction,2028-05-31,2028-05-31
+CA-P045,50% construction,2028-10-31,2028-10-31
+CA-P045,75% construction,2029-03-31,2029-02-28
+CA-P045,100% construction,2030-04-30,
+CA-P045,Service activation,2030-06-01,
+CA-P016,Subgrant agreement signed,2026-06-01,2026-06-02
+CA-P016,Environmental (NEPA) clearance,2026-09-25,2026-09-17
+CA-P016,BABA documentation,2026-11-23,2026-11-19
+CA-P016,Permits approved,2027-02-18,2027-02-23
+CA-P016,25% construction,2028-05-31,2028-06-30
+CA-P016,50% construction,2028-10-31,2028-10-31
+CA-P016,75% construction,2029-03-31,2029-03-31
+CA-P016,100% construction,2030-04-30,
+CA-P016,Service activation,2030-06-01,
+CA-P056,Subgrant agreement signed,2026-06-01,2026-06-06
+CA-P056,Environmental (NEPA) clearance,2026-09-25,2026-09-15
+CA-P056,BABA documentation,2026-11-23,2026-11-23
+CA-P056,Permits approved,2027-02-18,2027-02-07
+CA-P056,25% construction,2028-05-31,2028-05-31
+CA-P056,50% construction,2028-10-31,2028-10-31
+CA-P056,75% construction,2029-03-31,2029-03-31
+CA-P056,100% construction,2030-04-30,
+CA-P056,Service activation,2030-06-01,
+CA-P044,Subgrant agreement signed,2026-06-01,2026-06-01
+CA-P044,Environmental (NEPA) clearance,2026-09-25,2026-10-31
+CA-P044,BABA documentation,2026-11-23,2027-02-07
+CA-P044,Permits approved,2027-02-18,2027-03-27
+CA-P044,25% construction,2028-05-31,2028-06-30
+CA-P044,50% construction,2028-10-31,2029-01-31
+CA-P044,75% construction,2029-03-31,
+CA-P044,100% construction,2030-04-30,
+CA-P044,Service activation,2030-06-01,
+CA-P015,Subgrant agreement signed,2026-06-01,2026-06-06
+CA-P015,Environmental (NEPA) clearance,2026-09-25,2026-09-30
+CA-P015,BABA documentation,2026-11-23,2026-11-25
+CA-P015,Permits approved,2027-02-18,2027-02-12
+CA-P015,25% construction,2028-05-31,2028-05-31
+CA-P015,50% construction,2028-10-31,2028-10-31
+CA-P015,75% construction,2029-03-31,2029-02-28
+CA-P015,100% construction,2030-04-30,
+CA-P015,Service activation,2030-06-01,
+CA-P071,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P071,Environmental (NEPA) clearance,2026-09-25,2026-11-14
+CA-P071,BABA documentation,2026-11-23,2027-02-10
+CA-P071,Permits approved,2027-02-18,2027-04-13
+CA-P071,25% construction,2028-05-31,2028-06-30
+CA-P071,50% construction,2028-10-31,2028-12-31
+CA-P071,75% construction,2029-03-31,
+CA-P071,100% construction,2030-04-30,
+CA-P071,Service activation,2030-06-01,
+CA-P076,Subgrant agreement signed,2026-06-01,2026-06-08
+CA-P076,Environmental (NEPA) clearance,2026-09-25,2026-10-01
+CA-P076,BABA documentation,2026-11-23,2026-11-12
+CA-P076,Permits approved,2027-02-18,2027-02-09
+CA-P076,25% construction,2028-05-31,2028-05-31
+CA-P076,50% construction,2028-10-31,2028-10-31
+CA-P076,75% construction,2029-03-31,2029-02-28
+CA-P076,100% construction,2030-04-30,
+CA-P076,Service activation,2030-06-01,
+CA-P046,Subgrant agreement signed,2026-06-01,2026-06-02
+CA-P046,Environmental (NEPA) clearance,2026-09-25,2026-11-30
+CA-P046,BABA documentation,2026-11-23,2027-02-11
+CA-P046,Permits approved,2027-02-18,2027-03-20
+CA-P046,25% construction,2028-05-31,2028-07-31
+CA-P046,50% construction,2028-10-31,2029-01-31
+CA-P046,75% construction,2029-03-31,
+CA-P046,100% construction,2030-04-30,
+CA-P046,Service activation,2030-06-01,
+CA-P028,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P028,Environmental (NEPA) clearance,2026-09-25,2026-10-04
+CA-P028,BABA documentation,2026-11-23,2026-11-24
+CA-P028,Permits approved,2027-02-18,2027-02-04
+CA-P028,25% construction,2028-05-31,2028-06-30
+CA-P028,50% construction,2028-10-31,2028-10-31
+CA-P028,75% construction,2029-03-31,2029-03-31
+CA-P028,100% construction,2030-04-30,
+CA-P028,Service activation,2030-06-01,
+CA-P004,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P004,Environmental (NEPA) clearance,2026-09-25,2026-09-11
+CA-P004,BABA documentation,2026-11-23,2026-11-25
+CA-P004,Permits approved,2027-02-18,2027-02-27
+CA-P004,25% construction,2028-05-31,2028-05-31
+CA-P004,50% construction,2028-10-31,2028-10-31
+CA-P004,75% construction,2029-03-31,2029-03-31
+CA-P004,100% construction,2030-04-30,
+CA-P004,Service activation,2030-06-01,
+CA-P043,Subgrant agreement signed,2026-06-01,2026-06-07
+CA-P043,Environmental (NEPA) clearance,2026-09-25,2026-11-27
+CA-P043,BABA documentation,2026-11-23,2027-02-06
+CA-P043,Permits approved,2027-02-18,2027-03-29
+CA-P043,25% construction,2028-05-31,2028-06-30
+CA-P043,50% construction,2028-10-31,2028-12-31
+CA-P043,75% construction,2029-03-31,
+CA-P043,100% construction,2030-04-30,
+CA-P043,Service activation,2030-06-01,
+CA-P082,Subgrant agreement signed,2026-06-01,2026-06-07
+CA-P082,Environmental (NEPA) clearance,2026-09-25,2026-09-14
+CA-P082,BABA documentation,2026-11-23,2026-11-24
+CA-P082,Permits approved,2027-02-18,2027-02-20
+CA-P082,25% construction,2028-05-31,2028-05-31
+CA-P082,50% construction,2028-10-31,2028-10-31
+CA-P082,75% construction,2029-03-31,2029-03-31
+CA-P082,100% construction,2030-04-30,
+CA-P082,Service activation,2030-06-01,
+CA-P051,Subgrant agreement signed,2026-06-01,2026-06-06
+CA-P051,Environmental (NEPA) clearance,2026-09-25,2026-09-22
+CA-P051,BABA documentation,2026-11-23,2026-11-16
+CA-P051,Permits approved,2027-02-18,2027-02-17
+CA-P051,25% construction,2028-05-31,2028-05-31
+CA-P051,50% construction,2028-10-31,2028-10-31
+CA-P051,75% construction,2029-03-31,2029-02-28
+CA-P051,100% construction,2030-04-30,
+CA-P051,Service activation,2030-06-01,
+CA-P029,Subgrant agreement signed,2026-06-01,2026-06-07
+CA-P029,Environmental (NEPA) clearance,2026-09-25,2026-09-29
+CA-P029,BABA documentation,2026-11-23,2026-11-10
+CA-P029,Permits approved,2027-02-18,2027-02-28
+CA-P029,25% construction,2028-05-31,2028-05-31
+CA-P029,50% construction,2028-10-31,2028-10-31
+CA-P029,75% construction,2029-03-31,2029-03-31
+CA-P029,100% construction,2030-04-30,
+CA-P029,Service activation,2030-06-01,
+CA-P009,Subgrant agreement signed,2026-06-01,2026-06-08
+CA-P009,Environmental (NEPA) clearance,2026-09-25,2026-09-15
+CA-P009,BABA documentation,2026-11-23,2026-11-18
+CA-P009,Permits approved,2027-02-18,2027-02-07
+CA-P009,25% construction,2028-05-31,2028-05-31
+CA-P009,50% construction,2028-10-31,2028-10-31
+CA-P009,75% construction,2029-03-31,2029-02-28
+CA-P009,100% construction,2030-04-30,
+CA-P009,Service activation,2030-06-01,
+CA-P058,Subgrant agreement signed,2026-06-01,2026-06-09
+CA-P058,Environmental (NEPA) clearance,2026-09-25,2026-10-04
+CA-P058,BABA documentation,2026-11-23,2026-11-27
+CA-P058,Permits approved,2027-02-18,2027-02-16
+CA-P058,25% construction,2028-05-31,2028-05-31
+CA-P058,50% construction,2028-10-31,2028-10-31
+CA-P058,75% construction,2029-03-31,2029-03-31
+CA-P058,100% construction,2030-04-30,
+CA-P058,Service activation,2030-06-01,
+CA-P010,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P010,Environmental (NEPA) clearance,2026-09-25,2026-09-12
+CA-P010,BABA documentation,2026-11-23,2026-11-12
+CA-P010,Permits approved,2027-02-18,2027-02-26
+CA-P010,25% construction,2028-05-31,2028-05-31
+CA-P010,50% construction,2028-10-31,2028-10-31
+CA-P010,75% construction,2029-03-31,2029-02-28
+CA-P010,100% construction,2030-04-30,
+CA-P010,Service activation,2030-06-01,
+CA-P080,Subgrant agreement signed,2026-06-01,2026-06-01
+CA-P080,Environmental (NEPA) clearance,2026-09-25,2026-12-15
+CA-P080,BABA documentation,2026-11-23,2026-12-14
+CA-P080,Permits approved,2027-02-18,2027-05-15
+CA-P080,25% construction,2028-05-31,2028-06-30
+CA-P080,50% construction,2028-10-31,2029-01-31
+CA-P080,75% construction,2029-03-31,
+CA-P080,100% construction,2030-04-30,
+CA-P080,Service activation,2030-06-01,
+CA-P011,Subgrant agreement signed,2026-06-01,2026-06-04
+CA-P011,Environmental (NEPA) clearance,2026-09-25,2026-09-29
+CA-P011,BABA documentation,2026-11-23,2026-11-17
+CA-P011,Permits approved,2027-02-18,2027-02-28
+CA-P011,25% construction,2028-05-31,2028-06-30
+CA-P011,50% construction,2028-10-31,2028-10-31
+CA-P011,75% construction,2029-03-31,
+CA-P011,100% construction,2030-04-30,
+CA-P011,Service activation,2030-06-01,
+CA-P049,Subgrant agreement signed,2026-06-01,2026-06-01
+CA-P049,Environmental (NEPA) clearance,2026-09-25,2026-09-24
+CA-P049,BABA documentation,2026-11-23,2026-11-22
+CA-P049,Permits approved,2027-02-18,2027-02-08
+CA-P049,25% construction,2028-05-31,2028-05-31
+CA-P049,50% construction,2028-10-31,2028-10-31
+CA-P049,75% construction,2029-03-31,2029-03-31
+CA-P049,100% construction,2030-04-30,
+CA-P049,Service activation,2030-06-01,
+CA-P065,Subgrant agreement signed,2026-06-01,2026-06-08
+CA-P065,Environmental (NEPA) clearance,2026-09-25,2026-09-29
+CA-P065,BABA documentation,2026-11-23,2026-11-30
+CA-P065,Permits approved,2027-02-18,2027-02-18
+CA-P065,25% construction,2028-05-31,2028-05-31
+CA-P065,50% construction,2028-10-31,2028-10-31
+CA-P065,75% construction,2029-03-31,2029-03-31
+CA-P065,100% construction,2030-04-30,
+CA-P065,Service activation,2030-06-01,
+MS-P044,Subgrant agreement signed,2026-01-01,2026-01-09
+MS-P044,Environmental (NEPA) clearance,2026-02-03,2026-02-08
+MS-P044,BABA documentation,2026-02-20,2026-02-23
+MS-P044,Permits approved,2026-03-18,2026-03-17
+MS-P044,25% construction,2026-08-31,2026-08-31
+MS-P044,50% construction,2026-10-31,2026-10-31
+MS-P044,75% construction,2026-11-30,2026-11-30
+MS-P044,100% construction,2027-02-28,
+MS-P044,Service activation,2027-02-28,
+MS-P023,Subgrant agreement signed,2026-01-01,2026-01-04
+MS-P023,Environmental (NEPA) clearance,2026-02-03,2026-01-29
+MS-P023,BABA documentation,2026-02-20,2026-02-13
+MS-P023,Permits approved,2026-03-18,2026-03-23
+MS-P023,25% construction,2026-08-31,2026-08-31
+MS-P023,50% construction,2026-10-31,2026-09-30
+MS-P023,75% construction,2026-11-30,2026-11-30
+MS-P023,100% construction,2027-02-28,2027-02-28
+MS-P023,Service activation,2027-02-28,2027-04-07
+MS-P043,Subgrant agreement signed,2026-01-01,2026-01-07
+MS-P043,Environmental (NEPA) clearance,2026-04-27,2026-04-27
+MS-P043,BABA documentation,2026-06-25,2026-07-01
+MS-P043,Permits approved,2026-09-20,2026-09-25
+MS-P043,25% construction,2027-12-31,2028-01-31
+MS-P043,50% construction,2028-05-31,2028-05-31
+MS-P043,75% construction,2028-10-31,2028-10-31
+MS-P043,100% construction,2029-11-30,
+MS-P043,Service activation,2029-12-31,
+MS-P040,Subgrant agreement signed,2026-01-01,2026-01-01
+MS-P040,Environmental (NEPA) clearance,2026-04-27,2026-04-23
+MS-P040,BABA documentation,2026-06-25,2026-06-19
+MS-P040,Permits approved,2026-09-20,2026-09-25
+MS-P040,25% construction,2027-12-31,2027-12-31
+MS-P040,50% construction,2028-05-31,2028-05-31
+MS-P040,75% construction,2028-10-31,2028-09-30
+MS-P040,100% construction,2029-11-30,
+MS-P040,Service activation,2029-12-31,
+MS-P024,Subgrant agreement signed,2026-01-01,2026-01-08
+MS-P024,Environmental (NEPA) clearance,2026-04-27,2026-04-25
+MS-P024,BABA documentation,2026-06-25,2026-06-28
+MS-P024,Permits approved,2026-09-20,2026-09-28
+MS-P024,25% construction,2027-12-31,2027-12-31
+MS-P024,50% construction,2028-05-31,2028-05-31
+MS-P024,75% construction,2028-10-31,2028-10-31
+MS-P024,100% construction,2029-11-30,
+MS-P024,Service activation,2029-12-31,
+MS-P041,Subgrant agreement signed,2026-01-01,2026-01-01
+MS-P041,Environmental (NEPA) clearance,2026-04-27,2026-06-18
+MS-P041,BABA documentation,2026-06-25,2026-09-13
+MS-P041,Permits approved,2026-09-20,2026-11-06
+MS-P041,25% construction,2027-12-31,2028-01-31
+MS-P041,50% construction,2028-05-31,2028-07-31
+MS-P041,75% construction,2028-10-31,
+MS-P041,100% construction,2029-11-30,
+MS-P041,Service activation,2029-12-31,
+MS-P001,Subgrant agreement signed,2026-01-01,2026-01-09
+MS-P001,Environmental (NEPA) clearance,2026-04-27,2026-04-13
+MS-P001,BABA documentation,2026-06-25,2026-07-04
+MS-P001,Permits approved,2026-09-20,2026-09-24
+MS-P001,25% construction,2027-12-31,2027-12-31
+MS-P001,50% construction,2028-05-31,2028-05-31
+MS-P001,75% construction,2028-10-31,2028-09-30
+MS-P001,100% construction,2029-11-30,
+MS-P001,Service activation,2029-12-31,
+MS-P027,Subgrant agreement signed,2026-01-01,2026-01-04
+MS-P027,Environmental (NEPA) clearance,2026-04-27,2026-05-03
+MS-P027,BABA documentation,2026-06-25,2026-06-21
+MS-P027,Permits approved,2026-09-20,2026-09-13
+MS-P027,25% construction,2027-12-31,2027-12-31
+MS-P027,50% construction,2028-05-31,2028-05-31
+MS-P027,75% construction,2028-10-31,2028-10-31
+MS-P027,100% construction,2029-11-30,
+MS-P027,Service activation,2029-12-31,
+MS-P013,Subgrant agreement signed,2026-01-01,2026-01-06
+MS-P013,Environmental (NEPA) clearance,2026-04-27,2026-04-24
+MS-P013,BABA documentation,2026-06-25,2026-06-16
+MS-P013,Permits approved,2026-09-20,2026-09-29
+MS-P013,25% construction,2027-12-31,2028-01-31
+MS-P013,50% construction,2028-05-31,2028-05-31
+MS-P013,75% construction,2028-10-31,2028-10-31
+MS-P013,100% construction,2029-11-30,
+MS-P013,Service activation,2029-12-31,
+MS-P036,Subgrant agreement signed,2026-01-01,2026-01-09
+MS-P036,Environmental (NEPA) clearance,2026-04-27,2026-05-07
+MS-P036,BABA documentation,2026-06-25,2026-07-04
+MS-P036,Permits approved,2026-09-20,2026-09-22
+MS-P036,25% construction,2027-12-31,2027-12-31
+MS-P036,50% construction,2028-05-31,2028-05-31
+MS-P036,75% construction,2028-10-31,2028-09-30
+MS-P036,100% construction,2029-11-30,
+MS-P036,Service activation,2029-12-31,
+MS-P005,Subgrant agreement signed,2026-01-01,2026-01-01
+MS-P005,Environmental (NEPA) clearance,2026-04-27,2026-04-24
+MS-P005,BABA documentation,2026-06-25,2026-06-21
+MS-P005,Permits approved,2026-09-20,2026-09-20
+MS-P005,25% construction,2027-12-31,2027-12-31
+MS-P005,50% construction,2028-05-31,2028-05-31
+MS-P005,75% construction,2028-10-31,2028-10-31
+MS-P005,100% construction,2029-11-30,
+MS-P005,Service activation,2029-12-31,
+MS-P014,Subgrant agreement signed,2026-01-01,2026-01-09
+MS-P014,Environmental (NEPA) clearance,2026-04-27,2026-05-08
+MS-P014,BABA documentation,2026-06-25,2026-06-16
+MS-P014,Permits approved,2026-09-20,2026-09-20
+MS-P014,25% construction,2027-12-31,2027-12-31
+MS-P014,50% construction,2028-05-31,2028-05-31
+MS-P014,75% construction,2028-10-31,2028-10-31
+MS-P014,100% construction,2029-11-30,
+MS-P014,Service activation,2029-12-31,
+MS-P028,Subgrant agreement signed,2026-01-01,2026-01-05
+MS-P028,Environmental (NEPA) clearance,2026-04-27,2026-05-06
+MS-P028,BABA documentation,2026-06-25,2026-07-03
+MS-P028,Permits approved,2026-09-20,2026-09-06
+MS-P028,25% construction,2027-12-31,2027-12-31
+MS-P028,50% construction,2028-05-31,2028-05-31
+MS-P028,75% construction,2028-10-31,2028-10-31
+MS-P028,100% construction,2029-11-30,
+MS-P028,Service activation,2029-12-31,
+MS-P031,Subgrant agreement signed,2026-01-01,2026-01-06
+MS-P031,Environmental (NEPA) clearance,2026-04-27,2026-07-01
+MS-P031,BABA documentation,2026-06-25,2026-07-27
+MS-P031,Permits approved,2026-09-20,2026-12-11
+MS-P031,25% construction,2027-12-31,2028-01-31
+MS-P031,50% construction,2028-05-31,2028-07-31
+MS-P031,75% construction,2028-10-31,2029-02-28
+MS-P031,100% construction,2029-11-30,
+MS-P031,Service activation,2029-12-31,
+MS-P016,Subgrant agreement signed,2026-01-01,2026-01-05
+MS-P016,Environmental (NEPA) clearance,2026-04-27,2026-04-28
+MS-P016,BABA documentation,2026-06-25,2026-06-16
+MS-P016,Permits approved,2026-09-20,2026-09-16
+MS-P016,25% construction,2027-12-31,2027-12-31
+MS-P016,50% construction,2028-05-31,2028-05-31
+MS-P016,75% construction,2028-10-31,2028-10-31
+MS-P016,100% construction,2029-11-30,
+MS-P016,Service activation,2029-12-31,
+MS-P037,Subgrant agreement signed,2026-01-01,2026-01-09
+MS-P037,Environmental (NEPA) clearance,2026-04-27,2026-06-23
+MS-P037,BABA documentation,2026-06-25,2026-08-11
+MS-P037,Permits approved,2026-09-20,2026-10-11
+MS-P037,25% construction,2027-12-31,2028-02-29
+MS-P037,50% construction,2028-05-31,2028-08-31
+MS-P037,75% construction,2028-10-31,
+MS-P037,100% construction,2029-11-30,
+MS-P037,Service activation,2029-12-31,
+MS-P030,Subgrant agreement signed,2026-01-01,2026-01-04
+MS-P030,Environmental (NEPA) clearance,2026-04-27,2026-04-26
+MS-P030,BABA documentation,2026-06-25,2026-06-17
+MS-P030,Permits approved,2026-09-20,2026-09-22
+MS-P030,25% construction,2027-12-31,2028-01-31
+MS-P030,50% construction,2028-05-31,2028-05-31
+MS-P030,75% construction,2028-10-31,2028-09-30
+MS-P030,100% construction,2029-11-30,
+MS-P030,Service activation,2029-12-31,
+MS-P038,Subgrant agreement signed,2026-01-01,2026-01-06
+MS-P038,Environmental (NEPA) clearance,2026-04-27,2026-06-26
+MS-P038,BABA documentation,2026-06-25,2026-07-21
+MS-P038,Permits approved,2026-09-20,2026-12-08
+MS-P038,25% construction,2027-12-31,2028-01-31
+MS-P038,50% construction,2028-05-31,2028-07-31
+MS-P038,75% construction,2028-10-31,2029-01-31
+MS-P038,100% construction,2029-11-30,
+MS-P038,Service activation,2029-12-31,
+MS-P015,Subgrant agreement signed,2026-01-01,2026-01-09
+MS-P015,Environmental (NEPA) clearance,2026-04-27,2026-04-21
+MS-P015,BABA documentation,2026-06-25,2026-06-24
+MS-P015,Permits approved,2026-09-20,2026-10-01
+MS-P015,25% construction,2027-12-31,2027-12-31
+MS-P015,50% construction,2028-05-31,2028-05-31
+MS-P015,75% construction,2028-10-31,2028-10-31
+MS-P015,100% construction,2029-11-30,
+MS-P015,Service activation,2029-12-31,
+MS-P029,Subgrant agreement signed,2026-01-01,2026-01-06
+MS-P029,Environmental (NEPA) clearance,2026-04-27,2026-07-23
+MS-P029,BABA documentation,2026-06-25,2026-08-19
+MS-P029,Permits approved,2026-09-20,2026-10-28
+MS-P029,25% construction,2027-12-31,2028-01-31
+MS-P029,50% construction,2028-05-31,2028-07-31
+MS-P029,75% construction,2028-10-31,2029-02-28
+MS-P029,100% construction,2029-11-30,
+MS-P029,Service activation,2029-12-31,
+MS-P003,Subgrant agreement signed,2026-01-01,2026-01-05
+MS-P003,Environmental (NEPA) clearance,2026-04-27,2026-04-27
+MS-P003,BABA documentation,2026-06-25,2026-06-29
+MS-P003,Permits approved,2026-09-20,2026-09-22
+MS-P003,25% construction,2027-12-31,2027-12-31
+MS-P003,50% construction,2028-05-31,2028-05-31
+MS-P003,75% construction,2028-10-31,2028-09-30
+MS-P003,100% construction,2029-11-30,
+MS-P003,Service activation,2029-12-31,
+MS-P035,Subgrant agreement signed,2026-01-01,2026-01-01
+MS-P035,Environmental (NEPA) clearance,2026-04-27,2026-05-06
+MS-P035,BABA documentation,2026-06-25,2026-06-12
+MS-P035,Permits approved,2026-09-20,2026-09-10
+MS-P035,25% construction,2027-12-31,2028-01-31
+MS-P035,50% construction,2028-05-31,2028-05-31
+MS-P035,75% construction,2028-10-31,2028-10-31
+MS-P035,100% construction,2029-11-30,
+MS-P035,Service activation,2029-12-31,
+MS-P008,Subgrant agreement signed,2026-01-01,2026-01-07
+MS-P008,Environmental (NEPA) clearance,2026-04-27,2026-07-25
+MS-P008,BABA documentation,2026-06-25,2026-09-12
+MS-P008,Permits approved,2026-09-20,2026-11-13
+MS-P008,25% construction,2027-12-31,2028-01-31
+MS-P008,50% construction,2028-05-31,2028-06-30
+MS-P008,75% construction,2028-10-31,2029-03-31
+MS-P008,100% construction,2029-11-30,
+MS-P008,Service activation,2029-12-31,
+MS-P010,Subgrant agreement signed,2026-01-01,2026-01-04
+MS-P010,Environmental (NEPA) clearance,2026-04-27,2026-04-27
+MS-P010,BABA documentation,2026-06-25,2026-06-27
+MS-P010,Permits approved,2026-09-20,2026-09-25
+MS-P010,25% construction,2027-12-31,2027-12-31
+MS-P010,50% construction,2028-05-31,2028-05-31
+MS-P010,75% construction,2028-10-31,2028-10-31
+MS-P010,100% construction,2029-11-30,
+MS-P010,Service activation,2029-12-31,
+MS-P039,Subgrant agreement signed,2026-01-01,2026-01-09
+MS-P039,Environmental (NEPA) clearance,2026-04-27,2026-04-22
+MS-P039,BABA documentation,2026-06-25,2026-06-18
+MS-P039,Permits approved,2026-09-20,2026-09-27
+MS-P039,25% construction,2027-12-31,2027-12-31
+MS-P039,50% construction,2028-05-31,2028-05-31
+MS-P039,75% construction,2028-10-31,2028-11-30
+MS-P039,100% construction,2029-11-30,
+MS-P039,Service activation,2029-12-31,
+MS-P032,Subgrant agreement signed,2026-01-01,2026-01-07
+MS-P032,Environmental (NEPA) clearance,2026-04-27,2026-04-27
+MS-P032,BABA documentation,2026-06-25,2026-06-25
+MS-P032,Permits approved,2026-09-20,2026-09-27
+MS-P032,25% construction,2027-12-31,2027-12-31
+MS-P032,50% construction,2028-05-31,2028-05-31
+MS-P032,75% construction,2028-10-31,2028-10-31
+MS-P032,100% construction,2029-11-30,
+MS-P032,Service activation,2029-12-31,
+MS-P022,Subgrant agreement signed,2026-01-01,2026-01-02
+MS-P022,Environmental (NEPA) clearance,2026-04-27,2026-04-29
+MS-P022,BABA documentation,2026-06-25,2026-06-28
+MS-P022,Permits approved,2026-09-20,2026-09-11
+MS-P022,25% construction,2027-12-31,2027-12-31
+MS-P022,50% construction,2028-05-31,2028-05-31
+MS-P022,75% construction,2028-10-31,2028-10-31
+MS-P022,100% construction,2029-11-30,
+MS-P022,Service activation,2029-12-31,
+MS-P012,Subgrant agreement signed,2026-01-01,2026-01-07
+MS-P012,Environmental (NEPA) clearance,2026-04-27,2026-05-07
+MS-P012,BABA documentation,2026-06-25,2026-07-06
+MS-P012,Permits approved,2026-09-20,2026-09-27
+MS-P012,25% construction,2027-12-31,2027-12-31
+MS-P012,50% construction,2028-05-31,2028-05-31
+MS-P012,75% construction,2028-10-31,2028-09-30
+MS-P012,100% construction,2029-11-30,
+MS-P012,Service activation,2029-12-31,
+MS-P018,Subgrant agreement signed,2026-01-01,2026-01-10
+MS-P018,Environmental (NEPA) clearance,2026-04-27,2026-05-06
+MS-P018,BABA documentation,2026-06-25,2026-06-15
+MS-P018,Permits approved,2026-09-20,2026-09-10
+MS-P018,25% construction,2027-12-31,2028-01-31
+MS-P018,50% construction,2028-05-31,2028-05-31
+MS-P018,75% construction,2028-10-31,2028-10-31
+MS-P018,100% construction,2029-11-30,
+MS-P018,Service activation,2029-12-31,
+MS-P009,Subgrant agreement signed,2026-01-01,2026-01-03
+MS-P009,Environmental (NEPA) clearance,2026-04-22,2026-06-29
+MS-P009,BABA documentation,2026-06-17,2026-08-17
+MS-P009,Permits approved,2026-09-09,2026-11-19
+MS-P009,25% construction,2027-11-30,2027-12-31
+MS-P009,50% construction,2028-04-30,2028-06-30
+MS-P009,75% construction,2028-08-31,2029-02-28
+MS-P009,100% construction,2029-09-30,
+MS-P009,Service activation,2029-10-31,
+MS-P046,Subgrant agreement signed,2026-01-01,2026-01-01
+MS-P046,Environmental (NEPA) clearance,2026-04-18,2026-12-13
+MS-P046,BABA documentation,2026-06-10,2027-01-08
+MS-P046,Permits approved,2026-08-30,2027-03-16
+MS-P046,25% construction,2027-10-31,2028-01-31
+MS-P046,50% construction,2028-03-31,
+MS-P046,75% construction,2028-07-31,
+MS-P046,100% construction,2029-07-31,
+MS-P046,Service activation,2029-09-01,
+MS-P026,Subgrant agreement signed,2026-01-01,2026-01-07
+MS-P026,Environmental (NEPA) clearance,2026-04-18,2026-04-06
+MS-P026,BABA documentation,2026-06-10,2026-05-28
+MS-P026,Permits approved,2026-08-30,2026-09-06
+MS-P026,25% construction,2027-10-31,2027-11-30
+MS-P026,50% construction,2028-03-31,2028-03-31
+MS-P026,75% construction,2028-07-31,2028-07-31
+MS-P026,100% construction,2029-07-31,
+MS-P026,Service activation,2029-09-01,
+MS-P033,Subgrant agreement signed,2026-01-01,2026-01-04
+MS-P033,Environmental (NEPA) clearance,2026-04-20,2026-04-27
+MS-P033,BABA documentation,2026-06-14,2026-06-10
+MS-P033,Permits approved,2026-09-04,2026-09-13
+MS-P033,25% construction,2027-11-30,2027-11-30
+MS-P033,50% construction,2028-03-31,2028-03-31
+MS-P033,75% construction,2028-08-31,2028-08-31
+MS-P033,100% construction,2029-08-31,
+MS-P033,Service activation,2029-10-01,
+MS-P002,Subgrant agreement signed,2026-01-01,2026-01-05
+MS-P002,Environmental (NEPA) clearance,2026-04-10,2026-06-03
+MS-P002,BABA documentation,2026-05-30,2026-07-04
+MS-P002,Permits approved,2026-08-13,2026-10-13
+MS-P002,25% construction,2027-09-30,2027-10-31
+MS-P002,50% construction,2028-01-31,2028-02-29
+MS-P002,75% construction,2028-05-31,2028-11-30
+MS-P002,100% construction,2029-04-30,
+MS-P002,Service activation,2029-06-01,
+MS-P034,Subgrant agreement signed,2026-01-01,2026-01-05
+MS-P034,Environmental (NEPA) clearance,2026-04-23,2026-05-04
+MS-P034,BABA documentation,2026-06-18,2026-06-07
+MS-P034,Permits approved,2026-09-10,2026-09-19
+MS-P034,25% construction,2027-11-30,2027-11-30
+MS-P034,50% construction,2028-04-30,2028-04-30
+MS-P034,75% construction,2028-08-31,2028-09-30
+MS-P034,100% construction,2029-09-30,
+MS-P034,Service activation,2029-11-01,
+MS-P045,Subgrant agreement signed,2026-01-01,2026-01-03
+MS-P045,Environmental (NEPA) clearance,2026-04-22,2026-04-18
+MS-P045,BABA documentation,2026-06-17,2026-06-06
+MS-P045,Permits approved,2026-09-09,2026-09-16
+MS-P045,25% construction,2027-11-30,2027-12-31
+MS-P045,50% construction,2028-04-30,2028-04-30
+MS-P045,75% construction,2028-08-31,2028-08-31
+MS-P045,100% construction,2029-09-30,
+MS-P045,Service activation,2029-10-31,
+MS-P052,Subgrant agreement signed,2026-01-01,2026-01-10
+MS-P052,Environmental (NEPA) clearance,2026-04-23,2026-04-21
+MS-P052,BABA documentation,2026-06-18,2026-06-12
+MS-P052,Permits approved,2026-09-10,2026-09-10
+MS-P052,25% construction,2027-11-30,2027-11-30
+MS-P052,50% construction,2028-04-30,2028-04-30
+MS-P052,75% construction,2028-08-31,2028-08-31
+MS-P052,100% construction,2029-09-30,
+MS-P052,Service activation,2029-11-01,
+MS-P051,Subgrant agreement signed,2026-01-01,2026-01-06
+MS-P051,Environmental (NEPA) clearance,2026-04-13,2026-04-13
+MS-P051,BABA documentation,2026-06-03,2026-05-20
+MS-P051,Permits approved,2026-08-18,2026-08-09
+MS-P051,25% construction,2027-09-30,2027-09-30
+MS-P051,50% construction,2028-02-29,2028-01-31
+MS-P051,75% construction,2028-06-30,2028-05-31
+MS-P051,100% construction,2029-05-31,2029-02-28
+MS-P051,Service activation,2029-06-30,2029-03-29
+MS-P011,Subgrant agreement signed,2026-01-01,2026-01-05
+MS-P011,Environmental (NEPA) clearance,2026-04-01,2026-03-30
+MS-P011,BABA documentation,2026-05-16,2026-05-08
+MS-P011,Permits approved,2026-07-22,2026-07-30
+MS-P011,25% construction,2027-07-31,2027-07-31
+MS-P011,50% construction,2027-11-30,2027-11-30
+MS-P011,75% construction,2028-02-29,2028-02-29
+MS-P011,100% construction,2029-01-31,2028-11-30
+MS-P011,Service activation,2029-02-01,2029-01-13
+MS-P004,Subgrant agreement signed,2026-01-01,2026-01-02
+MS-P004,Environmental (NEPA) clearance,2026-03-05,2026-02-23
+MS-P004,BABA documentation,2026-04-05,2026-03-24
+MS-P004,Permits approved,2026-05-22,2026-05-25
+MS-P004,25% construction,2027-02-28,2027-02-28
+MS-P004,50% construction,2027-04-30,2027-05-31
+MS-P004,75% construction,2027-07-31,2027-07-31
+MS-P004,100% construction,2028-02-29,2028-02-29
+MS-P004,Service activation,2028-02-28,2028-04-03
+MS-P050,Subgrant agreement signed,2026-01-01,2026-01-07
+MS-P050,Environmental (NEPA) clearance,2026-03-05,2026-04-22
+MS-P050,BABA documentation,2026-04-05,2026-06-04
+MS-P050,Permits approved,2026-05-23,2026-08-03
+MS-P050,25% construction,2027-02-28,2027-02-28
+MS-P050,50% construction,2027-04-30,2027-06-30
+MS-P050,75% construction,2027-07-31,2027-10-31
+MS-P050,100% construction,2028-02-29,
+MS-P050,Service activation,2028-02-29,
+MS-P017,Subgrant agreement signed,2026-01-01,2026-01-02
+MS-P017,Environmental (NEPA) clearance,2026-04-13,2026-04-16
+MS-P017,BABA documentation,2026-06-03,2026-06-06
+MS-P017,Permits approved,2026-08-18,2026-08-06
+MS-P017,25% construction,2027-09-30,2027-10-31
+MS-P017,50% construction,2028-02-29,2028-02-29
+MS-P017,75% construction,2028-06-30,2028-06-30
+MS-P017,100% construction,2029-05-31,
+MS-P017,Service activation,2029-06-30,
+MS-P007,Subgrant agreement signed,2026-01-01,2026-01-02
+MS-P007,Environmental (NEPA) clearance,2026-02-28,2026-02-23
+MS-P007,BABA documentation,2026-03-29,2026-03-29
+MS-P007,Permits approved,2026-05-12,2026-05-08
+MS-P007,25% construction,2027-01-31,2027-01-31
+MS-P007,50% construction,2027-03-31,2027-03-31
+MS-P007,75% construction,2027-06-30,2027-06-30
+MS-P007,100% construction,2027-12-31,2027-12-31
+MS-P007,Service activation,2027-12-31,2028-01-24
+MS-P021,Subgrant agreement signed,2026-01-01,2026-01-08
+MS-P021,Environmental (NEPA) clearance,2026-02-25,2026-02-13
+MS-P021,BABA documentation,2026-03-24,2026-03-14
+MS-P021,Permits approved,2026-05-05,2026-04-29
+MS-P021,25% construction,2026-12-31,2026-12-31
+MS-P021,50% construction,2027-03-31,2027-02-28
+MS-P021,75% construction,2027-05-31,2027-05-31
+MS-P021,100% construction,2027-11-30,2027-10-31
+MS-P021,Service activation,2027-11-21,2027-11-17
+MS-P048,Subgrant agreement signed,2026-01-01,2026-01-02
+MS-P048,Environmental (NEPA) clearance,2026-02-28,2026-03-08
+MS-P048,BABA documentation,2026-03-29,2026-04-05
+MS-P048,Permits approved,2026-05-12,2026-05-18
+MS-P048,25% construction,2027-01-31,2027-01-31
+MS-P048,50% construction,2027-03-31,2027-03-31
+MS-P048,75% construction,2027-06-30,2027-06-30
+MS-P048,100% construction,2027-12-31,2027-12-31
+MS-P048,Service activation,2028-01-01,2028-01-16
+MS-P020,Subgrant agreement signed,2026-01-01,2026-01-06
+MS-P020,Environmental (NEPA) clearance,2026-03-16,2026-03-04
+MS-P020,BABA documentation,2026-04-23,2026-05-04
+MS-P020,Permits approved,2026-06-18,2026-06-15
+MS-P020,25% construction,2027-04-30,2027-04-30
+MS-P020,50% construction,2027-07-31,2027-07-31
+MS-P020,75% construction,2027-10-31,2027-10-31
+MS-P020,100% construction,2028-07-31,2028-05-31
+MS-P020,Service activation,2028-07-25,2028-06-10
+MS-P047,Subgrant agreement signed,2026-01-01,2026-01-01
+MS-P047,Environmental (NEPA) clearance,2026-02-04,2026-03-06
+MS-P047,BABA documentation,2026-02-21,2026-05-09
+MS-P047,Permits approved,2026-03-18,2026-05-26
+MS-P047,25% construction,2026-08-31,2026-08-31
+MS-P047,50% construction,2026-10-31,2026-10-31
+MS-P047,75% construction,2026-11-30,2027-01-31
+MS-P047,100% construction,2027-03-31,
+MS-P047,Service activation,2027-03-03,
+MS-P019,Subgrant agreement signed,2026-01-01,2026-01-05
+MS-P019,Environmental (NEPA) clearance,2026-03-29,2026-03-22
+MS-P019,BABA documentation,2026-05-12,2026-05-17
+MS-P019,Permits approved,2026-07-17,2026-07-20
+MS-P019,25% construction,2027-07-31,2027-07-31
+MS-P019,50% construction,2027-10-31,2027-10-31
+MS-P019,75% construction,2028-02-29,2028-01-31
+MS-P019,100% construction,2028-12-31,2028-10-31
+MS-P019,Service activation,2028-12-31,2028-12-08
+MS-P025,Subgrant agreement signed,2026-01-01,2026-01-06
+MS-P025,Environmental (NEPA) clearance,2026-02-23,2026-02-14
+MS-P025,BABA documentation,2026-03-22,2026-03-18
+MS-P025,Permits approved,2026-05-01,2026-04-27
+MS-P025,25% construction,2026-12-31,2026-12-31
+MS-P025,50% construction,2027-02-28,2027-02-28
+MS-P025,75% construction,2027-04-30,2027-04-30
+MS-P025,100% construction,2027-10-31,2027-10-31
+MS-P025,Service activation,2027-11-01,2027-11-24
+MS-P042,Subgrant agreement signed,2026-01-01,2026-01-09
+MS-P042,Environmental (NEPA) clearance,2026-02-23,2026-02-23
+MS-P042,BABA documentation,2026-03-22,2026-03-29
+MS-P042,Permits approved,2026-05-01,2026-04-21
+MS-P042,25% construction,2026-12-31,2026-12-31
+MS-P042,50% construction,2027-02-28,2027-02-28
+MS-P042,75% construction,2027-04-30,2027-04-30
+MS-P042,100% construction,2027-10-31,2027-10-31
+MS-P042,Service activation,2027-11-01,2027-12-13
+MS-P049,Subgrant agreement signed,2026-01-01,2026-01-09
+MS-P049,Environmental (NEPA) clearance,2026-04-16,2026-04-16
+MS-P049,BABA documentation,2026-06-08,2026-05-28
+MS-P049,Permits approved,2026-08-26,2026-09-03
+MS-P049,25% construction,2027-10-31,2027-10-31
+MS-P049,50% construction,2028-02-29,2028-02-29
+MS-P049,75% construction,2028-07-31,2028-07-31
+MS-P049,100% construction,2029-07-31,
+MS-P049,Service activation,2029-08-13,
+MS-P006,Subgrant agreement signed,2026-01-01,2026-01-03
+MS-P006,Environmental (NEPA) clearance,2026-03-29,2026-04-04
+MS-P006,BABA documentation,2026-05-12,2026-05-18
+MS-P006,Permits approved,2026-07-17,2026-07-17
+MS-P006,25% construction,2027-07-31,2027-07-31
+MS-P006,50% construction,2027-10-31,2027-10-31
+MS-P006,75% construction,2028-02-29,2028-02-29
+MS-P006,100% construction,2028-12-31,2028-11-30
+MS-P006,Service activation,2028-12-31,2029-01-11

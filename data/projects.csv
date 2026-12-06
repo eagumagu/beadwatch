@@ -1,296 +1,135 @@
 project_id,state,county_fips,county,provider_alias,technology,locations,award_amount,start_date,planned_completion
-TX-P114,TX,,,Provider O,Other / not stated,,12600.0,2026-09-29,2030-09-29
-TX-P023,TX,,,Provider O,Other / not stated,,14800.0,2026-05-29,2030-05-29
-TX-P006,TX,,,Provider AA,Other / not stated,,8230288.71,2026-09-01,2030-09-01
-TX-P148,TX,,,Provider J,Other / not stated,,1929045.0,2026-06-12,2030-06-12
-TX-P042,TX,,,Provider R,Other / not stated,,924692.76,2026-06-27,2030-06-27
-TX-P076,TX,,,Provider V,Other / not stated,,949693.28,2026-06-21,2030-06-21
-TX-P059,TX,,,Provider U,Other / not stated,,936237.15,2026-05-11,2030-05-11
-TX-P133,TX,,,Provider T,Other / not stated,,7240887.861,2026-05-20,2030-05-20
-TX-P128,TX,,,Provider N,Other / not stated,,739634.5501,2026-05-03,2030-05-03
-TX-P124,TX,,,Provider A,Other / not stated,,1679015.62,2026-09-24,2030-09-24
-TX-P100,TX,,,Provider A,Other / not stated,,319934.05,2026-06-02,2030-06-02
-TX-P118,TX,,,Provider N,Other / not stated,,506503.6801,2026-05-06,2030-05-06
-TX-P020,TX,,,Provider N,Other / not stated,,650874.51,2026-05-18,2030-05-18
-TX-P045,TX,,,Provider O,Other / not stated,,137438.9142,2026-05-07,2030-05-07
-TX-P081,TX,,,Provider N,Other / not stated,,200803.47,2026-07-21,2030-07-21
-TX-P104,TX,,,Provider Z,Other / not stated,,8397347.28,2026-04-11,2030-04-11
-TX-P079,TX,,,Provider I,Other / not stated,,17560.8,2026-07-13,2030-07-13
-TX-P024,TX,,,Provider I,Other / not stated,,718617.76,2026-07-16,2030-07-16
-TX-P015,TX,,,Provider I,Other / not stated,,1733318.61,2026-08-06,2030-08-06
-TX-P095,TX,,,Provider G,Other / not stated,,3385458.05,2026-08-11,2030-08-11
-TX-P003,TX,,,Provider G,Other / not stated,,26794404.0,2026-05-08,2030-05-08
-TX-P087,TX,,,Provider U,Other / not stated,,4238053.92,2026-07-23,2030-07-23
-TX-P025,TX,,,Provider A,Other / not stated,,3948754.88,2026-04-15,2030-04-15
-TX-P080,TX,,,Provider D,Other / not stated,,24908.88,2026-04-27,2030-04-27
-TX-P058,TX,,,Provider N,Other / not stated,,70315.56,2026-08-20,2030-08-20
-TX-P039,TX,,,Provider T,Other / not stated,,1261165.92,2026-05-20,2030-05-20
-TX-P088,TX,,,Provider A,Other / not stated,,4864487.551,2026-05-23,2030-05-23
-TX-P132,TX,,,Provider T,Other / not stated,,6635496.84,2026-07-18,2030-07-18
-TX-P063,TX,,,Provider N,Other / not stated,,1908095.14,2026-06-14,2030-06-14
-TX-P120,TX,,,Provider J,Other / not stated,,3912003.2,2026-07-26,2030-07-26
-TX-P035,TX,,,Provider P,Other / not stated,,47620029.32,2026-09-13,2030-09-13
-TX-P082,TX,,,Provider V,Other / not stated,,881382.64,2026-06-04,2030-06-04
-TX-P091,TX,,,Provider O,Other / not stated,,71400.04,2026-07-22,2030-07-22
-TX-P036,TX,,,Provider N,Other / not stated,,226417.68,2026-08-15,2030-08-15
-TX-P140,TX,,,Provider AA,Other / not stated,,13692800.67,2026-06-21,2030-06-21
-TX-P014,TX,,,Provider AA,Other / not stated,,4012741.29,2026-06-27,2030-06-27
-TX-P092,TX,,,Provider G,Other / not stated,,3834165.5,2026-06-10,2030-06-10
-TX-P057,TX,,,Provider J,Other / not stated,,110022.64,2026-05-23,2030-05-23
-TX-P135,TX,,,Provider O,Other / not stated,,417260.3821,2026-08-10,2030-08-10
-TX-P102,TX,,,Provider N,Other / not stated,,205343.6101,2026-07-01,2030-07-01
-TX-P031,TX,,,Provider T,Other / not stated,,149261.26,2026-06-03,2030-06-03
-TX-P137,TX,,,Provider N,Other / not stated,,169871.58,2026-06-15,2030-06-15
-TX-P004,TX,,,Provider N,Other / not stated,,612994.25,2026-07-05,2030-07-05
-TX-P072,TX,,,Provider A,Other / not stated,,948775.0,2026-07-24,2030-07-24
-TX-P047,TX,,,Provider I,Other / not stated,,11025211.63,2026-04-10,2030-04-10
-TX-P052,TX,,,Provider D,Other / not stated,,32589717.19,2026-04-08,2030-04-08
-TX-P049,TX,,,Provider M,Other / not stated,,15803007.84,2026-07-13,2030-07-13
-TX-P149,TX,,,Provider J,Other / not stated,,2962555.05,2026-07-09,2030-07-09
-TX-P011,TX,,,Provider G,Other / not stated,,28348628.0,2026-05-23,2030-05-23
-TX-P028,TX,,,Provider A,Other / not stated,,4815656.0,2026-07-13,2030-07-13
-TX-P147,TX,,,Provider N,Other / not stated,,886171.85,2026-04-07,2030-04-07
-TX-P144,TX,,,Provider N,Other / not stated,,75168.0,2026-06-28,2030-06-28
-TX-P032,TX,,,Provider T,Other / not stated,,1477371.8,2026-07-13,2030-07-13
-TX-P134,TX,,,Provider P,Other / not stated,,58817031.5,2026-04-29,2030-04-29
-TX-P098,TX,,,Provider A,Other / not stated,,3716209.47,2026-04-02,2030-04-02
-TX-P012,TX,,,Provider J,Other / not stated,,192973.74,2026-04-17,2030-04-17
-TX-P125,TX,,,Provider P,Other / not stated,,42175364.41,2026-05-09,2030-05-09
-TX-P085,TX,,,Provider N,Other / not stated,,956362.1003,2026-08-16,2030-08-16
-TX-P119,TX,,,Provider AA,Other / not stated,,9942462.32,2026-05-30,2030-05-30
-TX-P017,TX,,,Provider H,Other / not stated,,4469117.38,2026-08-19,2030-08-19
-TX-P126,TX,,,Provider J,Other / not stated,,215999.07,2026-04-12,2030-04-12
-TX-P016,TX,,,Provider Z,Other / not stated,,72853297.71,2026-07-26,2030-07-26
-TX-P040,TX,,,Provider J,Other / not stated,,289466.53,2026-09-01,2030-09-01
-TX-P113,TX,,,Provider AA,Other / not stated,,30474106.82,2026-05-01,2030-05-01
-TX-P022,TX,,,Provider N,Other / not stated,,448881.16,2026-07-13,2030-07-13
-TX-P030,TX,,,Provider G,Other / not stated,,363761.58,2026-05-18,2030-05-18
-TX-P071,TX,,,Provider V,Other / not stated,,297988.21,2026-05-08,2030-05-08
-TX-P146,TX,,,Provider AA,Other / not stated,,5993072.89,2026-05-15,2030-05-15
-TX-P108,TX,,,Provider J,Other / not stated,,48000.0,2026-06-16,2030-06-16
-TX-P142,TX,,,Provider P,Other / not stated,,152202597.6,2026-06-03,2030-06-03
-TX-P130,TX,,,Provider T,Other / not stated,,1154672.5,2026-06-07,2030-06-07
-TX-P037,TX,,,Provider N,Other / not stated,,1382794.28,2026-05-13,2030-05-13
-TX-P074,TX,,,Provider N,Other / not stated,,823016.8002,2026-09-30,2030-09-30
-TX-P009,TX,,,Provider N,Other / not stated,,913332.5899,2026-06-23,2030-06-23
-TX-P007,TX,,,Provider N,Other / not stated,,259611.92,2026-08-29,2030-08-29
-TX-P056,TX,,,Provider N,Other / not stated,,215791.0,2026-05-08,2030-05-08
-TX-P083,TX,,,Provider Z,Other / not stated,,26672908.77,2026-04-11,2030-04-11
-TX-P138,TX,,,Provider I,Other / not stated,,9142887.92,2026-07-24,2030-07-24
-TX-P026,TX,,,Provider K,Other / not stated,,806238.72,2026-08-17,2030-08-17
-TX-P041,TX,,,Provider D,Other / not stated,,145621.6,2026-07-19,2030-07-19
-TX-P002,TX,,,Provider U,Other / not stated,,15292989.45,2026-08-16,2030-08-16
-TX-P005,TX,,,Provider U,Other / not stated,,2093910.91,2026-07-14,2030-07-14
-TX-P075,TX,,,Provider U,Other / not stated,,13557739.2,2026-06-20,2030-06-20
-TX-P078,TX,,,Provider J,Other / not stated,,2193676.29,2026-06-20,2030-06-20
-TX-P084,TX,,,Provider U,Other / not stated,,4421680.2,2026-06-16,2030-06-16
-TX-P043,TX,,,Provider S,Other / not stated,,23141974.02,2026-05-10,2030-05-10
-TX-P067,TX,,,Provider V,Other / not stated,,239913.57,2026-04-16,2030-04-16
-TX-P129,TX,,,Provider T,Other / not stated,,732450.6,2026-05-05,2030-05-05
-TX-P143,TX,,,Provider G,Other / not stated,,12810180.04,2026-06-13,2030-06-13
-TX-P010,TX,,,Provider A,Other / not stated,,4515472.8,2026-04-23,2030-04-23
-TX-P018,TX,,,Provider X,Other / not stated,,16071631.24,2026-06-13,2030-06-13
-TX-P099,TX,,,Provider G,Other / not stated,,40456303.2,2026-08-11,2030-08-11
-TX-P141,TX,,,Provider Z,Other / not stated,,29920401.72,2026-06-05,2030-06-05
-TX-P068,TX,,,Provider K,Other / not stated,,1314168.17,2026-08-09,2030-08-09
-TX-P131,TX,,,Provider O,Other / not stated,,7600.0,2026-08-23,2030-08-23
-TX-P044,TX,,,Provider O,Other / not stated,,600.0,2026-08-29,2030-08-29
-TX-P109,TX,,,Provider O,Other / not stated,,14400.0,2026-08-27,2030-08-27
-TX-P136,TX,,,Provider V,Other / not stated,,158208.48,2026-05-25,2030-05-25
-TX-P115,TX,,,Provider AA,Other / not stated,,6603491.11,2026-05-29,2030-05-29
-TX-P086,TX,,,Provider AA,Other / not stated,,3711776.46,2026-05-16,2030-05-16
-TX-P027,TX,,,Provider J,Other / not stated,,2449444.4,2026-06-11,2030-06-11
-TX-P094,TX,,,Provider R,Other / not stated,,460825.17,2026-08-20,2030-08-20
-TX-P053,TX,,,Provider O,Other / not stated,,285003.87,2026-09-05,2030-09-05
-TX-P150,TX,,,Provider O,Other / not stated,,127000.0,2026-07-21,2030-07-21
-TX-P019,TX,,,Provider T,Other / not stated,,454974.17,2026-08-17,2030-08-17
-TX-P029,TX,,,Provider N,Other / not stated,,3623574.52,2026-06-02,2030-06-02
-TX-P139,TX,,,Provider N,Other / not stated,,546723.5,2026-04-02,2030-04-02
-TX-P054,TX,,,Provider A,Other / not stated,,1960139.92,2026-05-22,2030-05-22
-TX-P001,TX,,,Provider A,Other / not stated,,1369298.1,2026-04-13,2030-04-13
-TX-P062,TX,,,Provider A,Other / not stated,,12784910.4,2026-06-18,2030-06-18
-TX-P073,TX,,,Provider A,Other / not stated,,11354773.25,2026-06-14,2030-06-14
-TX-P116,TX,,,Provider N,Other / not stated,,1917987.829,2026-05-09,2030-05-09
-TX-P111,TX,,,Provider N,Other / not stated,,67368.08,2026-07-14,2030-07-14
-TX-P145,TX,,,Provider I,Other / not stated,,10012454.97,2026-07-19,2030-07-19
-TX-P069,TX,,,Provider I,Other / not stated,,3192967.95,2026-08-24,2030-08-24
-TX-P070,TX,,,Provider I,Other / not stated,,3980946.61,2026-08-27,2030-08-27
-TX-P013,TX,,,Provider S,Other / not stated,,33772474.56,2026-07-05,2030-07-05
-TX-P046,TX,,,Provider E,Other / not stated,,2300707.52,2026-09-05,2030-09-05
-TX-P103,TX,,,Provider AA,Other / not stated,,14510503.31,2026-04-04,2030-04-04
-TX-P101,TX,,,Provider N,Other / not stated,,247576.16,2026-06-12,2030-06-12
-TX-P105,TX,,,Provider C,Other / not stated,,1483985.91,2026-06-04,2030-06-04
-TX-P038,TX,,,Provider O,Other / not stated,,55328.22,2026-08-17,2030-08-17
-TX-P055,TX,,,Provider N,Other / not stated,,1078592.03,2026-05-21,2030-05-21
-TX-P107,TX,,,Provider A,Other / not stated,,2045453.8,2026-05-31,2030-05-31
-TX-P093,TX,,,Provider AA,Other / not stated,,1430096.52,2026-04-21,2030-04-21
-TX-P117,TX,,,Provider U,Other / not stated,,4012182.69,2026-08-07,2030-08-07
-TX-P050,TX,,,Provider V,Other / not stated,,869338.43,2026-05-15,2030-05-15
-TX-P110,TX,,,Provider Y,Other / not stated,,51867794.73,2026-09-18,2030-09-18
-TX-P090,TX,,,Provider N,Other / not stated,,2432328.85,2026-08-10,2030-08-10
-TX-P122,TX,,,Provider T,Other / not stated,,926560.61,2026-05-13,2030-05-13
-TX-P106,TX,,,Provider U,Other / not stated,,3257742.0,2026-08-19,2030-08-19
-TX-P051,TX,,,Provider AA,Other / not stated,,6994397.65,2026-07-01,2030-07-01
-TX-P123,TX,,,Provider D,Other / not stated,,2952066.53,2026-08-16,2030-08-16
-TX-P121,TX,,,Provider N,Other / not stated,,1961097.851,2026-08-05,2030-08-05
-TX-P061,TX,,,Provider J,Other / not stated,,585389.22,2026-09-18,2030-09-18
-TX-P065,TX,,,Provider J,Other / not stated,,10058230.28,2026-06-02,2030-06-02
-TX-P112,TX,,,Provider T,Other / not stated,,4363885.04,2026-05-02,2030-05-02
-TX-P097,TX,,,Provider J,Other / not stated,,6191267.42,2026-06-27,2030-06-27
-TX-P089,TX,,,Provider A,Other / not stated,,696469.78,2026-04-13,2030-04-13
-TX-P034,TX,,,Provider Y,Other / not stated,,44248884.86,2026-08-25,2030-08-25
-TX-P064,TX,,,Provider P,Other / not stated,,101016784.0,2026-04-23,2030-04-23
-TX-P048,TX,,,Provider J,Other / not stated,,46179.63,2026-07-20,2030-07-20
-TX-P060,TX,,,Provider AA,Other / not stated,,3192165.36,2026-09-19,2030-09-19
-TX-P096,TX,,,Provider J,Other / not stated,,130275.04,2026-07-15,2030-07-15
-TX-P033,TX,,,Provider V,Other / not stated,,279850.48,2026-07-14,2030-07-14
-TX-P008,TX,,,Provider J,Other / not stated,,881937.0,2026-05-06,2030-05-06
-TX-P021,TX,,,Provider V,Other / not stated,,1102412.85,2026-07-02,2030-07-02
-TX-P077,TX,,,Provider D,Other / not stated,,922074.72,2026-05-19,2030-05-19
-TX-P066,TX,,,Provider A,Other / not stated,,4166041.68,2026-07-04,2030-07-04
-TX-P127,TX,,,Provider Z,Other / not stated,,27456578.24,2026-05-27,2030-05-27
-NE-P001,NE,,,Provider I,Fixed wireless,,66070.0,2026-03-04,2029-11-01
-NE-P056,NE,,,Provider I,Fixed wireless,,1642066.53,2026-03-04,2029-11-01
-NE-P102,NE,,,Provider I,Fixed wireless,,489064.15,2026-03-04,2029-11-01
-NE-P137,NE,,,Provider I,Fixed wireless,,136275.0,2026-03-04,2029-11-01
-NE-P052,NE,,,Provider I,Fixed wireless,,179563.0,2026-03-04,2029-11-01
-NE-P041,NE,,,Provider I,Fixed wireless,,43099.65,2026-03-04,2029-11-01
-NE-P086,NE,,,Provider I,Fixed wireless,,325180.0,2026-03-04,2029-11-01
-NE-P007,NE,,,Provider I,Fixed wireless,,536930.0,2026-03-04,2029-11-01
-NE-P037,NE,,,Provider I,Fixed wireless,,212360.0,2026-03-04,2029-11-01
-NE-P021,NE,,,Provider I,Fixed wireless,,191215.0,2026-03-04,2029-11-01
-NE-P032,NE,,,Provider I,Fixed wireless,,110463.0,2026-03-04,2029-11-01
-NE-P130,NE,,,Provider I,Fixed wireless,,118090.0,2026-03-04,2029-11-01
-NE-P061,NE,,,Provider I,Fixed wireless,,195035.0,2026-03-04,2029-11-01
-NE-P098,NE,,,Provider I,Fixed wireless,,812223.5,2026-03-04,2029-11-01
-NE-P002,NE,,,Provider I,Fixed wireless,,436879.96,2026-03-04,2029-11-01
-NE-P080,NE,,,Provider I,Fixed wireless,,978042.12,2026-03-04,2029-11-01
-NE-P073,NE,,,Provider I,Fixed wireless,,325134.0,2026-03-04,2029-11-01
-NE-P136,NE,,,Provider I,Fixed wireless,,276356.59,2026-03-04,2029-11-01
-NE-P082,NE,,,Provider I,Fixed wireless,,223075.0,2026-03-04,2029-11-01
-NE-P058,NE,,,Provider I,Fixed wireless,,933437.08,2026-03-04,2029-11-01
-NE-P095,NE,,,Provider I,Fixed wireless,,472034.51,2026-03-04,2029-11-01
-NE-P101,NE,,,Provider I,Fixed wireless,,171188.0,2026-03-04,2029-11-01
-NE-P011,NE,,,Provider I,Fixed wireless,,862681.01,2026-03-04,2029-11-01
-NE-P140,NE,,,Provider I,Fixed wireless,,181710.0,2026-03-04,2029-11-01
-NE-P016,NE,,,Provider I,Fixed wireless,,153062.0,2026-03-04,2029-11-01
-NE-P047,NE,,,Provider I,Fixed wireless,,335880.0,2026-03-04,2029-11-01
-NE-P020,NE,,,Provider I,Fixed wireless,,164884.0,2026-03-04,2029-11-01
-NE-P060,NE,,,Provider I,Fixed wireless,,131759.53,2026-03-04,2029-11-01
-NE-P100,NE,,,Provider I,Fixed wireless,,367324.41,2026-03-04,2029-11-01
-NE-P004,NE,,,Provider I,Fixed wireless,,340655.65,2026-03-04,2029-11-01
-NE-P022,NE,,,Provider I,Fixed wireless,,213014.0,2026-03-04,2029-11-01
-NE-P139,NE,,,Provider I,Fixed wireless,,367984.09,2026-03-04,2029-11-01
-NE-P099,NE,,,Provider I,Fixed wireless,,405505.0,2026-03-04,2029-11-01
-NE-P112,NE,,,Provider I,Fixed wireless,,830058.02,2026-03-04,2029-11-01
-NE-P051,NE,,,Provider I,Fixed wireless,,497212.55,2026-03-04,2029-11-01
-NE-P118,NE,,,Provider I,Fixed wireless,,324334.53,2026-03-04,2029-11-01
-NE-P043,NE,,,Provider I,Fixed wireless,,346145.0,2026-03-04,2029-11-01
-NE-P107,NE,,,Provider I,Fixed wireless,,221000.0,2026-03-04,2029-11-01
-NE-P025,NE,,,Provider I,Fixed wireless,,130105.0,2026-03-04,2029-11-01
-NE-P132,NE,,,Provider I,Fixed wireless,,446190.0,2026-03-04,2029-11-01
-NE-P062,NE,,,Provider I,Fixed wireless,,307631.0,2026-03-04,2029-11-01
-NE-P034,NE,,,Provider I,Fixed wireless,,267494.53,2026-03-04,2029-11-01
-NE-P019,NE,,,Provider I,Fixed wireless,,960484.74,2026-03-04,2029-11-01
-NE-P049,NE,,,Provider I,Fixed wireless,,1058440.76,2026-03-04,2029-11-01
-NE-P091,NE,,,Provider I,Fixed wireless,,343235.0,2026-03-04,2029-11-01
-NE-P033,NE,,,Provider I,Fixed wireless,,532240.0,2026-03-04,2029-11-01
-NE-P135,NE,,,Provider I,Fixed wireless,,597786.51,2026-03-04,2029-11-01
-NE-P069,NE,,,Provider I,Fixed wireless,,427500.09,2026-03-04,2029-11-01
-NE-P077,NE,,,Provider I,Fixed wireless,,218595.0,2026-03-04,2029-11-01
-NE-P072,NE,,,Provider I,Fixed wireless,,294864.0,2026-03-04,2029-11-01
-NE-P119,NE,,,Provider I,Fixed wireless,,202142.0,2026-03-04,2029-11-01
-NE-P129,NE,,,Provider I,Fixed wireless,,312679.0,2026-03-04,2029-11-01
-NE-P103,NE,,,Provider I,Fixed wireless,,344060.0,2026-03-04,2029-11-01
-NE-P078,NE,,,Provider I,Fixed wireless,,312219.0,2026-03-04,2029-11-01
-NE-P065,NE,,,Provider I,Fixed wireless,,213400.0,2026-03-04,2029-11-01
-NE-P074,NE,,,Provider I,Fixed wireless,,250396.0,2026-03-04,2029-11-01
-NE-P124,NE,,,Provider I,Fixed wireless,,2349531.2,2026-03-04,2029-11-01
-NE-P123,NE,,,Provider I,Fixed wireless,,291185.0,2026-03-04,2029-11-01
-NE-P070,NE,,,Provider I,Fixed wireless,,487984.62,2026-03-04,2029-11-01
-NE-P053,NE,,,Provider I,Fixed wireless,,958121.04,2026-03-04,2029-11-01
-NE-P071,NE,,,Provider I,Fixed wireless,,195210.0,2026-03-04,2029-11-01
-NE-P097,NE,,,Provider I,Fixed wireless,,101250.0,2026-03-04,2029-11-01
-NE-P008,NE,,,Provider I,Fixed wireless,,317066.0,2026-03-04,2029-11-01
-NE-P010,NE,,,Provider I,Fixed wireless,,355565.0,2026-03-04,2029-11-01
-NE-P040,NE,,,Provider I,Fixed wireless,,714796.0,2026-03-04,2029-11-01
-NE-P028,NE,,,Provider F,Fixed wireless,,122250.0,2026-02-12,2030-02-11
-NE-P105,NE,,,Provider F,Fixed wireless,,135750.0,2026-02-12,2030-02-11
-NE-P050,NE,,,Provider F,Fixed wireless,,165375.0,2026-02-12,2030-02-11
-NE-P079,NE,,,Provider W,Fiber,,10214460.0,2026-05-01,2030-04-30
-NE-P024,NE,,,Provider W,Fiber,,658350.0,2026-10-01,2030-09-30
-NE-P057,NE,,,Provider W,Fiber,,1932300.0,2026-10-01,2030-09-30
-NE-P127,NE,,,Provider W,Fiber,,555075.0,2026-10-01,2030-09-30
-NE-P076,NE,,,Provider B,Fiber,,1320659.0,2026-03-04,2029-11-01
-NE-P092,NE,,,Provider B,Fiber,,658653.06,2026-03-04,2029-11-01
-NE-P106,NE,,,Provider L,Fiber,,2157349.28,2026-01-30,2030-01-29
-NE-P088,NE,,,Provider L,Fiber,,2998388.78,2026-01-30,2030-01-29
-NE-P126,NE,,,Provider AB,Fiber,,522270.61,2026-10-01,2030-09-30
-NE-P036,NE,,,Provider AB,Fiber,,980063.11,2026-10-01,2030-09-30
-NE-P084,NE,,,Provider AB,Fiber,,1054788.33,2026-10-01,2030-09-30
-NE-P044,NE,,,Provider AB,Fiber,,1984225.73,2026-10-01,2030-09-30
-NE-P093,NE,,,Provider AB,Fiber,,241808.21,2026-10-01,2030-09-30
-NE-P046,NE,,,Provider Q,Fixed wireless,,629979.0,2026-05-01,2030-04-30
-NE-P114,NE,,,Provider AA,LEO satellite,,33750.0,2026-05-01,2030-04-30
-NE-P045,NE,,,Provider AA,LEO satellite,,6000.0,2026-05-01,2030-04-30
-NE-P138,NE,,,Provider AA,LEO satellite,,21750.0,2026-05-01,2030-04-30
-NE-P143,NE,,,Provider AA,LEO satellite,,35250.0,2026-05-01,2030-04-30
-NE-P122,NE,,,Provider AA,LEO satellite,,33000.0,2026-05-01,2030-04-30
-NE-P035,NE,,,Provider AA,LEO satellite,,38250.0,2026-05-01,2030-04-30
-NE-P038,NE,,,Provider AA,LEO satellite,,35250.0,2026-05-01,2030-04-30
-NE-P023,NE,,,Provider AA,LEO satellite,,51750.0,2026-05-01,2030-04-30
-NE-P090,NE,,,Provider AA,LEO satellite,,30000.0,2026-05-01,2030-04-30
-NE-P117,NE,,,Provider AA,LEO satellite,,6750.0,2026-05-01,2030-04-30
-NE-P116,NE,,,Provider AA,LEO satellite,,41250.0,2026-05-01,2030-04-30
-NE-P085,NE,,,Provider AA,LEO satellite,,9750.0,2026-05-01,2030-04-30
-NE-P063,NE,,,Provider AA,LEO satellite,,26250.0,2026-05-01,2030-04-30
-NE-P141,NE,,,Provider AA,LEO satellite,,38250.0,2026-05-01,2030-04-30
-NE-P115,NE,,,Provider AA,LEO satellite,,49500.0,2026-05-01,2030-04-30
-NE-P075,NE,,,Provider AA,LEO satellite,,42750.0,2026-05-01,2030-04-30
-NE-P142,NE,,,Provider AA,LEO satellite,,45750.0,2026-05-01,2030-04-30
-NE-P087,NE,,,Provider AA,LEO satellite,,6000.0,2026-05-01,2030-04-30
-NE-P017,NE,,,Provider AA,LEO satellite,,39750.0,2026-05-01,2030-04-30
-NE-P009,NE,,,Provider AA,LEO satellite,,36000.0,2026-05-01,2030-04-30
-NE-P128,NE,,,Provider AA,LEO satellite,,45750.0,2026-05-01,2030-04-30
-NE-P121,NE,,,Provider AA,LEO satellite,,36000.0,2026-05-01,2030-04-30
-NE-P055,NE,,,Provider AA,LEO satellite,,125250.0,2026-05-01,2030-04-30
-NE-P015,NE,,,Provider AA,LEO satellite,,26250.0,2026-05-01,2030-04-30
-NE-P068,NE,,,Provider AA,LEO satellite,,2250.0,2026-05-01,2030-04-30
-NE-P111,NE,,,Provider AA,LEO satellite,,37500.0,2026-05-01,2030-04-30
-NE-P094,NE,,,Provider AA,LEO satellite,,6000.0,2026-05-01,2030-04-30
-NE-P012,NE,,,Provider AA,LEO satellite,,15000.0,2026-05-01,2030-04-30
-NE-P113,NE,,,Provider AA,LEO satellite,,60000.0,2026-05-01,2030-04-30
-NE-P027,NE,,,Provider AA,LEO satellite,,23250.0,2026-05-01,2030-04-30
-NE-P059,NE,,,Provider AA,LEO satellite,,23250.0,2026-05-01,2030-04-30
-NE-P096,NE,,,Provider AA,LEO satellite,,26250.0,2026-05-01,2030-04-30
-NE-P120,NE,,,Provider AA,LEO satellite,,6000.0,2026-05-01,2030-04-30
-NE-P029,NE,,,Provider AA,LEO satellite,,52500.0,2026-05-01,2030-04-30
-NE-P144,NE,,,Provider AA,LEO satellite,,25500.0,2026-05-01,2030-04-30
-NE-P133,NE,,,Provider AA,LEO satellite,,49500.0,2026-05-01,2030-04-30
-NE-P067,NE,,,Provider AA,LEO satellite,,24000.0,2026-05-01,2030-04-30
-NE-P018,NE,,,Provider AA,LEO satellite,,41250.0,2026-05-01,2030-04-30
-NE-P048,NE,,,Provider AA,LEO satellite,,21750.0,2026-05-01,2030-04-30
-NE-P131,NE,,,Provider AA,LEO satellite,,16500.0,2026-05-01,2030-04-30
-NE-P026,NE,,,Provider AA,LEO satellite,,1500.0,2026-05-01,2030-04-30
-NE-P083,NE,,,Provider AA,LEO satellite,,16500.0,2026-05-01,2030-04-30
-NE-P039,NE,,,Provider AA,LEO satellite,,27750.0,2026-05-01,2030-04-30
-NE-P104,NE,,,Provider AA,LEO satellite,,88500.0,2026-05-01,2030-04-30
-NE-P031,NE,,,Provider AA,LEO satellite,,18750.0,2026-05-01,2030-04-30
-NE-P030,NE,,,Provider AA,LEO satellite,,60750.0,2026-05-01,2030-04-30
-NE-P108,NE,,,Provider AA,LEO satellite,,33750.0,2026-05-01,2030-04-30
-NE-P006,NE,,,Provider AA,LEO satellite,,12750.0,2026-05-01,2030-04-30
-NE-P081,NE,,,Provider AA,LEO satellite,,9750.0,2026-05-01,2030-04-30
-NE-P125,NE,,,Provider AA,LEO satellite,,24750.0,2026-05-01,2030-04-30
-NE-P066,NE,,,Provider AA,LEO satellite,,16500.0,2026-05-01,2030-04-30
-NE-P064,NE,,,Provider AA,LEO satellite,,15750.0,2026-05-01,2030-04-30
-NE-P109,NE,,,Provider AA,LEO satellite,,36750.0,2026-05-01,2030-04-30
-NE-P089,NE,,,Provider AA,LEO satellite,,93750.0,2026-05-01,2030-04-30
-NE-P013,NE,,,Provider AA,LEO satellite,,32250.0,2026-05-01,2030-04-30
-NE-P145,NE,,,Provider AA,LEO satellite,,68972.16,2026-05-01,2030-04-30
-NE-P054,NE,,,Provider AA,LEO satellite,,41250.0,2026-05-01,2030-04-30
-NE-P014,NE,,,Provider AA,LEO satellite,,85200.0,2026-05-01,2030-04-30
-NE-P134,NE,,,Provider AA,LEO satellite,,111000.0,2026-05-01,2030-04-30
-NE-P003,NE,,,Provider AA,LEO satellite,,126750.0,2026-05-01,2030-04-30
-NE-P042,NE,,,Provider AA,LEO satellite,,122250.0,2026-05-01,2030-04-30
-NE-P005,NE,,,Provider AA,LEO satellite,,138750.0,2026-05-01,2030-04-30
-NE-P110,NE,,,Provider AA,LEO satellite,,6000.0,2026-05-01,2030-04-30
+CA-P013,CA,,,Provider AC,Fiber,,50732005.55,2026-06-01,2030-06-01
+CA-P053,CA,,,Provider A,LEO satellite,,54943933.35,2026-06-01,2040-06-01
+CA-P054,CA,,,Provider AA,Fiber,,85315162.8,2026-06-01,2030-06-01
+CA-P070,CA,,,Provider Y,Fixed wireless,,9204174.0,2026-06-01,2030-06-01
+CA-P018,CA,,,Provider T,Fiber,,50432882.92,2026-06-01,2030-06-01
+CA-P034,CA,,,Provider K,Fixed wireless,,4042433.0,2026-06-01,2030-06-01
+CA-P068,CA,,,Provider X,Fixed wireless,,4407330.0,2026-06-01,2030-06-01
+CA-P047,CA,,,Provider X,Fixed wireless,,21867988.0,2026-06-01,2030-06-01
+CA-P066,CA,,,Provider G,LEO satellite,,21616607.83,2026-06-01,2040-06-01
+CA-P014,CA,,,Provider R,Fiber,,90264112.9,2026-06-01,2030-06-01
+CA-P024,CA,,,Provider AC,Fiber,,246312.96,2026-06-01,2030-06-01
+CA-P052,CA,,,Provider AC,Fiber,,4439168.71,2026-06-01,2030-06-01
+CA-P057,CA,,,Provider AC,Fiber,,15305910.66,2026-06-01,2030-06-01
+CA-P008,CA,,,Provider AC,Fiber,,249883.08,2026-06-01,2030-06-01
+CA-P078,CA,,,Provider AC,Fiber,,412073.67,2026-06-01,2030-06-01
+CA-P041,CA,,,Provider AC,Fiber,,132449508.23,2026-06-01,2030-06-01
+CA-P035,CA,,,Provider AC,Fiber,,643985.19,2026-06-01,2030-06-01
+CA-P003,CA,,,Provider AC,Fiber,,22484096.9,2026-06-01,2030-06-01
+CA-P005,CA,,,Provider AC,Fiber,,1226058.38,2026-06-01,2030-06-01
+CA-P019,CA,,,Provider AC,Fiber,,810933.35,2026-06-01,2030-06-01
+CA-P073,CA,,,Provider AC,Fiber,,1982051.11,2026-06-01,2030-06-01
+CA-P074,CA,,,Provider AC,Fiber,,2633901.12,2026-06-01,2030-06-01
+CA-P039,CA,,,Provider AC,Fiber,,541570.32,2026-06-01,2030-06-01
+CA-P038,CA,,,Provider AC,Fiber,,1019552.12,2026-06-01,2030-06-01
+CA-P060,CA,,,Provider AC,Fiber,,19070611.98,2026-06-01,2030-06-01
+CA-P037,CA,,,Provider AC,Fiber,,138759.18,2026-06-01,2030-06-01
+CA-P006,CA,,,Provider AC,Fiber,,11904865.09,2026-06-01,2030-06-01
+CA-P007,CA,,,Provider AC,Fiber,,8367147.27,2026-06-01,2030-06-01
+CA-P069,CA,,,Provider AC,Fiber,,106774.59,2026-06-01,2030-06-01
+CA-P063,CA,,,Provider AC,Fiber,,6728071.52,2026-06-01,2030-06-01
+CA-P030,CA,,,Provider AC,Fiber,,358808.77,2026-06-01,2030-06-01
+CA-P027,CA,,,Provider AC,Fiber,,681315.72,2026-06-01,2030-06-01
+CA-P023,CA,,,Provider AC,Fiber,,8917517.52,2026-06-01,2030-06-01
+CA-P059,CA,,,Provider AC,Fiber,,1600927.15,2026-06-01,2030-06-01
+CA-P001,CA,,,Provider AC,Fiber,,1367469.74,2026-06-01,2030-06-01
+CA-P061,CA,,,Provider AC,Fiber,,44500.0,2026-06-01,2030-06-01
+CA-P012,CA,,,Provider AC,Fiber,,120194.3,2026-06-01,2030-06-01
+CA-P064,CA,,,Provider AC,Fiber,,144000.0,2026-06-01,2030-06-01
+CA-P033,CA,,,Provider AC,Fiber,,307004.71,2026-06-01,2030-06-01
+CA-P002,CA,,,Provider AC,Fiber,,1034099.58,2026-06-01,2030-06-01
+CA-P067,CA,,,Provider AC,Fiber,,17312708.02,2026-06-01,2030-06-01
+CA-P036,CA,,,Provider AC,Fiber,,109559.41,2026-06-01,2030-06-01
+CA-P032,CA,,,Provider AC,Fiber,,7435123.44,2026-06-01,2030-06-01
+CA-P020,CA,,,Provider AC,Fiber,,2860377.84,2026-06-01,2030-06-01
+CA-P022,CA,,,Provider AC,Fiber,,3384688.19,2026-06-01,2030-06-01
+CA-P026,CA,,,Provider AC,Fiber,,3427000.0,2026-06-01,2030-06-01
+CA-P062,CA,,,Provider AA,Fiber,,13718381.08,2026-06-01,2030-06-01
+CA-P031,CA,,,Provider AA,Fiber,,14877225.5,2026-06-01,2030-06-01
+CA-P021,CA,,,Provider W,Fixed wireless,,12180464.58,2026-06-01,2030-06-01
+CA-P050,CA,,,Provider J,Fiber,,381024887.0,2026-06-01,2030-06-01
+CA-P025,CA,,,Provider J,Fiber,,3216182.0,2026-06-01,2030-06-01
+CA-P072,CA,,,Provider J,Fiber,,2683050.0,2026-06-01,2030-06-01
+CA-P081,CA,,,Provider J,Fiber,,9413416.0,2026-06-01,2030-06-01
+CA-P040,CA,,,Provider J,Fiber,,3373696.0,2026-06-01,2030-06-01
+CA-P055,CA,,,Provider U,Fiber,,2962859.0,2026-06-01,2030-06-01
+CA-P048,CA,,,Provider U,Fiber,,32658732.0,2026-06-01,2030-06-01
+CA-P017,CA,,,Provider U,Fiber,,70474149.0,2026-06-01,2030-06-01
+CA-P075,CA,,,Provider U,Fiber,,1274273.0,2026-06-01,2030-06-01
+CA-P042,CA,,,Provider U,Fiber,,23002457.0,2026-06-01,2030-06-01
+CA-P079,CA,,,Provider U,Fiber,,24283949.0,2026-06-01,2030-06-01
+CA-P077,CA,,,Provider U,Fiber,,7744792.0,2026-06-01,2030-06-01
+CA-P045,CA,,,Provider U,Fiber,,10418356.0,2026-06-01,2030-06-01
+CA-P016,CA,,,Provider Z,Fiber,,1118392.75,2026-06-01,2030-06-01
+CA-P056,CA,,,Provider D,Fixed wireless,,439723.47,2026-06-01,2030-06-01
+CA-P044,CA,,,Provider X,Fixed wireless,,789600.0,2026-06-01,2030-06-01
+CA-P015,CA,,,Provider X,Fixed wireless,,863045.0,2026-06-01,2030-06-01
+CA-P071,CA,,,Provider X,Fixed wireless,,1946509.0,2026-06-01,2030-06-01
+CA-P076,CA,,,Provider X,Fixed wireless,,3940811.0,2026-06-01,2030-06-01
+CA-P046,CA,,,Provider X,Fixed wireless,,618126.0,2026-06-01,2030-06-01
+CA-P028,CA,,,Provider M,Fixed wireless,,1103173.71,2026-06-01,2030-06-01
+CA-P004,CA,,,Provider M,Fixed wireless,,343967.54,2026-06-01,2030-06-01
+CA-P043,CA,,,Provider R,Fiber,,3886059.67,2026-06-01,2030-06-01
+CA-P082,CA,,,Provider R,Fiber,,24847201.73,2026-06-01,2030-06-01
+CA-P051,CA,,,Provider P,Fixed wireless,,1770135.6,2026-06-01,2030-06-01
+CA-P029,CA,,,Provider V,Fiber,,5515046.96,2026-06-01,2030-06-01
+CA-P009,CA,,,Provider V,Fiber,,16858396.0,2026-06-01,2030-06-01
+CA-P058,CA,,,Provider V,Fixed wireless,,466485.0,2026-06-01,2030-06-01
+CA-P010,CA,,,Provider E,Fiber,,57810378.62,2026-06-01,2030-06-01
+CA-P080,CA,,,Provider N,Fixed wireless,,432522.0,2026-06-01,2030-06-01
+CA-P011,CA,,,Provider B,Fiber,,4589836.1,2026-06-01,2030-06-01
+CA-P049,CA,,,Provider B,Fiber,,775410.0,2026-06-01,2030-06-01
+CA-P065,CA,,,Provider B,Fiber,,932735.3,2026-06-01,2030-06-01
+MS-P044,MS,,,Provider A,Other / not stated,,144343.26,2026-01-01,2027-02-28
+MS-P023,MS,,,Provider A,Other / not stated,,5183400.0,2026-01-01,2027-02-28
+MS-P043,MS,,,Provider I,Other / not stated,,3050639.77,2026-01-01,2029-12-31
+MS-P040,MS,,,Provider I,Other / not stated,,619678.63,2026-01-01,2029-12-31
+MS-P024,MS,,,Provider I,Other / not stated,,1136639.2,2026-01-01,2029-12-31
+MS-P041,MS,,,Provider I,Other / not stated,,7905175.0,2026-01-01,2029-12-31
+MS-P001,MS,,,Provider I,Other / not stated,,183000.0,2026-01-01,2029-12-31
+MS-P027,MS,,,Provider I,Other / not stated,,7255605.0,2026-01-01,2029-12-31
+MS-P013,MS,,,Provider I,Other / not stated,,18541960.53,2026-01-01,2029-12-31
+MS-P036,MS,,,Provider I,Other / not stated,,10035000.0,2026-01-01,2029-12-31
+MS-P005,MS,,,Provider I,Other / not stated,,3103853.8,2026-01-01,2029-12-31
+MS-P014,MS,,,Provider I,Other / not stated,,16898985.83,2026-01-01,2029-12-31
+MS-P028,MS,,,Provider I,Other / not stated,,465591.58,2026-01-01,2029-12-31
+MS-P031,MS,,,Provider I,Other / not stated,,512625.52,2026-01-01,2029-12-31
+MS-P016,MS,,,Provider I,Other / not stated,,11674773.03,2026-01-01,2029-12-31
+MS-P037,MS,,,Provider I,Other / not stated,,37044599.66,2026-01-01,2029-12-31
+MS-P030,MS,,,Provider I,Other / not stated,,968486.37,2026-01-01,2029-12-31
+MS-P038,MS,,,Provider I,Other / not stated,,26315197.05,2026-01-01,2029-12-31
+MS-P015,MS,,,Provider I,Other / not stated,,10348193.72,2026-01-01,2029-12-31
+MS-P029,MS,,,Provider I,Other / not stated,,1184442.4,2026-01-01,2029-12-31
+MS-P003,MS,,,Provider I,Other / not stated,,360133.63,2026-01-01,2029-12-31
+MS-P035,MS,,,Provider I,Other / not stated,,6228309.03,2026-01-01,2029-12-31
+MS-P008,MS,,,Provider I,Other / not stated,,525148.13,2026-01-01,2029-12-31
+MS-P010,MS,,,Provider I,Other / not stated,,120000.0,2026-01-01,2029-12-31
+MS-P039,MS,,,Provider I,Other / not stated,,4368700.72,2026-01-01,2029-12-31
+MS-P032,MS,,,Provider I,Other / not stated,,4832482.67,2026-01-01,2029-12-31
+MS-P022,MS,,,Provider I,Other / not stated,,23969131.31,2026-01-01,2029-12-31
+MS-P012,MS,,,Provider I,Other / not stated,,26998615.93,2026-01-01,2029-12-31
+MS-P018,MS,,,Provider O,Other / not stated,,34554443.0,2026-01-01,2029-12-31
+MS-P009,MS,,,Provider AB,Other / not stated,,7667907.0,2026-01-01,2029-10-31
+MS-P046,MS,,,Provider AB,Other / not stated,,13320335.0,2026-01-01,2029-09-01
+MS-P026,MS,,,Provider AB,Other / not stated,,14070662.0,2026-01-01,2029-09-01
+MS-P033,MS,,,Provider AB,Other / not stated,,5679733.0,2026-01-01,2029-10-01
+MS-P002,MS,,,Provider AB,Other / not stated,,213378.0,2026-01-01,2029-06-01
+MS-P034,MS,,,Provider AB,Other / not stated,,2716182.0,2026-01-01,2029-11-01
+MS-P045,MS,,,Provider AB,Other / not stated,,556946.0,2026-01-01,2029-10-31
+MS-P052,MS,,,Provider AB,Other / not stated,,395303.0,2026-01-01,2029-11-01
+MS-P051,MS,,,Provider H,Other / not stated,,7806925.5,2026-01-01,2029-06-30
+MS-P011,MS,,,Provider H,Other / not stated,,16958202.75,2026-01-01,2029-02-01
+MS-P004,MS,,,Provider H,Other / not stated,,3106575.0,2026-01-01,2028-02-28
+MS-P050,MS,,,Provider H,Other / not stated,,21224064.75,2026-01-01,2028-02-29
+MS-P017,MS,,,Provider H,Other / not stated,,17363475.75,2026-01-01,2029-06-30
+MS-P007,MS,,,Provider Q,Other / not stated,,40496914.83,2026-01-01,2027-12-31
+MS-P021,MS,,,Provider C,Other / not stated,,658660.0,2026-01-01,2027-11-21
+MS-P048,MS,,,Provider C,Other / not stated,,4839192.0,2026-01-01,2028-01-01
+MS-P020,MS,,,Provider C,Other / not stated,,2049386.5,2026-01-01,2028-07-25
+MS-P047,MS,,,Provider C,Other / not stated,,168436.0,2026-01-01,2027-03-03
+MS-P019,MS,,,Provider F,Other / not stated,,741963.33,2026-01-01,2028-12-31
+MS-P025,MS,,,Provider G,Other / not stated,,14250.0,2026-01-01,2027-11-01
+MS-P042,MS,,,Provider G,Other / not stated,,4423582.0,2026-01-01,2027-11-01
+MS-P049,MS,,,Provider L,Other / not stated,,57017312.4,2026-01-01,2029-08-13
+MS-P006,MS,,,Provider S,Other / not stated,,22338413.4,2026-01-01,2028-12-31

@@ -7,7 +7,7 @@ Simulated: monthly progress and spending, milestone completion dates and securit
 
 Privacy: provider names and real project IDs never leave this script. Subgrantees are
 keyed by UEI and replaced with shuffled aliases (Provider A, B, C ...), and each project
-gets a dummy ID such as TX-P014. The lookup from dummy ID back to the real project ID is
+gets a dummy ID such as CA-P014. The lookup from dummy ID back to the real project ID is
 written to data/private/id_map.csv, which is not committed.
 
 Usage:
@@ -145,11 +145,11 @@ def load_projects(paths: list[Path], overrides: dict) -> pd.DataFrame:
         if cols["state"]:
             state = raw[cols["state"]].str.strip().str.upper()
         else:
-            # Some states leave the state column out; take it from the file name (TX_..., NE_...).
+            # Some states leave the state column out; take it from the file name (CA_..., MS_...).
             m = re.match(r"^([A-Za-z]{2})_", p.name)
             if not m:
                 raise SystemExit(f"{p.name}: no state column, and the file name does not start with a "
-                                 f"two-letter state code (for example TX_fp_deployment_projects.xlsx).")
+                                 f"two-letter state code (for example CA_fp_deployment_projects.csv).")
             state = pd.Series(m.group(1).upper(), index=raw.index)
             print(f"{p.name}: no state column; using '{m.group(1).upper()}' from the file name.")
         missing_dates = [k for k in ("start", "end") if cols[k] is None]
@@ -211,7 +211,7 @@ def add_location_info(projects: pd.DataFrame, location_paths: list[Path]) -> pd.
 
 
 def make_dummy_ids(projects: pd.DataFrame, rng: np.random.Generator) -> dict:
-    """Real project ID -> dummy ID like TX-P014, numbered in a shuffled order within each state."""
+    """Real project ID -> dummy ID like CA-P014, numbered in a shuffled order within each state."""
     mapping = {}
     for state, group in projects.groupby("state", sort=True):
         ids = group["project_id"].tolist()

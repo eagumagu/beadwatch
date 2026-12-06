@@ -36,9 +36,9 @@ streamlit run app.py
 **Real (public):**
 
 - State BEAD final-proposal project files in NTIA's format (`fp_deployment_projects.csv`):
-  - Texas: Texas Comptroller, Broadband Development Office BEAD page (Final Proposal files).
-  - Nebraska: Nebraska Broadband Office, NBEAD Final Proposal page, Exhibit B (Deployment Projects).
-  Save them as `data/raw/TX_fp_deployment_projects.csv` and `data/raw/NE_fp_deployment_projects.csv`
+  - California: CPUC BEAD Final Proposal page, Appendix B2 (revised, Resolution T-17920).
+  - Mississippi: BEAM BEAD Final Proposal page, Exhibit B (Deployment Projects CSV).
+  Save them as `data/raw/CA_fp_deployment_projects.csv` and `data/raw/MS_fp_deployment_projects.csv`
   (Excel `.xlsx` also works; change the file name in `config.yaml`). See `data/raw/README.md`.
 - BEAD allocations by state from NTIA (in `config.yaml`).
 
@@ -52,7 +52,7 @@ About 70% of projects are on track, 20% slipping, 3 clearly in trouble and 2 tha
 trending badly (to test the forecast).
 
 **Privacy.** Providers are keyed by UEI and replaced with shuffled aliases (Provider A, B, C ...).
-Real project IDs are replaced with dummy IDs (for example `TX-P014`), numbered in a shuffled order.
+Real project IDs are replaced with dummy IDs (for example `CA-P014`), numbered in a shuffled order.
 Project descriptions, UEIs and real project IDs never leave `generate_sim.py`. The lookup from dummy ID
 to real project ID is written to `data/private/id_map.csv` for the author's own checking, and neither
 that file nor the raw state files are committed. No score describes a real company. (Award amounts are
@@ -70,8 +70,8 @@ The date is fixed so the app shows the same result every time it is opened.
 `tests/fixtures/` holds a small sample file used only by the tests. If the app is built from it
 (`python generate_sim.py --fixture`) every page shows a red "TEST FIXTURE DATA" banner.
 
-**Missing dates.** Some state files (Texas, for example) leave out the period-of-performance dates, and
-some leave out the state column. The state is then taken from the file name (`TX_...`). Missing start
+**Missing dates.** Some state files leave out the period-of-performance dates, and some leave out the
+state column. The state is then taken from the file name (`CA_...`). Missing start
 dates are spread over April to September 2026, the six months after final-proposal approval in which
 subgrant agreements had to be signed, and missing end dates are set 4 years later for fiber,
 2.5 for fixed wireless and 1.5 for satellite. These defaults are part of the simulation.
