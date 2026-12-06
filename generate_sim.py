@@ -5,8 +5,10 @@ Real:      the project list (state, project ID, subgrantee UEI, funding, dates) 
 Simulated: monthly progress and spending, milestone completion dates and security
            checkpoint status. Nobody publishes these for BEAD projects yet.
 
-Provider names never leave this script: subgrantees are keyed by UEI and replaced
-with shuffled aliases (Provider A, B, C ...).
+Privacy: provider names and real project IDs never leave this script. Subgrantees are
+keyed by UEI and replaced with shuffled aliases (Provider A, B, C ...), and each project
+gets a dummy ID such as TX-014. The lookup from dummy ID back to the real project ID is
+written to data/private/id_map.csv, which is not committed.
 
 Usage:
     python generate_sim.py                      # uses raw_files in config.yaml
@@ -88,19 +90,74 @@ def pick_column(columns, wanted: str, overrides: dict) -> str | None:
     return None
 
 
+def _is_header(line: str) -> bool:
+    """A header row has a project ID cell, a state or UEI cell, and several other columns."""
+    cells = [_norm(c) for c in str(line).split(",") if str(c).strip() and str(c).lower() != "nan"]
+    return "project_id" in cells and ("state" in cells or "uei" in cells) and len(cells) >= 4
+
+
+def _find_header_row(lines: list[str], p: Path) -> int:
+    """Index of the first line that holds the column headers."""
+    for i, line in enumerate(lines):
+        if _is_header(line):
+            return i
+    preview = "\n  ".join(str(x)[:120] for x in lines[:8])
+    raise SystemExit(f"{p.name}: no header row with a project ID column in the first 30 lines. "
+                     f"The file starts with:\n  {preview}")
+
+
+def read_table(p: Path) -> pd.DataFrame:
+    """Read a state CSV or Excel file, skipping any title lines above the header row."""
+    if p.suffix.lower() in (".xlsx", ".xls"):
+        # Workbooks often open on a contents or definitions sheet; use the first sheet
+        # that has a project ID header within its first 30 rows.
+        book = pd.ExcelFile(p)
+        sheets = sorted(book.sheet_names, key=lambda s: "deploy" not in s.lower())  # likely sheet first
+        for sheet in sheets:
+            probe = book.parse(sheet, dtype=str, header=None, nrows=30).fillna("")
+            lines = probe.astype(str).agg(",".join, axis=1).tolist()
+            if any(_is_header(line) for line in lines):
+                header_row = _find_header_row(lines, p)
+                print(f"{p.name}: reading sheet '{sheet}' (header on row {header_row + 1}).")
+                return book.parse(sheet, dtype=str, header=header_row)
+        raise SystemExit(f"{p.name}: no sheet has a project ID column. Sheets are: {book.sheet_names}")
+    head = p.read_bytes()[:20000].decode("utf-8", errors="replace")
+    if "<html" in head.lower() or "<!doctype" in head.lower():
+        raise SystemExit(f"{p.name} is a saved web page, not a data file. Download it again: "
+                         f"right-click the link and choose 'Save link as'.")
+    header_row = _find_header_row(head.splitlines()[:30], p)
+    if header_row:
+        print(f"{p.name}: skipped {header_row} title line(s) above the header row.")
+    return pd.read_csv(p, dtype=str, skiprows=header_row, encoding_errors="replace")
+
+
 def load_projects(paths: list[Path], overrides: dict) -> pd.DataFrame:
     frames = []
     for p in paths:
-        raw = pd.read_csv(p, dtype=str)
+        raw = read_table(p)
         raw.columns = [_norm(c) for c in raw.columns]
         cols = {k: pick_column(raw.columns, k, overrides) for k in
                 ["state", "project_id", "uei", "description", "project_type", "funding", "start", "end", "county_fips"]}
-        for required in ["state", "project_id", "funding"]:
+        for required in ["project_id", "funding"]:
             if cols[required] is None:
                 raise SystemExit(f"{p}: no column found for '{required}'. Columns are: {list(raw.columns)}. "
                                  f"Add a mapping under 'columns:' in config.yaml.")
+        if cols["state"]:
+            state = raw[cols["state"]].str.strip().str.upper()
+        else:
+            # Some states leave the state column out; take it from the file name (TX_..., NE_...).
+            m = re.match(r"^([A-Za-z]{2})_", p.name)
+            if not m:
+                raise SystemExit(f"{p.name}: no state column, and the file name does not start with a "
+                                 f"two-letter state code (for example TX_fp_deployment_projects.xlsx).")
+            state = pd.Series(m.group(1).upper(), index=raw.index)
+            print(f"{p.name}: no state column; using '{m.group(1).upper()}' from the file name.")
+        missing_dates = [k for k in ("start", "end") if cols[k] is None]
+        if missing_dates:
+            print(f"{p.name}: no period-of-performance {' or '.join(missing_dates)} date column; "
+                  f"default dates will be used (see README).")
         df = pd.DataFrame({
-            "state": raw[cols["state"]].str.strip().str.upper(),
+            "state": state,
             "project_id": raw[cols["project_id"]].str.strip(),
             "uei": raw[cols["uei"]].str.strip() if cols["uei"] else raw[cols["project_id"]],
             "description": raw[cols["description"]].fillna("") if cols["description"] else "",
@@ -112,8 +169,10 @@ def load_projects(paths: list[Path], overrides: dict) -> pd.DataFrame:
         frames.append(df)
         print(f"Loaded {len(df)} projects from {p.name}; columns used: { {k: v for k, v in cols.items() if v} }")
     out = pd.concat(frames, ignore_index=True)
-    out = out.dropna(subset=["award_amount"])
-    out = out[out["award_amount"] > 0].drop_duplicates("project_id").reset_index(drop=True)
+    no_funding = out["award_amount"].isna() | (out["award_amount"] <= 0)
+    if no_funding.any():
+        print(f"Excluded {int(no_funding.sum())} project(s) with no BEAD funding listed.")
+    out = out[~no_funding].drop_duplicates("project_id").reset_index(drop=True)
     return out
 
 
@@ -151,6 +210,16 @@ def add_location_info(projects: pd.DataFrame, location_paths: list[Path]) -> pd.
     return projects
 
 
+def make_dummy_ids(projects: pd.DataFrame, rng: np.random.Generator) -> dict:
+    """Real project ID -> dummy ID like TX-014, numbered in a shuffled order within each state."""
+    mapping = {}
+    for state, group in projects.groupby("state", sort=True):
+        ids = group["project_id"].tolist()
+        rng.shuffle(ids)
+        mapping.update({real: f"{state}-{i + 1:03d}" for i, real in enumerate(ids)})
+    return mapping
+
+
 def make_aliases(ueis: pd.Series, rng: np.random.Generator) -> dict:
     unique = sorted(ueis.unique())
     rng.shuffle(unique)
@@ -171,9 +240,12 @@ def planned_curve(frac: np.ndarray) -> np.ndarray:
 
 def fill_dates(p: pd.DataFrame, rng: np.random.Generator) -> pd.DataFrame:
     """Use the filed period of performance; where a state left it blank, use a plausible default."""
-    default_start = pd.Timestamp("2026-10-01")
+    # Missing start dates: spread over April-September 2026, the six months after the last
+    # final-proposal approvals in which subgrant agreements had to be signed.
+    missing_start = p["start_date"].isna()
+    offsets = pd.to_timedelta(rng.integers(0, 183, size=int(missing_start.sum())), unit="D")
+    p.loc[missing_start, "start_date"] = pd.Timestamp("2026-04-01") + offsets
     years = p["technology"].map({"LEO satellite": 1.5, "Fixed wireless": 2.5}).fillna(4.0)
-    p["start_date"] = p["start_date"].fillna(default_start)
     missing_end = p["planned_completion"].isna() | (p["planned_completion"] <= p["start_date"] + pd.DateOffset(months=6))
     p.loc[missing_end, "planned_completion"] = [
         s + pd.DateOffset(months=int(y * 12)) for s, y in zip(p.loc[missing_end, "start_date"], years[missing_end])]
@@ -297,6 +369,13 @@ def main():
 
     aliases = make_aliases(projects["uei"], rng)
     projects["provider_alias"] = projects["uei"].map(aliases)
+
+    # Replace real project IDs with dummy IDs. Keep the lookup private (not committed).
+    dummy = make_dummy_ids(projects, rng)
+    (DATA / "private").mkdir(parents=True, exist_ok=True)
+    pd.DataFrame({"dummy_id": list(dummy.values()), "real_project_id": list(dummy.keys())}).sort_values(
+        "dummy_id").to_csv(DATA / "private" / "id_map.csv", index=False)
+    projects["project_id"] = projects["project_id"].map(dummy)
 
     # Trouble only shows clearly mid-construction, so pick problem projects from those
     # that should be 25-85% built on the as-of date.

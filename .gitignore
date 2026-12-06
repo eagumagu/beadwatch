@@ -3,3 +3,8 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .DS_Store
+
+# Privacy: real state files and the dummy-ID lookup stay on this computer only.
+data/raw/*.csv
+data/raw/*.xlsx
+data/private/

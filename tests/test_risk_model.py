@@ -118,3 +118,10 @@ def test_forecast_catches_deteriorating_projects(fixture_scores):
     det = scores[scores.sim_profile == "deteriorating"]
     assert det["worsening"].any()
     assert (det["score_60"] > det["score"]).all()
+
+
+def test_project_ids_are_dummy_ids(fixture_scores):
+    scores, data = fixture_scores
+    for frame in [data.projects, data.milestones, data.progress, data.security]:
+        assert frame["project_id"].str.match(r"^[A-Z]{2}-\d{3}$").all()
+    assert not data.projects["project_id"].str.contains("TEST").any()
