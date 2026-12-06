@@ -52,7 +52,7 @@ About 70% of projects are on track, 20% slipping, 3 clearly in trouble and 2 tha
 trending badly (to test the forecast).
 
 **Privacy.** Providers are keyed by UEI and replaced with shuffled aliases (Provider A, B, C ...).
-Real project IDs are replaced with dummy IDs (for example `TX-014`), numbered in a shuffled order.
+Real project IDs are replaced with dummy IDs (for example `TX-P014`), numbered in a shuffled order.
 Project descriptions, UEIs and real project IDs never leave `generate_sim.py`. The lookup from dummy ID
 to real project ID is written to `data/private/id_map.csv` for the author's own checking, and neither
 that file nor the raw state files are committed. No score describes a real company. (Award amounts are

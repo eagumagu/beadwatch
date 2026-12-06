@@ -123,5 +123,11 @@ def test_forecast_catches_deteriorating_projects(fixture_scores):
 def test_project_ids_are_dummy_ids(fixture_scores):
     scores, data = fixture_scores
     for frame in [data.projects, data.milestones, data.progress, data.security]:
-        assert frame["project_id"].str.match(r"^[A-Z]{2}-\d{3}$").all()
+        assert frame["project_id"].str.match(r"^[A-Z]{2}-P\d{3}$").all()
     assert not data.projects["project_id"].str.contains("TEST").any()
+
+
+def test_every_state_has_some_problem_projects(fixture_scores):
+    scores, _ = fixture_scores
+    for state, group in scores.groupby("state"):
+        assert (group["sim_profile"] != "on_track").any(), f"{state} is all on track"

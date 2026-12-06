@@ -7,7 +7,7 @@ Simulated: monthly progress and spending, milestone completion dates and securit
 
 Privacy: provider names and real project IDs never leave this script. Subgrantees are
 keyed by UEI and replaced with shuffled aliases (Provider A, B, C ...), and each project
-gets a dummy ID such as TX-014. The lookup from dummy ID back to the real project ID is
+gets a dummy ID such as TX-P014. The lookup from dummy ID back to the real project ID is
 written to data/private/id_map.csv, which is not committed.
 
 Usage:
@@ -211,12 +211,12 @@ def add_location_info(projects: pd.DataFrame, location_paths: list[Path]) -> pd.
 
 
 def make_dummy_ids(projects: pd.DataFrame, rng: np.random.Generator) -> dict:
-    """Real project ID -> dummy ID like TX-014, numbered in a shuffled order within each state."""
+    """Real project ID -> dummy ID like TX-P014, numbered in a shuffled order within each state."""
     mapping = {}
     for state, group in projects.groupby("state", sort=True):
         ids = group["project_id"].tolist()
         rng.shuffle(ids)
-        mapping.update({real: f"{state}-{i + 1:03d}" for i, real in enumerate(ids)})
+        mapping.update({real: f"{state}-P{i + 1:03d}" for i, real in enumerate(ids)})
     return mapping
 
 
@@ -252,14 +252,42 @@ def fill_dates(p: pd.DataFrame, rng: np.random.Generator) -> pd.DataFrame:
     return p
 
 
-def assign_profiles(n: int, cfg: dict, rng: np.random.Generator, eligible: np.ndarray) -> np.ndarray:
+def assign_profiles(states: np.ndarray, planned_now: np.ndarray, is_sat: np.ndarray,
+                    cfg: dict, rng: np.random.Generator) -> np.ndarray:
+    """Give each project a simulated health profile, spread across states.
+
+    Every state gets its share of slipping projects, and the troubled and deteriorating
+    projects are shared out between states (largest state first), so no state looks
+    uniformly healthy. Trouble is placed on projects that should be mid-build, where it
+    shows clearly; satellite projects are never given trouble.
+    """
+    n = len(states)
     profiles = np.array(["on_track"] * n, dtype=object)
-    idx = rng.permutation(np.where(eligible)[0])
-    n_tr, n_det = cfg["sim"]["n_trouble"], cfg["sim"]["n_deteriorating"]
-    n_slip = int(round(cfg["sim"]["share_slipping"] * n))
-    profiles[idx[:n_tr]] = "trouble"
-    profiles[idx[n_tr:n_tr + n_det]] = "deteriorating"
-    profiles[idx[n_tr + n_det:n_tr + n_det + n_slip]] = "slipping"
+    started = planned_now >= 10
+    mid_build = (planned_now >= 25) & (planned_now <= 85) & ~is_sat
+    late_build = (planned_now >= 25) & (planned_now < 99) & ~is_sat
+    order = pd.Series(states).value_counts().index.tolist()  # largest state first
+
+    def share_out(total: int) -> dict:
+        counts = dict.fromkeys(order, 0)
+        for k in range(total):
+            counts[order[k % len(order)]] += 1
+        return counts
+
+    trouble, deteriorating = share_out(cfg["sim"]["n_trouble"]), share_out(cfg["sim"]["n_deteriorating"])
+    for st in order:
+        in_state = states == st
+        taken = np.zeros(n, dtype=bool)
+        for label, count in (("trouble", trouble[st]), ("deteriorating", deteriorating[st])):
+            pool = np.where(in_state & mid_build & ~taken)[0]
+            if len(pool) < count:
+                pool = np.where(in_state & late_build & ~taken)[0]
+            pick = rng.permutation(pool)[:count]
+            profiles[pick] = label
+            taken[pick] = True
+        n_slip = int(round(cfg["sim"]["share_slipping"] * in_state.sum()))
+        pool = np.where(in_state & started & ~taken)[0]
+        profiles[rng.permutation(pool)[:n_slip]] = "slipping"
     return profiles
 
 
@@ -381,9 +409,9 @@ def main():
     # that should be 25-85% built on the as-of date.
     frac_now = ((as_of - projects["start_date"]).dt.days /
                 (projects["planned_completion"] - projects["start_date"]).dt.days).clip(0, 1)
-    mid_build = (planned_curve(frac_now.values) >= 25) & (planned_curve(frac_now.values) <= 85)
-    not_sat = (projects["technology"] != "LEO satellite").values
-    profiles = assign_profiles(len(projects), cfg, rng, mid_build & not_sat)
+    planned_now = planned_curve(frac_now.values)
+    is_sat = (projects["technology"] == "LEO satellite").values
+    profiles = assign_profiles(projects["state"].values, planned_now, is_sat, cfg, rng)
 
     prog, mil, sec = [], [], []
     for row, prof in zip(projects.itertuples(index=False), profiles):

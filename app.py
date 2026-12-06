@@ -43,12 +43,26 @@ def banner():
         st.error("TEST FIXTURE DATA: sample rows, not BEAD filings. Do not use this build for any exhibit.")
     st.warning("Prototype. Project list from public BEAD filings; progress, cost and checkpoint data are "
                "simulated for demonstration.")
-    st.caption(f"{cfg['as_of_label']}: {AS_OF:%B %d, %Y}. Providers are shown as aliases and project IDs are dummy IDs. "
+    st.caption(f"{cfg['as_of_label']}: {AS_OF:%B %d, %Y} (a future date, so projects are shown mid-construction; "
+               "see About). Providers are shown as aliases and project IDs are dummy IDs. "
                "Scores describe simulated data and say nothing about any real company.")
+
+
+NOTICE = ("Prototype with simulated progress, cost and checkpoint data. Project list from public BEAD "
+          "filings; providers and project IDs replaced. Not an official report.")
 
 
 def money(x: float) -> str:
     return f"${x / 1e9:.2f}B" if x >= 1e9 else f"${x / 1e6:.1f}M"
+
+
+def whole(df: pd.DataFrame, cols=("score", "score_30", "score_60")) -> pd.DataFrame:
+    """Scores as whole numbers for display."""
+    out = df.copy()
+    for c in cols:
+        if c in out:
+            out[c] = out[c].round(0).astype(int)
+    return out
 
 
 def color_band(v):
@@ -105,7 +119,7 @@ def page_overview():
     if warn.empty:
         st.info("No project is forecast to worsen.")
     else:
-        st.dataframe(warn.style.map(color_band, subset=["band", "band_60"]), hide_index=True,
+        st.dataframe(whole(warn).style.map(color_band, subset=["band", "band_60"]), hide_index=True,
                      width="stretch",
                      column_config={"project_id": "Project", "state": "State", "provider": "Provider",
                                     "score": "Score now", "band": "Now",
@@ -125,7 +139,7 @@ def page_risk_table():
     cols = ["project_id", "state", "provider", "technology", "phase", "score", "band", "drivers",
             "score_30", "score_60", "band_60"]
     st.dataframe(
-        view[cols].style.map(color_band, subset=["band", "band_60"]),
+        whole(view[cols]).style.map(color_band, subset=["band", "band_60"]),
         hide_index=True, width="stretch", height=560,
         column_config={
             "project_id": "Project", "state": "State", "provider": "Provider", "technology": "Technology",
@@ -205,6 +219,7 @@ def page_map():
     banner()
     st.title("Map")
     merged = scores.merge(data.projects[["project_id", "county_fips"]], on="project_id")
+    table = None
     if merged["county_fips"].notna().any():
         by = merged.dropna(subset=["county_fips"]).groupby("county_fips").agg(
             worst=("score", "max"), projects=("project_id", "count")).reset_index()
@@ -214,15 +229,29 @@ def page_map():
         fig.update_geos(fitbounds="locations", visible=False)
         st.caption("Each county is colored by the highest project risk score in it.")
     else:
-        by = merged.groupby("state").agg(avg=("score", "mean"), red=("band", lambda b: (b == "Red").sum()),
-                                         projects=("project_id", "count")).reset_index()
-        fig = px.choropleth(by, locations="state", locationmode="USA-states", color="avg", scope="usa",
-                            color_continuous_scale=["#2E7D32", "#E0A100", "#C62828"], range_color=(0, 100),
-                            hover_data={"red": True, "projects": True}, labels={"avg": "Average score", "red": "Red projects"})
-        st.caption("State level: the public project files do not include a county for each project. "
-                   "Add a project-to-county file (see README) to draw counties.")
+        by = merged.groupby("state").agg(
+            projects=("project_id", "count"),
+            red=("band", lambda b: int((b == "Red").sum())),
+            yellow=("band", lambda b: int((b == "Yellow").sum())),
+            worst=("score", "max")).reset_index()
+        by["at_risk_pct"] = (100 * (by["red"] + by["yellow"]) / by["projects"]).round(0)
+        by["worst"] = by["worst"].round(0).astype(int)
+        fig = px.choropleth(by, locations="state", locationmode="USA-states", color="at_risk_pct", scope="usa",
+                            color_continuous_scale=["#2E7D32", "#E0A100", "#C62828"], range_color=(0, 50),
+                            hover_data={"state": True, "at_risk_pct": True, "red": True, "yellow": True,
+                                        "projects": True, "worst": True},
+                            labels={"at_risk_pct": "% red or yellow", "red": "Red projects",
+                                    "yellow": "Yellow projects", "projects": "Projects",
+                                    "worst": "Highest score"})
+        st.caption("Each state is colored by the share of its projects that are red or yellow, so one "
+                   "struggling project is not hidden by many healthy ones. Hover for counts and the highest "
+                   "score. State level only: the public project files do not give a county for each project.")
+        table = by.rename(columns={"state": "State", "projects": "Projects", "red": "Red", "yellow": "Yellow",
+                                   "at_risk_pct": "% red or yellow", "worst": "Highest score"})
     fig.update_layout(height=520, margin=dict(l=0, r=0, t=0, b=0))
     st.plotly_chart(fig, width="stretch")
+    if table is not None:
+        st.dataframe(table, hide_index=True, width="stretch")
 
 
 def page_summary():
@@ -245,7 +274,7 @@ def page_summary():
     out = ms[["project_id", "state", "provider_alias", "milestone", "planned_date", "actual_date", "status"]].copy()
     for col in ["planned_date", "actual_date"]:
         out[col] = out[col].dt.strftime("%Y-%m-%d")
-    out = out.merge(scores[["project_id", "score", "band"]], on="project_id")
+    out = whole(out.merge(scores[["project_id", "score", "band"]], on="project_id"))
     st.download_button("Download milestone status summary (CSV)", out.to_csv(index=False).encode(),
                        file_name=f"beadwatch_milestone_summary_{AS_OF:%Y%m%d}.csv", mime="text/csv")
     st.dataframe(out, hide_index=True, width="stretch", height=420,
@@ -274,8 +303,14 @@ state broadband office or subgrantee.
   these for BEAD projects. They are generated by `generate_sim.py` with a fixed random seed ({source["seed"]}).
 - The scenario date ({AS_OF:%B %d, %Y}). A future date is used because construction only began after
   final-proposal approvals in 2026.
-- Subgrantees are replaced with shuffled aliases, and project IDs with dummy IDs (for example TX-014).
+- Subgrantees are replaced with shuffled aliases, and project IDs with dummy IDs (for example TX-P014).
   No score here describes any real company.
+
+**Why the date is March 31, 2029.** BEAD construction only began after the final proposals were approved
+in 2025 and 2026, so at today's date almost nothing is built and every project would look green. The
+scenario date is set about halfway through the four-year build period, so the dashboard shows projects
+mid-construction, which is when early warnings matter. It is fixed so the app shows the same result
+every time it is opened.
 
 **How the score works** (explainable risk score with a trend forecast, v0.1)
 
@@ -313,4 +348,7 @@ pg = st.navigation([
     st.Page(page_summary, title="Milestone status summary", url_path="summary"),
     st.Page(page_about, title="About", url_path="about"),
 ])
+st.sidebar.warning(NOTICE)
 pg.run()
+st.divider()
+st.caption(NOTICE)
