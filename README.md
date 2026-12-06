@@ -64,6 +64,8 @@ The date is fixed so the app shows the same result every time it is opened.
 `tests/fixtures/` holds a small sample file used only by the tests. If the app is built from it
 (`python generate_sim.py --fixture`) every page shows a red "TEST FIXTURE DATA" banner.
 
+**Excluded:** one California project (CM61-BEAD-CA-4-1452) lists $0 in BEAD funding in the state's file and is left out, since the cost factor needs an award amount. 134 of 135 projects are scored.
+
 ## The risk score (v0.1)
 
 An explainable risk score with a trend forecast. Each factor is scaled 0 to 100, then weighted.
