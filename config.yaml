@@ -1,0 +1,60 @@
+# BEADWatch configuration. Change values here, not in code.
+
+# The date every score is computed "as of". Fixed so the app shows the same
+# result every time it is opened (screenshots must match the live app).
+# A future scenario date is used because BEAD construction only began after
+# final-proposal approvals in 2026; at a December 2026 date almost nothing is built.
+# Confirm this choice with the attorney before taking exhibit screenshots.
+as_of_date: 2029-03-31
+as_of_label: "Simulated scenario date"
+
+# Fixed random seed so generate_sim.py always produces the same data.
+seed: 20261205
+
+# Risk weights (must add up to 1.0).
+weights:
+  schedule: 0.35
+  cost: 0.30
+  milestones: 0.20
+  security: 0.15
+
+# Color bands on the 0-100 score.
+bands:
+  red: 60      # score >= 60
+  yellow: 25   # 25 <= score < 60, below 25 is green (lowered from 35; see README)
+
+# Below this percent, SPI/CPI ratios are not meaningful (division by ~0),
+# so the schedule or cost factor is set to 0.
+min_pct_for_ratio: 5
+
+# 30/60-day outlook: straight-line fit over the last N months of history.
+forecast:
+  min_months: 3
+  max_months: 4
+
+# Mix of simulated project health (shares of all projects).
+sim:
+  share_slipping: 0.20
+  n_trouble: 3        # clearly in trouble
+  n_deteriorating: 2  # look fine now, trend badly (tests the forecast)
+
+# Real public input files. Put the state final-proposal files in data/raw/.
+raw_files:
+  projects:
+    - data/raw/CA_fp_deployment_projects.csv
+    - data/raw/MS_fp_deployment_projects.csv
+  # Optional: fp_locations.csv files give location counts and technology codes.
+  locations: []
+  # Optional: a two-column file project_id,county_fips if you can map projects
+  # to counties. Without it the map is drawn at state level.
+  county_map: null
+
+# If a raw file uses different header names, map them here, e.g.
+#   funding: projected_bead_funding
+columns: {}
+
+# BEAD allocations (USD) from NTIA's June 2023 allocation table.
+# Verify against ntia.gov and print that page as the source.
+allocations:
+  CA: 1864136508.93
+  MS: 1203561563.05

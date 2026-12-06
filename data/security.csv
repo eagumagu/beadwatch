@@ -1,0 +1,671 @@
+project_id,phase,control_family,item,due_phase,done
+CM61-BEAD-CA-33-14232,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-14232,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-14232,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-14232,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-14232,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-291-14254,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-291-14254,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-291-14254,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-291-14254,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-291-14254,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-94-14223,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-94-14223,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-94-14223,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-94-14223,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-94-14223,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-37-1843,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-37-1843,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-37-1843,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-37-1843,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-37-1843,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-231-14249,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-231-14249,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-231-14249,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-231-14249,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-231-14249,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-16-14253,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-16-14253,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-16-14253,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-16-14253,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-16-14253,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-262-14248,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-262-14248,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-262-14248,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-262-14248,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-262-14248,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-262-14245,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-262-14245,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-262-14245,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-262-14245,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-262-14245,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-183-14255,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-183-14255,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-183-14255,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-183-14255,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-183-14255,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-176-14252,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-176-14252,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-176-14252,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-176-14252,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-176-14252,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1683,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1683,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1683,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1683,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1683,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-14242,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-14242,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-14242,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-14242,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-14242,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-14241,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-33-14241,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-14241,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-14241,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-14241,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1691,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-33-1691,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1691,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1691,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1691,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1692,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1692,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1692,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1692,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-33-1692,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-14240,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-14240,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-33-14240,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-14240,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-14240,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-14239,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-14239,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-14239,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-14239,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-14239,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-14238,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-14238,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-14238,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-14238,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-14238,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-14237,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-14237,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-33-14237,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-14237,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-33-14237,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1713,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-33-1713,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1713,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1713,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-33-1713,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1714,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1714,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1714,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1714,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-33-1714,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-14236,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-14236,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-33-14236,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-14236,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-14236,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1716,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1716,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1716,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1716,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1716,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1717,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1717,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1717,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1717,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1717,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-14235,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-14235,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-14235,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-33-14235,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-14235,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1729,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1729,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1729,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1729,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1729,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-14234,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-14234,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-14234,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-14234,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-14234,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-14233,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-14233,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-14233,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-14233,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-14233,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-33-1751,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1751,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-33-1751,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1751,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-33-1751,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-33-1752,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1752,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1752,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1752,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1752,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-33-1753,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1753,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1753,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1753,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1753,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1754,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1754,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-33-1754,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1754,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1754,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1757,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1757,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1757,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-33-1757,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1757,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1759,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1759,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1759,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-33-1759,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1759,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1760,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1760,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1760,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-33-1760,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1760,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1761,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1761,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1761,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1761,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1761,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1762,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-33-1762,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1762,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-33-1762,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-33-1762,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1785,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1785,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1785,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1785,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1785,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1786,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1786,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1786,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-33-1786,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1786,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1789,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1789,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1789,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1789,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1789,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-14231,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-14231,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-14231,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-14231,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-14231,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1797,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1797,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-33-1797,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-33-1797,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-33-1797,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-1798,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-1798,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-1798,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-1798,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-1798,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-33-9599,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-9599,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-9599,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-9599,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-9599,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-33-9617,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-33-9617,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-9617,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-9617,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-9617,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-33-9632,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-33-9632,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-33-9632,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-33-9632,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-33-9632,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-94-1558,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-94-1558,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-94-1558,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-94-1558,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-94-1558,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-94-1588,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-94-1588,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-94-1588,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-94-1588,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-94-1588,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-219-9793,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-219-9793,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-219-9793,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-219-9793,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-219-9793,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-67-14226,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-67-14226,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-67-14226,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-67-14226,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-67-14226,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-67-1532,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-67-1532,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-67-1532,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-67-1532,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-67-1532,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-67-14225,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-67-14225,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-67-14225,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-67-14225,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-67-14225,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-67-14224,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-67-14224,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-67-14224,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-67-14224,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-67-14224,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-67-1634,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-67-1634,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-67-1634,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-67-1634,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-67-1634,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-4-1449,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-4-1449,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-4-1449,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-4-1449,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-4-1449,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-4-14230,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-4-14230,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-4-14230,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-4-14230,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-4-14230,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-4-14229,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-4-14229,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-4-14229,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-4-14229,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-4-14229,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-4-1468,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-4-1468,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-4-1468,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-4-1468,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-4-1468,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-4-14228,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-4-14228,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-4-14228,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-4-14228,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-4-14228,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-4-14227,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-4-14227,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-4-14227,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-4-14227,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-4-14227,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-4-9387,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-4-9387,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-4-9387,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-4-9387,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-4-9387,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-4-9389,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-4-9389,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-4-9389,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-4-9389,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-4-9389,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-285-1657,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-285-1657,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-285-1657,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-285-1657,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-285-1657,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-25-9498,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-25-9498,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-25-9498,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-25-9498,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-25-9498,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-262-1838,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-262-1838,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-262-1838,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-CA-262-1838,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-262-1838,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-262-9431,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-262-9431,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-262-9431,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-262-9431,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-262-9431,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-262-14247,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-262-14247,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-262-14247,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-262-14247,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-262-14247,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-262-14246,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-262-14246,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-262-14246,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-262-14246,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-262-14246,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-262-9452,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-262-9452,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-262-9452,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-262-9452,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-262-9452,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-171-1679,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-171-1679,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-171-1679,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-171-1679,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-171-1679,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-171-1483,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-CA-171-1483,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-171-1483,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-171-1483,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-171-1483,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-176-1479,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-176-1479,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-176-1479,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-176-1479,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-176-1479,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-176-14251,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-176-14251,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-176-14251,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-176-14251,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-176-14251,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-297-9381,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-297-9381,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-297-9381,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-297-9381,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-297-9381,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-155-1482,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-155-1482,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-155-1482,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-155-1482,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-155-1482,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-155-1520,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-155-1520,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-155-1520,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-155-1520,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-155-1520,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-155-1475,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-155-1475,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-155-1475,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-155-1475,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-155-1475,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-224-14250,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-224-14250,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-224-14250,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-224-14250,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-224-14250,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-296-14244,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-296-14244,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-CA-296-14244,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-296-14244,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-CA-296-14244,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-31-14243,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-31-14243,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-31-14243,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-31-14243,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-31-14243,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-CA-31-9695,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-31-9695,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-31-9695,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-31-9695,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-31-9695,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-CA-31-9697,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-CA-31-9697,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-CA-31-9697,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-CA-31-9697,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-CA-31-9697,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-AMZ Hphrys-221,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-MS-AMZ Hphrys-221,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-AMZ Hphrys-221,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-AMZ Hphrys-221,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-AMZ Hphrys-221,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-AMZ State-8448,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-AMZ State-8448,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-AMZ State-8448,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-AMZ State-8448,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-AMZ State-8448,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-ATT Attala-448,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Attala-448,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Attala-448,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Attala-448,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Attala-448,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Clbrn-1973,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Clbrn-1973,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Clbrn-1973,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Clbrn-1973,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Clbrn-1973,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Desoto-270,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Desoto-270,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Desoto-270,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Desoto-270,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Desoto-270,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Frrst-2461,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-MS-ATT Frrst-2461,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Frrst-2461,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Frrst-2461,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-MS-ATT Frrst-2461,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Jksn 2-122,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Jksn 2-122,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Jksn 2-122,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Jksn 2-122,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Jksn 2-122,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Jkson-2077,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Jkson-2077,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Jkson-2077,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Jkson-2077,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Jkson-2077,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-ATT Kemper-2375,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Kemper-2375,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-MS-ATT Kemper-2375,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-MS-ATT Kemper-2375,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Kemper-2375,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Lamar-2505,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Lamar-2505,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Lamar-2505,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Lamar-2505,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Lamar-2505,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Leake -524,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Leake -524,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Leake -524,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Leake -524,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-MS-ATT Leake -524,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Leake-2506,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Leake-2506,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Leake-2506,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Leake-2506,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Leake-2506,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Leake-87,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Leake-87,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Leake-87,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Leake-87,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Leake-87,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Leflor-149,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Leflor-149,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Leflor-149,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Leflor-149,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Leflor-149,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Monroe-2104,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Monroe-2104,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Monroe-2104,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Monroe-2104,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Monroe-2104,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Mshll-3777,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Mshll-3777,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Mshll-3777,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Mshll-3777,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Mshll-3777,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Neshob-127,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Neshob-127,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Neshob-127,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Neshob-127,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Neshob-127,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Newton-4075,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Newton-4075,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Newton-4075,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Newton-4075,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Newton-4075,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Rankin-1234,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Rankin-1234,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Rankin-1234,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Rankin-1234,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Rankin-1234,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Rankin-931,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Rankin-931,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Rankin-931,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-MS-ATT Rankin-931,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Rankin-931,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Scott-73,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Scott-73,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Scott-73,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Scott-73,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Scott-73,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Smpsn-1960,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Smpsn-1960,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Smpsn-1960,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Smpsn-1960,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Smpsn-1960,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Tate-73,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Tate-73,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Tate-73,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Tate-73,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Tate-73,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Tlhtch-60,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Tlhtch-60,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Tlhtch-60,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Tlhtch-60,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Tlhtch-60,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Tunica-482,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Tunica-482,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Tunica-482,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Tunica-482,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Tunica-482,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-ATT Wnstn-886,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Wnstn-886,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Wnstn-886,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-MS-ATT Wnstn-886,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Wnstn-886,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Wshtn-4330,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Wshtn-4330,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Wshtn-4330,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Wshtn-4330,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Wshtn-4330,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-ATT Yazoo-3474,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-ATT Yazoo-3474,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-ATT Yazoo-3474,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-ATT Yazoo-3474,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-ATT Yazoo-3474,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-BTC Attala-3198,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-BTC Attala-3198,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-BTC Attala-3198,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-BTC Attala-3198,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-BTC Attala-3198,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-COM Copiah-2257,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-COM Copiah-2257,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-COM Copiah-2257,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-COM Copiah-2257,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-COM Copiah-2257,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-COM Copiah-2844,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-COM Copiah-2844,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-COM Copiah-2844,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-COM Copiah-2844,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-COM Copiah-2844,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-COM Hinds-3122,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-COM Hinds-3122,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-COM Hinds-3122,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-COM Hinds-3122,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-COM Hinds-3122,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-COM Mdsn 1-781,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-COM Mdsn 1-781,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-COM Mdsn 1-781,Construction,AU,Logging enabled,50% construction,0
+CM61-BEAD-MS-COM Mdsn 1-781,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-COM Mdsn 1-781,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-COM Mdsn 2-53,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-MS-COM Mdsn 2-53,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-COM Mdsn 2-53,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-COM Mdsn 2-53,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-COM Mdsn 2-53,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-COM Rankin-1515,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-COM Rankin-1515,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-COM Rankin-1515,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-COM Rankin-1515,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-COM Rankin-1515,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-COM Smpsn-189,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-COM Smpsn-189,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-COM Smpsn-189,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-COM Smpsn-189,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-COM Smpsn-189,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-COM Smpson-48,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-COM Smpson-48,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-COM Smpson-48,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-COM Smpson-48,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-COM Smpson-48,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-CON Jffsn-1255,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-CON Jffsn-1255,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-CON Jffsn-1255,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-CON Jffsn-1255,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-CON Jffsn-1255,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-CON Lncln1-2712,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-CON Lncln1-2712,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-CON Lncln1-2712,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-CON Lncln1-2712,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-CON Lncln1-2712,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-CON Lncln2-1130,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-CON Lncln2-1130,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-CON Lncln2-1130,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-CON Lncln2-1130,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-CON Lncln2-1130,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-CON Pike-4556,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-CON Pike-4556,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-CON Pike-4556,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-CON Pike-4556,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-CON Pike-4556,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-CON Wlknsn-3457,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-CON Wlknsn-3457,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-CON Wlknsn-3457,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-CON Wlknsn-3457,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-CON Wlknsn-3457,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-CSM JD-6334,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,0
+CM61-BEAD-MS-CSM JD-6334,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-CSM JD-6334,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-CSM JD-6334,Construction,CM,Configuration baseline recorded,75% construction,0
+CM61-BEAD-MS-CSM JD-6334,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-FTC Frnkln-139,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-FTC Frnkln-139,Construction,AC,Network access control configured,50% construction,0
+CM61-BEAD-MS-FTC Frnkln-139,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-FTC Frnkln-139,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-FTC Frnkln-139,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-FTC Hphrys-1079,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-FTC Hphrys-1079,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-FTC Hphrys-1079,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-FTC Hphrys-1079,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-FTC Hphrys-1079,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-FTC Perry-590,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-FTC Perry-590,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-FTC Perry-590,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-FTC Perry-590,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-FTC Perry-590,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-FTC Wlknsn-51,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-FTC Wlknsn-51,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-FTC Wlknsn-51,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-FTC Wlknsn-51,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-FTC Wlknsn-51,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-MCL Hnck-199,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-MCL Hnck-199,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-MCL Hnck-199,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-MCL Hnck-199,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-MCL Hnck-199,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-SPE Jkson-17,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-SPE Jkson-17,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-SPE Jkson-17,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-SPE Jkson-17,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-SPE Jkson-17,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-SPE State-4433,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-SPE State-4433,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-SPE State-4433,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-SPE State-4433,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-SPE State-4433,Handover,PS,Contractor access removed at handover,Service activation,1
+CM61-BEAD-MS-TEC Scott-3766,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-TEC Scott-3766,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-TEC Scott-3766,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-TEC Scott-3766,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-TEC Scott-3766,Handover,PS,Contractor access removed at handover,Service activation,0
+CM61-BEAD-MS-TEL Hinds-4335,Pre-construction,SR,Vendor equipment supply-chain check,Permits approved,1
+CM61-BEAD-MS-TEL Hinds-4335,Construction,AC,Network access control configured,50% construction,1
+CM61-BEAD-MS-TEL Hinds-4335,Construction,AU,Logging enabled,50% construction,1
+CM61-BEAD-MS-TEL Hinds-4335,Construction,CM,Configuration baseline recorded,75% construction,1
+CM61-BEAD-MS-TEL Hinds-4335,Handover,PS,Contractor access removed at handover,Service activation,1

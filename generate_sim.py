@@ -1,0 +1,344 @@
+"""Build BEADWatch's four data files from real BEAD project lists plus simulated monitoring data.
+
+Real:      the project list (state, project ID, subgrantee UEI, funding, dates) from each
+           state's public final-proposal file fp_deployment_projects.csv.
+Simulated: monthly progress and spending, milestone completion dates and security
+           checkpoint status. Nobody publishes these for BEAD projects yet.
+
+Provider names never leave this script: subgrantees are keyed by UEI and replaced
+with shuffled aliases (Provider A, B, C ...).
+
+Usage:
+    python generate_sim.py                      # uses raw_files in config.yaml
+    python generate_sim.py --fixture            # uses the test fixture (never for exhibits)
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import string
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import yaml
+
+ROOT = Path(__file__).parent
+DATA = ROOT / "data"
+FIXTURE = ROOT / "tests" / "fixtures" / "sample_fp_deployment_projects.csv"
+
+# BEAD milestones. "frac" places admin milestones within the period of performance;
+# construction milestones are placed where the planned curve crosses the threshold.
+ADMIN_MILESTONES = [
+    ("Subgrant agreement signed", 0.00),
+    ("Environmental (NEPA) clearance", 0.08),
+    ("BABA documentation", 0.12),
+    ("Permits approved", 0.18),
+]
+CONSTRUCTION_MILESTONES = [("25% construction", 25), ("50% construction", 50),
+                           ("75% construction", 75), ("100% construction", 100)]
+ACTIVATION = "Service activation"
+MILESTONE_ORDER = [m for m, _ in ADMIN_MILESTONES] + [m for m, _ in CONSTRUCTION_MILESTONES] + [ACTIVATION]
+
+# Construction-phase security items mapped to NIST SP 800-53 control families.
+SECURITY_ITEMS = [
+    ("Pre-construction", "SR", "Vendor equipment supply-chain check", "Permits approved"),
+    ("Construction", "AC", "Network access control configured", "50% construction"),
+    ("Construction", "AU", "Logging enabled", "50% construction"),
+    ("Construction", "CM", "Configuration baseline recorded", "75% construction"),
+    ("Handover", "PS", "Contractor access removed at handover", ACTIVATION),
+]
+
+PROFILES = {
+    #               schedule ratio at end, spend/progress ratio at end, admin delay days, security done prob
+    "on_track":      dict(sched_end=(0.96, 1.04), cost_end=(0.97, 1.04), delay=(-15, 12), sec=0.95),
+    "slipping":      dict(sched_end=(0.72, 0.84), cost_end=(1.10, 1.25), delay=(20, 90), sec=0.75),
+    "trouble":       dict(sched_end=(0.45, 0.55), cost_end=(1.40, 1.60), delay=(90, 240), sec=0.35),
+    "deteriorating": dict(sched_end=(0.98, 1.02), cost_end=(0.98, 1.02), delay=(-5, 15), sec=0.90),
+}
+
+
+# ---------------------------------------------------------------- reading real files
+
+def _norm(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", str(name).strip().lower()).strip("_")
+
+
+def pick_column(columns, wanted: str, overrides: dict) -> str | None:
+    """Find a column by meaning, tolerant of small header differences between states."""
+    if wanted in overrides:
+        return _norm(overrides[wanted])
+    cols = list(columns)
+    rules = {
+        "state": lambda c: c in ("state", "state_or_territory"),
+        "project_id": lambda c: c == "project_id",
+        "uei": lambda c: c == "uei" or c.endswith("_uei"),
+        "description": lambda c: "description" in c,
+        "project_type": lambda c: c == "project_type",
+        "funding": lambda c: "bead" in c and ("fund" in c or "support" in c),
+        "start": lambda c: "start" in c,
+        "end": lambda c: re.search(r"(^|_)end(_|$)", c) is not None,
+        "county_fips": lambda c: "county" in c and ("fips" in c or "geoid" in c),
+    }
+    for c in cols:
+        if rules[wanted](c):
+            return c
+    return None
+
+
+def load_projects(paths: list[Path], overrides: dict) -> pd.DataFrame:
+    frames = []
+    for p in paths:
+        raw = pd.read_csv(p, dtype=str)
+        raw.columns = [_norm(c) for c in raw.columns]
+        cols = {k: pick_column(raw.columns, k, overrides) for k in
+                ["state", "project_id", "uei", "description", "project_type", "funding", "start", "end", "county_fips"]}
+        for required in ["state", "project_id", "funding"]:
+            if cols[required] is None:
+                raise SystemExit(f"{p}: no column found for '{required}'. Columns are: {list(raw.columns)}. "
+                                 f"Add a mapping under 'columns:' in config.yaml.")
+        df = pd.DataFrame({
+            "state": raw[cols["state"]].str.strip().str.upper(),
+            "project_id": raw[cols["project_id"]].str.strip(),
+            "uei": raw[cols["uei"]].str.strip() if cols["uei"] else raw[cols["project_id"]],
+            "description": raw[cols["description"]].fillna("") if cols["description"] else "",
+            "award_amount": pd.to_numeric(raw[cols["funding"]].str.replace(r"[$,]", "", regex=True), errors="coerce"),
+            "start_date": pd.to_datetime(raw[cols["start"]], errors="coerce") if cols["start"] else pd.NaT,
+            "planned_completion": pd.to_datetime(raw[cols["end"]], errors="coerce") if cols["end"] else pd.NaT,
+            "county_fips": raw[cols["county_fips"]].str.zfill(5) if cols["county_fips"] else None,
+        })
+        frames.append(df)
+        print(f"Loaded {len(df)} projects from {p.name}; columns used: { {k: v for k, v in cols.items() if v} }")
+    out = pd.concat(frames, ignore_index=True)
+    out = out.dropna(subset=["award_amount"])
+    out = out[out["award_amount"] > 0].drop_duplicates("project_id").reset_index(drop=True)
+    return out
+
+
+def guess_technology(description: str) -> str:
+    d = description.lower()
+    if any(k in d for k in ["kuiper", "starlink", "satellite", "leo", "spacex"]):
+        return "LEO satellite"
+    if any(k in d for k in ["wireless", "fwa", "licensed", "unlicensed"]):
+        return "Fixed wireless"
+    if any(k in d for k in ["fiber", "fibre", "ftth", "fttp"]):
+        return "Fiber"
+    if "cable" in d or "hfc" in d:
+        return "Cable"
+    return "Other / not stated"
+
+
+TECH_CODES = {"50": "Fiber", "40": "Cable", "70": "Fixed wireless", "71": "Fixed wireless",
+              "72": "Fixed wireless", "60": "LEO satellite", "61": "LEO satellite"}
+
+
+def add_location_info(projects: pd.DataFrame, location_paths: list[Path]) -> pd.DataFrame:
+    projects["technology"] = projects["description"].map(guess_technology)
+    projects["locations"] = np.nan
+    if not location_paths:
+        return projects
+    locs = pd.concat([pd.read_csv(p, dtype=str) for p in location_paths], ignore_index=True)
+    locs.columns = [_norm(c) for c in locs.columns]
+    tech_col = next((c for c in locs.columns if "technology" in c), None)
+    counts = locs.groupby("project_id").size()
+    projects["locations"] = projects["project_id"].map(counts)
+    if tech_col:
+        main = locs.groupby("project_id")[tech_col].agg(lambda s: s.mode().iat[0] if len(s.mode()) else None)
+        mapped = projects["project_id"].map(main).map(lambda v: TECH_CODES.get(str(v).split(".")[0]))
+        projects["technology"] = mapped.fillna(projects["technology"])
+    return projects
+
+
+def make_aliases(ueis: pd.Series, rng: np.random.Generator) -> dict:
+    unique = sorted(ueis.unique())
+    rng.shuffle(unique)
+    letters = list(string.ascii_uppercase)
+    names = letters + [a + b for a in letters for b in letters]
+    return {u: f"Provider {names[i]}" for i, u in enumerate(unique)}
+
+
+# ---------------------------------------------------------------- simulation
+
+def planned_curve(frac: np.ndarray) -> np.ndarray:
+    """Planned % complete: nothing until 20% of the period (pre-construction), S-curve to 100% at 95%."""
+    x = np.clip((frac - 0.20) / 0.75, 0, 1)
+    k = 8.0
+    logistic = lambda z: 1 / (1 + np.exp(-k * (z - 0.5)))
+    return 100 * (logistic(x) - logistic(0)) / (logistic(1) - logistic(0))
+
+
+def fill_dates(p: pd.DataFrame, rng: np.random.Generator) -> pd.DataFrame:
+    """Use the filed period of performance; where a state left it blank, use a plausible default."""
+    default_start = pd.Timestamp("2026-10-01")
+    years = p["technology"].map({"LEO satellite": 1.5, "Fixed wireless": 2.5}).fillna(4.0)
+    p["start_date"] = p["start_date"].fillna(default_start)
+    missing_end = p["planned_completion"].isna() | (p["planned_completion"] <= p["start_date"] + pd.DateOffset(months=6))
+    p.loc[missing_end, "planned_completion"] = [
+        s + pd.DateOffset(months=int(y * 12)) for s, y in zip(p.loc[missing_end, "start_date"], years[missing_end])]
+    return p
+
+
+def assign_profiles(n: int, cfg: dict, rng: np.random.Generator, eligible: np.ndarray) -> np.ndarray:
+    profiles = np.array(["on_track"] * n, dtype=object)
+    idx = rng.permutation(np.where(eligible)[0])
+    n_tr, n_det = cfg["sim"]["n_trouble"], cfg["sim"]["n_deteriorating"]
+    n_slip = int(round(cfg["sim"]["share_slipping"] * n))
+    profiles[idx[:n_tr]] = "trouble"
+    profiles[idx[n_tr:n_tr + n_det]] = "deteriorating"
+    profiles[idx[n_tr + n_det:n_tr + n_det + n_slip]] = "slipping"
+    return profiles
+
+
+def simulate_project(row, profile: str, as_of: pd.Timestamp, rng: np.random.Generator):
+    prof = PROFILES[profile]
+    start, end = row.start_date, row.planned_completion
+    months = pd.date_range(start.to_period("M").to_timestamp(), end.to_period("M").to_timestamp(), freq="MS")
+    span_days = max((end - start).days, 1)
+    frac = np.clip((months - start).days.values / span_days, 0, 1)
+    planned = planned_curve(frac)
+
+    hist = months <= as_of
+    n_hist = int(hist.sum())
+    t = np.linspace(0, 1, max(n_hist, 1))
+    sched_end = rng.uniform(*prof["sched_end"])
+    cost_end = rng.uniform(*prof["cost_end"])
+    ratio = 1 + (sched_end - 1) * t + rng.normal(0, 0.015, size=t.size)
+    actual = np.clip(planned[:n_hist] * ratio, 0, 100)
+    if profile in ("on_track", "deteriorating"):
+        actual[planned[:n_hist] >= 99.9] = 100.0  # healthy projects finish when the plan does
+    actual = np.maximum.accumulate(actual)
+    spend_ratio = 1 + (cost_end - 1) * t + rng.normal(0, 0.01, size=t.size)
+    spent = np.maximum.accumulate(np.clip(actual * spend_ratio, 0, 130))
+
+    if profile == "deteriorating" and n_hist >= 6:
+        # Fine until three months ago; then construction stalls while spending keeps pace
+        # with the plan (for example, equipment bought but crews not on site).
+        k = n_hist - 3
+        base_a, base_s = actual[k - 1], spent[k - 1]
+        for j in range(k, n_hist):
+            step_plan = planned[j] - planned[j - 1]
+            actual[j] = min(100, base_a + 0.40 * step_plan * (j - k + 1))
+            spent[j] = min(130, base_s + 1.20 * step_plan * (j - k + 1))
+
+    progress = pd.DataFrame({
+        "project_id": row.project_id,
+        "month": months.strftime("%Y-%m-%d"),
+        "planned_pct": planned.round(1),
+        "actual_pct": np.concatenate([actual.round(1), [np.nan] * (len(months) - n_hist)]),
+        "spent_pct": np.concatenate([spent.round(1), [np.nan] * (len(months) - n_hist)]),
+    })
+
+    # Milestones
+    ms_rows = []
+    admin = [m for m in ADMIN_MILESTONES if not (row.technology == "LEO satellite" and m[0] == "Permits approved")]
+    for name, f in admin:
+        planned_date = start + pd.Timedelta(days=int(f * span_days))
+        delay = int(rng.uniform(*prof["delay"])) if f > 0 else int(rng.uniform(0, 10))
+        actual_date = planned_date + pd.Timedelta(days=delay)
+        ms_rows.append((name, planned_date, actual_date if actual_date <= as_of else pd.NaT))
+    for name, thr in CONSTRUCTION_MILESTONES:
+        crossing = np.argmax(planned >= thr - 1e-9) if (planned >= thr - 1e-9).any() else len(months) - 1
+        planned_date = months[crossing] + pd.offsets.MonthEnd(0)
+        done = np.where(actual >= thr - 1e-9)[0]
+        actual_date = months[done[0]] + pd.offsets.MonthEnd(0) if len(done) else pd.NaT
+        if pd.notna(actual_date) and actual_date > as_of:
+            actual_date = as_of
+        ms_rows.append((name, planned_date, actual_date))
+    built_100 = next(r[2] for r in ms_rows if r[0] == "100% construction")
+    act = built_100 + pd.Timedelta(days=int(rng.uniform(10, 45))) if pd.notna(built_100) else pd.NaT
+    ms_rows.append((ACTIVATION, end, act if pd.notna(act) and act <= as_of else pd.NaT))
+    milestones = pd.DataFrame(ms_rows, columns=["milestone", "planned_date", "actual_date"])
+    milestones.insert(0, "project_id", row.project_id)
+
+    # Security checkpoints
+    planned_by_name = dict(zip(milestones["milestone"], milestones["planned_date"]))
+    sec_rows = []
+    for phase, fam, item, due in SECURITY_ITEMS:
+        due_date = planned_by_name.get(due, planned_by_name.get("BABA documentation"))
+        if due_date <= as_of:
+            done = int(rng.random() < prof["sec"])
+        else:
+            done = int(rng.random() < 0.15)  # a few teams finish early
+        if profile == "deteriorating" and fam == "CM":
+            done = 0
+        sec_rows.append((row.project_id, phase, fam, item, due, done))
+    security = pd.DataFrame(sec_rows, columns=["project_id", "phase", "control_family", "item", "due_phase", "done"])
+    return progress, milestones, security
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--fixture", action="store_true", help="use the test fixture instead of real files")
+    args = ap.parse_args()
+
+    cfg = yaml.safe_load((ROOT / "config.yaml").read_text())
+    rng = np.random.default_rng(cfg["seed"])
+    as_of = pd.Timestamp(cfg["as_of_date"])
+
+    if args.fixture:
+        paths, loc_paths = [FIXTURE], []
+    else:
+        paths = [ROOT / p for p in cfg["raw_files"]["projects"]]
+        loc_paths = [ROOT / p for p in cfg["raw_files"].get("locations") or []]
+        missing = [str(p) for p in paths + loc_paths if not p.exists()]
+        if missing:
+            raise SystemExit("Missing raw files:\n  " + "\n  ".join(missing) +
+                             "\nDownload them from the state BEAD pages (see README) or run with --fixture to test.")
+
+    projects = load_projects(paths, cfg.get("columns") or {})
+    projects = add_location_info(projects, loc_paths)
+    county_map = cfg["raw_files"].get("county_map")
+    if county_map and (ROOT / county_map).exists():
+        cm = pd.read_csv(ROOT / county_map, dtype=str)
+        projects["county_fips"] = projects["project_id"].map(dict(zip(cm.project_id, cm.county_fips.str.zfill(5))))
+    projects = fill_dates(projects, rng)
+
+    aliases = make_aliases(projects["uei"], rng)
+    projects["provider_alias"] = projects["uei"].map(aliases)
+
+    # Trouble only shows clearly mid-construction, so pick problem projects from those
+    # that should be 25-85% built on the as-of date.
+    frac_now = ((as_of - projects["start_date"]).dt.days /
+                (projects["planned_completion"] - projects["start_date"]).dt.days).clip(0, 1)
+    mid_build = (planned_curve(frac_now.values) >= 25) & (planned_curve(frac_now.values) <= 85)
+    not_sat = (projects["technology"] != "LEO satellite").values
+    profiles = assign_profiles(len(projects), cfg, rng, mid_build & not_sat)
+
+    prog, mil, sec = [], [], []
+    for row, prof in zip(projects.itertuples(index=False), profiles):
+        p, m, s = simulate_project(row, prof, as_of, rng)
+        prog.append(p), mil.append(m), sec.append(s)
+
+    DATA.mkdir(exist_ok=True)
+    out_projects = projects[["project_id", "state", "county_fips", "provider_alias", "technology",
+                             "locations", "award_amount", "start_date", "planned_completion"]].copy()
+    out_projects.insert(3, "county", None)
+    for c in ["start_date", "planned_completion"]:
+        out_projects[c] = out_projects[c].dt.strftime("%Y-%m-%d")
+    out_projects.to_csv(DATA / "projects.csv", index=False)
+
+    milestones = pd.concat(mil, ignore_index=True)
+    for c in ["planned_date", "actual_date"]:
+        milestones[c] = pd.to_datetime(milestones[c]).dt.strftime("%Y-%m-%d")
+    milestones.to_csv(DATA / "milestones.csv", index=False)
+    pd.concat(prog, ignore_index=True).to_csv(DATA / "progress.csv", index=False)
+    pd.concat(sec, ignore_index=True).to_csv(DATA / "security.csv", index=False)
+
+    # Kept out of the app: which profile each project was given (for checking the model only).
+    pd.DataFrame({"project_id": projects["project_id"], "sim_profile": profiles}).to_csv(
+        DATA / "sim_profiles.csv", index=False)
+    (DATA / "source.json").write_text(json.dumps({
+        "fixture": bool(args.fixture),
+        "project_files": [p.name for p in paths],
+        "location_files": [p.name for p in loc_paths],
+        "seed": cfg["seed"],
+        "as_of_date": str(as_of.date()),
+    }, indent=2))
+    print(f"Wrote {len(projects)} projects to {DATA}/ (fixture={args.fixture}). Profiles: "
+          f"{pd.Series(profiles).value_counts().to_dict()}")
+
+
+if __name__ == "__main__":
+    main()
