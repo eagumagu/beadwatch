@@ -8,3 +8,5 @@ __pycache__/
 data/raw/*.csv
 data/raw/*.xlsx
 data/private/
+data/*.xlsx
+data/exhibit-*.csv
